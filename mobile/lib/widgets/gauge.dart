@@ -8,12 +8,16 @@ class GaugeWidget extends StatelessWidget {
   final int value;
   final double size;
   final String gradientId;
+  final Color? accentColor;
+  final Color? secondaryAccentColor;
 
   const GaugeWidget({
     super.key,
     required this.value,
     required this.size,
     required this.gradientId,
+    this.accentColor,
+    this.secondaryAccentColor,
   });
 
   @override
@@ -38,8 +42,8 @@ class GaugeWidget extends StatelessWidget {
             radius: r,
             center: center,
             lineColor: c.line,
-            flowColor: c.flow,
-            rewardColor: c.flow2,
+            flowColor: accentColor ?? c.flow,
+            rewardColor: secondaryAccentColor ?? c.flow2,
           ),
         ),
       ),

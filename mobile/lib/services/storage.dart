@@ -4,6 +4,7 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/drive_feel_rating.dart';
 import '../core/route_scoring.dart';
 import '../core/app_localizations.dart';
 import '../core/route_memory.dart';
@@ -227,12 +228,18 @@ class StorageService {
     return next;
   }
 
-  Future<List<CommuteRecord>> recordCommute(ScoredRoute route) async {
+  Future<List<CommuteRecord>> recordCommute(
+    ScoredRoute route, {
+    List<ScoredRoute> pool = const [],
+  }) async {
     const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
     final d = DateTime.now();
     final record = CommuteRecord(
       date: d.toIso8601String(),
-      score: route.flowScore,
+      score: computeDriveFeelRatingRelative(
+        route,
+        pool.isNotEmpty ? pool : [route],
+      ).level,
       day: days[d.weekday % 7],
     );
     final settings = await loadSettings();

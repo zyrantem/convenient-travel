@@ -3,6 +3,7 @@ import 'package:mapbox_maps_flutter/mapbox_maps_flutter.dart';
 
 import '../core/route_scoring.dart';
 import '../theme/glide_theme.dart';
+import 'mapbox_calm_signal_markers.dart';
 import 'mapbox_nav_puck.dart';
 import 'mapbox_route_renderer.dart';
 import 'mapbox_style.dart';
@@ -20,6 +21,7 @@ class MapboxPreviewMapWidget extends StatefulWidget {
 class _MapboxPreviewMapWidgetState extends State<MapboxPreviewMapWidget> {
   MapboxMap? _mapboxMap;
   final MapboxRouteRenderer _routeRenderer = MapboxRouteRenderer();
+  final MapboxCalmSignalMarkers _calmSignals = MapboxCalmSignalMarkers();
   final MapboxDestinationMarker _destination = MapboxDestinationMarker();
   bool _styleReady = false;
 
@@ -44,6 +46,7 @@ class _MapboxPreviewMapWidgetState extends State<MapboxPreviewMapWidget> {
     if (map == null) return;
 
     await _routeRenderer.attach(map, _colors);
+    await _calmSignals.attach(map, _colors);
     await _destination.attach(map);
 
     if (!mounted) return;
@@ -59,6 +62,9 @@ class _MapboxPreviewMapWidgetState extends State<MapboxPreviewMapWidget> {
       traveledThrough: 0,
       drivenPath: const [],
       colors: _colors,
+    );
+    await _calmSignals.update(
+      events: widget.route?.calmSignalEvents ?? const [],
     );
     final dest = widget.route?.pts.isNotEmpty == true
         ? widget.route!.pts.last

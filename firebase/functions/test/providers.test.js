@@ -108,3 +108,59 @@ test('buildCalmSignals computes signalsPerKm', () => {
   assert.equal(s.trafficSignals, 10);
   assert.equal(s.signalsPerKm, 2);
 });
+
+test('positionedNodesNearRoute keeps right-side signals and drops opposite direction', () => {
+  const { positionedNodesNearRoute } = require('../providers/osmSignals');
+
+  // Route heading north through an intersection.
+  const points = [
+    { lat: 51.1, lng: 17.04 },
+    { lat: 51.101, lng: 17.04 },
+    { lat: 51.102, lng: 17.04 },
+  ];
+  const cumDist = [0, 111, 222];
+
+  const rightSideLight = { lat: 51.101, lng: 17.04012 }; // ~10 m east
+  const leftSideLight = { lat: 51.101, lng: 17.03988 }; // ~10 m west
+
+  const lights = positionedNodesNearRoute(
+    [rightSideLight, leftSideLight],
+    points,
+    cumDist,
+    'light',
+  );
+  assert.equal(lights.length, 1);
+  assert.ok(Math.abs(lights[0].lng - rightSideLight.lng) < 1e-6);
+
+  const stops = positionedNodesNearRoute(
+    [
+      { lat: 51.101, lng: 17.0401 },
+      { lat: 51.101, lng: 17.0399 },
+    ],
+    points,
+    cumDist,
+    'stop',
+  );
+  assert.equal(stops.length, 1);
+  assert.ok(stops[0].lng > 17.04);
+});
+
+test('positionedNodesNearRoute dedupes bidirectional bumps along the same stretch', () => {
+  const { positionedNodesNearRoute } = require('../providers/osmSignals');
+  const points = [
+    { lat: 51.1, lng: 17.04 },
+    { lat: 51.101, lng: 17.04 },
+    { lat: 51.102, lng: 17.04 },
+  ];
+  const cumDist = [0, 111, 222];
+  const bumps = positionedNodesNearRoute(
+    [
+      { lat: 51.1005, lng: 17.04005 },
+      { lat: 51.10052, lng: 17.03995 },
+    ],
+    points,
+    cumDist,
+    'bump',
+  );
+  assert.equal(bumps.length, 1);
+});

@@ -312,6 +312,34 @@ UserPreferenceProfile assembleOnboardingProfile(OnboardingPreferenceAnswers answ
   );
 }
 
+const frictionPriorityThreshold = 1.08;
+
+/// Categories the user weighted highest during onboarding / settings.
+List<FrictionCategory> prioritizedFrictionCategories(
+  UserPreferenceProfile profile, {
+  int max = 3,
+}) {
+  final ranked = [
+    for (final category in FrictionCategory.values)
+      (category, profile.multiplierFor(category)),
+  ]..sort((a, b) => b.$2.compareTo(a.$2));
+
+  return [
+    for (final entry in ranked)
+      if (entry.$2 >= frictionPriorityThreshold) entry.$1,
+  ].take(max).toList();
+}
+
+FrictionCategory? frictionCategoryForCalmSignal(String signalKind) =>
+    switch (signalKind) {
+      'light' => FrictionCategory.lights,
+      'stop' => FrictionCategory.stops,
+      'bump' => FrictionCategory.bumps,
+      'turn' => FrictionCategory.turns,
+      'traffic' => FrictionCategory.traffic,
+      _ => null,
+    };
+
 /// User-facing label keys for each friction category (pass through l10n).
 String frictionCategoryLabelKey(FrictionCategory category) => switch (category) {
   FrictionCategory.lights => 'Avoid red lights',

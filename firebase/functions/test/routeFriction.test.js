@@ -18,20 +18,29 @@ test('countClusters finds light clusters within window', () => {
   assert.equal(countClusters(events, 'light', 50), 0);
 });
 
-test('countStopStartChains detects short gaps between stops', () => {
+test('countStopStartChains detects tight triple stop sequences', () => {
   const events = [
     { type: 'light', distanceAlongRouteM: 0 },
     { type: 'stop', distanceAlongRouteM: 80 },
-    { type: 'light', distanceAlongRouteM: 400 },
+    { type: 'light', distanceAlongRouteM: 150 },
   ];
   assert.equal(countStopStartChains(events), 1);
+});
+
+test('countStopStartChains ignores sparse urban lights', () => {
+  const events = [
+    { type: 'light', distanceAlongRouteM: 0 },
+    { type: 'light', distanceAlongRouteM: 200 },
+    { type: 'light', distanceAlongRouteM: 400 },
+  ];
+  assert.equal(countStopStartChains(events), 0);
 });
 
 test('buildRouteFriction includes sequence and cluster penalties', () => {
   const events = [
     { type: 'light', distanceAlongRouteM: 0 },
-    { type: 'light', distanceAlongRouteM: 100 },
-    { type: 'stop', distanceAlongRouteM: 180 },
+    { type: 'stop', distanceAlongRouteM: 50 },
+    { type: 'light', distanceAlongRouteM: 90 },
   ];
   const friction = buildRouteFriction({
     events,
@@ -44,7 +53,8 @@ test('buildRouteFriction includes sequence and cluster penalties', () => {
   assert.equal(friction.version, 1);
   assert.ok(friction.lightClusters >= 1);
   assert.ok(friction.clusterPenaltySeconds > 0);
-  assert.ok(friction.sequencePenaltySeconds > 0);
+  assert.equal(friction.stopStartChains, 1);
+  assert.equal(friction.sequencePenaltySeconds, 10);
   assert.equal(friction.roadQualityPenaltySeconds, 12);
   assert.equal(friction.turnBreakdown.unprotectedLeft, 1);
   assert.equal(friction.turnBreakdown.merge, 1);

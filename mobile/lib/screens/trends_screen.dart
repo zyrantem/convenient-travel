@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../widgets/drive_feel_badge.dart';
+import '../core/drive_feel_rating.dart';
 import '../services/storage.dart';
 import '../state/app_state.dart';
 import '../theme/glide_theme.dart';
@@ -22,7 +24,10 @@ class TrendsScreen extends StatelessWidget {
     for (final day in dayOrder) {
       final scores = byDay[day];
       if (scores == null) continue;
-      final avg = (scores.reduce((a, b) => a + b) / scores.length).round();
+      final avg = (
+            scores.map(normalizeCommuteFeelLevel).reduce((a, b) => a + b) /
+                scores.length
+          ).round();
       chartData.add([day, avg]);
     }
     return chartData.isEmpty ? null : chartData;
@@ -132,6 +137,7 @@ class TrendsScreen extends StatelessWidget {
                       children: chartData!.map((entry) {
                         final day = entry[0] as String;
                         final score = entry[1] as int;
+                        final feel = driveFeelRatingForLevel(score);
                         return Expanded(
                           child: Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 4),
@@ -139,25 +145,35 @@ class TrendsScreen extends StatelessWidget {
                               mainAxisAlignment: MainAxisAlignment.end,
                               children: [
                                 Text(
-                                  '$score',
-                                  style: TextStyle(color: c.ink2, fontSize: 11),
+                                  localizedDriveFeelLongLabel(
+                                    feel.longLabelKey,
+                                    polish: l.isPolish,
+                                  ),
+                                  textAlign: TextAlign.center,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle(
+                                    color: c.ink2,
+                                    fontSize: 9,
+                                    fontWeight: FontWeight.w700,
+                                  ),
                                 ),
                                 const SizedBox(height: 4),
                                 Container(
-                                  height: score * 1.2,
+                                  height: score * 24.0,
                                   decoration: BoxDecoration(
                                     gradient: LinearGradient(
                                       begin: Alignment.bottomCenter,
                                       end: Alignment.topCenter,
-                                      colors: score >= 85
-                                          ? [c.flow, c.flow2]
-                                          : [c.choppy, c.hazard],
+                                      colors: [
+                                        feel.color(c),
+                                        feel.secondaryColor(c),
+                                      ],
                                     ),
                                     borderRadius: BorderRadius.circular(10),
                                     boxShadow: [
                                       BoxShadow(
-                                        color: (score >= 85 ? c.flow : c.choppy)
-                                            .withValues(alpha: .22),
+                                        color: feel.color(c).withValues(alpha: .22),
                                         blurRadius: 12,
                                       ),
                                     ],

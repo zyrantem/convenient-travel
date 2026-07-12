@@ -1,16 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../core/drive_feel_rating.dart';
 import '../core/format.dart';
 import '../core/app_localizations.dart';
 import '../core/profile_from_route.dart';
+import '../core/route_speed.dart';
 import '../core/stop_tracker.dart';
 import '../core/route_stats.dart';
+import '../core/speed_tracker.dart';
+import '../core/trip_speed_report.dart';
 import '../core/trip_tracker.dart';
 import '../state/app_state.dart';
 import '../theme/glide_theme.dart';
 import '../widgets/detour_recap.dart';
-import '../widgets/gauge.dart';
+import '../widgets/drive_feel_badge.dart';
 import '../widgets/glide_ui.dart';
 
 String formatStopComparison(TripStopSummary summary, AppLocalizations l) {
@@ -63,18 +67,14 @@ String _statusLabel(TripProgress? progress, AppLocalizations l) {
   return l.text('Trip complete');
 }
 
-String _headlineLabel(int score, TripProgress? progress, AppLocalizations l) {
+String _headlineLabel(DriveFeelRating rating, TripProgress? progress, AppLocalizations l) {
   if (progress?.neverStarted == true) {
     return l.text('No drive recorded.');
   }
-  if (progress?.endedEarly == true) {
-    if (score >= 85) return l.text('Smooth so far.');
-    if (score >= 65) return l.text('Not bad today.');
-    return l.text('Rough in spots.');
-  }
-  if (score >= 85) return l.text('Smooth drive.');
-  if (score >= 65) return l.text('Not bad today.');
-  return l.text('Rough in spots.');
+  return localizedDriveFeelLongLabel(
+    rating.longLabelKey,
+    polish: l.isPolish,
+  );
 }
 
 class ReportScreen extends StatelessWidget {
@@ -133,8 +133,9 @@ class ReportScreen extends StatelessWidget {
         ? 100
         : (progress.completionFraction * 100).round().clamp(0, 100);
 
-    final displayScore =
-        (app.animScore > 0 ? app.animScore : route.flowScore).clamp(0, 100);
+    final routeFeel = computeDriveFeelRatingRelative(route, app.routes);
+    final displayGauge =
+        (app.animScore > 0 ? app.animScore : routeFeel.gaugeValue).clamp(0, 100);
     final originLabel = shortAddress(
       app.originMode == 'current'
           ? l.text('Start')
@@ -151,7 +152,7 @@ class ReportScreen extends StatelessWidget {
     final minutesSaved = progress?.completed == true ? app.minutesSaved : 0;
     final streak = app.smoothCommuteStreak;
     final stats = computeRouteStats(route);
-    final flowScore = route.flowScore;
+    final feelRating = routeFeel;
     final stops =
         stopSummary ??
         TripStopSummary.fromRoute(
@@ -160,6 +161,17 @@ class ReportScreen extends StatelessWidget {
           completionFraction: progress?.completionFraction ?? 1.0,
         );
     final detours = trip?.detours ?? const [];
+    final speedEstimate = computeRouteSpeedEstimate(route);
+    final actualSpeed = trip?.speed ?? SpeedSummary.empty;
+    final timeDeltaSeconds = usedLiveProgress
+        ? drivenSeconds - progress!.routeSeconds
+        : 0;
+    final avgSpeedDelta = usedLiveProgress && actualSpeed.averageMps > 0
+        ? actualSpeed.averageMps - speedEstimate.averageMps
+        : 0.0;
+    final medianSpeedDelta = usedLiveProgress && actualSpeed.medianMps > 0
+        ? actualSpeed.medianMps - speedEstimate.medianMps
+        : 0.0;
 
     return GlideScaffold(
       child: ListView(
@@ -175,7 +187,7 @@ class ReportScreen extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(
-            _headlineLabel(displayScore, progress, l),
+            _headlineLabel(feelRating, progress, l),
             style: sora(
               fontSize: 34,
               fontWeight: FontWeight.w900,
@@ -200,33 +212,11 @@ class ReportScreen extends StatelessWidget {
             const SizedBox(height: 18),
             SizedBox(
               height: 204,
-              child: Stack(
-                alignment: Alignment.center,
-                children: [
-                  GaugeWidget(value: displayScore, size: 194, gradientId: 'rep'),
-                  Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        '$displayScore',
-                        style: sora(
-                          fontSize: 48,
-                          fontWeight: FontWeight.w900,
-                          color: c.ink,
-                        ),
-                      ),
-                      Text(
-                        l.text('GLIDE SCORE'),
-                        style: TextStyle(
-                          color: c.ink2,
-                          fontSize: 11,
-                          fontWeight: FontWeight.w800,
-                          letterSpacing: 1.2,
-                        ),
-                      ),
-                    ],
-                  ),
-                ],
+              child: DriveFeelBadge(
+                rating: routeFeel,
+                size: 194,
+                captionKey: 'GLIDE SCORE',
+                gaugeOverride: displayGauge,
               ),
             ),
           ],
@@ -273,11 +263,14 @@ class ReportScreen extends StatelessWidget {
                     ),
                     if (progress?.neverStarted != true)
                       PremiumPill(
-                        icon: flowScore >= 80 ? null : Icons.insights_rounded,
-                        label: l.isPolish
-                            ? 'Wynik płynności $flowScore'
-                            : 'Flow score $flowScore',
-                        color: flowScore >= 80 ? c.reward : c.choppy,
+                        icon: feelRating.level >= 4
+                            ? null
+                            : Icons.insights_rounded,
+                        label: localizedDriveFeelLongLabel(
+                          feelRating.longLabelKey,
+                          polish: l.isPolish,
+                        ),
+                        color: feelRating.color(c),
                       ),
                   ],
                 ),
@@ -308,10 +301,18 @@ class ReportScreen extends StatelessWidget {
                       ),
                       const SizedBox(width: 10),
                       MetricTile(
-                        value: '${stats.slowStretches}',
-                        label: l.text('slow patches'),
-                        icon: Icons.traffic_rounded,
-                        color: stats.slowStretches == 0 ? c.reward : c.choppy,
+                        value: usedLiveProgress
+                            ? formatSignedMinutes(timeDeltaSeconds)
+                            : '${stats.slowStretches}',
+                        label: usedLiveProgress
+                            ? l.text('vs estimate')
+                            : l.text('slow patches'),
+                        icon: usedLiveProgress
+                            ? Icons.compare_arrows_rounded
+                            : Icons.traffic_rounded,
+                        color: usedLiveProgress
+                            ? (timeDeltaSeconds <= 0 ? c.reward : c.choppy)
+                            : (stats.slowStretches == 0 ? c.reward : c.choppy),
                       ),
                     ],
                   ),
@@ -324,6 +325,114 @@ class ReportScreen extends StatelessWidget {
                       style: TextStyle(color: c.ink2, fontSize: 13),
                     ),
                   ],
+                  const SizedBox(height: 18),
+                  Text(
+                    l.text('Speed along the route'),
+                    style: TextStyle(
+                      color: c.ink,
+                      fontWeight: FontWeight.w800,
+                      fontSize: 14,
+                    ),
+                  ),
+                  const SizedBox(height: 10),
+                  Row(
+                    children: [
+                      MetricTile(
+                        value: formatSpeedKmh(speedEstimate.averageMps),
+                        label: l.text('est. avg'),
+                        icon: Icons.speed_outlined,
+                        color: c.ink2,
+                      ),
+                      const SizedBox(width: 10),
+                      MetricTile(
+                        value: usedLiveProgress && actualSpeed.averageMps > 0
+                            ? formatSpeedKmh(actualSpeed.averageMps)
+                            : '—',
+                        label: l.text('actual avg'),
+                        icon: Icons.speed_rounded,
+                        color: usedLiveProgress
+                            ? (avgSpeedDelta >= 0 ? c.flow2 : c.choppy)
+                            : c.ink3,
+                      ),
+                      const SizedBox(width: 10),
+                      MetricTile(
+                        value: usedLiveProgress && actualSpeed.averageMps > 0
+                            ? formatSpeedDeltaKmh(avgSpeedDelta)
+                            : '—',
+                        label: l.text('avg delta'),
+                        icon: Icons.trending_flat_rounded,
+                        color: usedLiveProgress
+                            ? (avgSpeedDelta.abs() < 0.4
+                                  ? c.reward
+                                  : avgSpeedDelta > 0
+                                  ? c.flow2
+                                  : c.choppy)
+                            : c.ink3,
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                  Row(
+                    children: [
+                      MetricTile(
+                        value: formatSpeedKmh(speedEstimate.medianMps),
+                        label: l.text('est. median'),
+                        icon: Icons.show_chart_outlined,
+                        color: c.ink2,
+                      ),
+                      const SizedBox(width: 10),
+                      MetricTile(
+                        value: usedLiveProgress && actualSpeed.medianMps > 0
+                            ? formatSpeedKmh(actualSpeed.medianMps)
+                            : '—',
+                        label: l.text('actual median'),
+                        icon: Icons.show_chart_rounded,
+                        color: usedLiveProgress
+                            ? (medianSpeedDelta >= 0 ? c.flow2 : c.choppy)
+                            : c.ink3,
+                      ),
+                      const SizedBox(width: 10),
+                      MetricTile(
+                        value: usedLiveProgress && actualSpeed.medianMps > 0
+                            ? formatSpeedDeltaKmh(medianSpeedDelta)
+                            : '—',
+                        label: l.text('median delta'),
+                        icon: Icons.trending_flat_rounded,
+                        color: usedLiveProgress
+                            ? (medianSpeedDelta.abs() < 0.4
+                                  ? c.reward
+                                  : medianSpeedDelta > 0
+                                  ? c.flow2
+                                  : c.choppy)
+                            : c.ink3,
+                      ),
+                    ],
+                  ),
+                  if (usedLiveProgress) ...[
+                    const SizedBox(height: 8),
+                    Text(
+                      formatTimeDeviation(
+                        drivenSeconds,
+                        progress!.routeSeconds,
+                        l,
+                      ),
+                      style: TextStyle(color: c.ink2, fontSize: 12),
+                    ),
+                  ],
+                  const SizedBox(height: 10),
+                  Text(
+                    formatSpeedComparison(
+                      estimate: speedEstimate,
+                      actual: actualSpeed,
+                      hasLiveProgress: usedLiveProgress,
+                      l: l,
+                    ),
+                    style: TextStyle(
+                      color: c.ink2,
+                      height: 1.45,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
                   const SizedBox(height: 18),
                   Text(
                     l.text('Stops along the way'),

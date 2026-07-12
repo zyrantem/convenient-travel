@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../core/route_scoring.dart';
+import '../core/traffic_labels.dart';
 import '../state/app_state.dart';
 import '../theme/glide_theme.dart';
 
@@ -93,14 +94,9 @@ class CongestionBreakdownBar extends StatelessWidget {
         c: c,
         segments: [
           _Seg(fraction: 1 - busy, color: c.flow),
-          _Seg(fraction: busy, color: c.choppy),
+          _Seg(fraction: busy, color: c.choppy.withValues(alpha: 0.55)),
         ],
-        labels: [
-          l.text('Smooth'),
-          l.isPolish
-              ? 'Opóźnienie ${route.congestedPct}%'
-              : 'Delayed ${route.congestedPct}%',
-        ],
+        labels: [formatCongestionBarSummary(route, polish: l.isPolish)],
       );
     }
 

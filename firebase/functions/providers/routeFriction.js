@@ -2,9 +2,9 @@ const { hereActionToManeuver } = require('./here');
 
 const LIGHT_CLUSTER_WINDOW_M = 300;
 const STOP_CLUSTER_WINDOW_M = 200;
-const SEQUENCE_GAP_M = 150;
+const SEQUENCE_GAP_M = 100;
 const CLUSTER_SURCHARGE_PER_EXTRA = 15;
-const SEQUENCE_PENALTY_PER_CHAIN = 30;
+const SEQUENCE_PENALTY_PER_CHAIN = 10;
 
 const STOP_START_TYPES = new Set(['light', 'stop']);
 
@@ -50,11 +50,15 @@ function clusterSurchargeSeconds(events, type, windowM) {
 
 function countStopStartChains(events) {
   const stops = events.filter((e) => STOP_START_TYPES.has(e.type));
-  if (stops.length < 2) return 0;
+  if (stops.length < 3) return 0;
   let chains = 0;
-  for (let i = 0; i < stops.length - 1; i++) {
-    const gap = stops[i + 1].distanceAlongRouteM - stops[i].distanceAlongRouteM;
-    if (gap > 0 && gap < SEQUENCE_GAP_M) chains++;
+  for (let i = 0; i < stops.length - 2; i++) {
+    const gap1 = stops[i + 1].distanceAlongRouteM - stops[i].distanceAlongRouteM;
+    const gap2 = stops[i + 2].distanceAlongRouteM - stops[i + 1].distanceAlongRouteM;
+    if (gap1 > 0 && gap1 < SEQUENCE_GAP_M && gap2 > 0 && gap2 < SEQUENCE_GAP_M) {
+      chains++;
+      i += 1;
+    }
   }
   return chains;
 }

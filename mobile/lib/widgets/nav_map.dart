@@ -8,6 +8,7 @@ import 'package:latlong2/latlong.dart' as ll;
 import '../core/geo.dart';
 import '../core/route_scoring.dart';
 import '../theme/glide_theme.dart';
+import 'calm_signal_map_markers.dart';
 import 'congestion_legend.dart';
 import 'flowing_route_overlay.dart';
 import 'nav_follow.dart';
@@ -603,10 +604,16 @@ class _NavMapWidgetState extends State<NavMapWidget>
 
   Widget _buildMarkerLayer(GlideColors c) {
     final pts = widget.route?.pts ?? [];
-    if (pts.isEmpty && widget.follow == null) return const SizedBox.shrink();
+    final signalMarkers =
+        calmSignalMapMarkers(widget.route?.calmSignalEvents ?? const [], c);
+    if (pts.isEmpty && widget.follow == null && signalMarkers.isEmpty) {
+      return const SizedBox.shrink();
+    }
 
     if (widget.follow == null) {
-      return MarkerLayer(markers: _destinationMarkers(c, pts));
+      return MarkerLayer(
+        markers: [...signalMarkers, ..._destinationMarkers(c, pts)],
+      );
     }
 
     if (widget.drivingMode) {
@@ -616,6 +623,7 @@ class _NavMapWidgetState extends State<NavMapWidget>
           final display = follow ?? widget.follow!;
           return MarkerLayer(
             markers: [
+              ...signalMarkers,
               ..._destinationMarkers(c, pts),
               _userFollowMarker(c, display, 0.5),
             ],
@@ -629,11 +637,14 @@ class _NavMapWidgetState extends State<NavMapWidget>
       builder: (context, _) {
         final follow = widget.follow;
         if (follow == null) {
-          return MarkerLayer(markers: _destinationMarkers(c, pts));
+          return MarkerLayer(
+            markers: [...signalMarkers, ..._destinationMarkers(c, pts)],
+          );
         }
         final breathe = _needsMarkerPulse ? _breathe : 0.5;
         return MarkerLayer(
           markers: [
+            ...signalMarkers,
             ..._destinationMarkers(c, pts),
             _userFollowMarker(c, follow, breathe),
           ],

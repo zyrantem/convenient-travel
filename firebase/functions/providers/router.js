@@ -89,6 +89,7 @@ async function handleRoute(keys, config, body) {
     enrichedRoutes.push({
       ...route,
       calmSignals: features.calmSignals,
+      calmSignalEvents: features.events,
       routeFriction: friction,
     });
   }

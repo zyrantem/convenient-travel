@@ -221,8 +221,8 @@ const _polish = <String, String>{
       'Zapisane miejsca możesz zmienić podczas planowania trasy.',
 
   'Driving preferences': 'Preferencje jazdy',
-  'Fine-tune how much each type of interruption affects your flow score and route picks.':
-      'Dopasuj, jak mocno każdy rodzaj przeszkody wpływa na wynik płynności i wybór trasy.',
+  'Fine-tune how much each type of interruption affects your drive feel and route picks.':
+      'Dopasuj, jak mocno każdy rodzaj przeszkody wpływa na odczucie jazdy i wybór trasy.',
   'Overall smoothness': 'Ogólna płynność',
   'How much stop-start friction should affect your routes':
       'Jak mocno postoje i przeszkody mają wpływać na wybór trasy',
@@ -257,6 +257,14 @@ const _polish = <String, String>{
       'To także najszybsza dostępna trasa.',
   'No meaningful traffic slowdowns expected.':
       'Nie przewidujemy większych spowolnień.',
+  'Steady driving for most of the trip.':
+      'Przez większość trasy jedziesz płynnie.',
+  'Typical city driving with lights and turns.':
+      'Typowa jazda miejska — światła i skręty po drodze.',
+  'Frequent stops expected — still the best calm option right now.':
+      'Sporo postojów, ale to nadal najspokojniejsza opcja teraz.',
+  'Urban route with fewer stops.':
+      'Trasa miejska z mniejszą liczbą postojów.',
   'BEST CHOICE NOW': 'NAJLEPSZY WYBÓR TERAZ',
   'Leave now.': 'Wyrusz teraz.',
   'WHY THIS ROUTE': 'DLACZEGO TA TRASA',
@@ -277,6 +285,13 @@ const _polish = <String, String>{
   'Easier drive': 'Spokojniejszy przejazd',
   'travel time': 'czas przejazdu',
   'smooth road': 'płynna droga',
+  'drive feel': 'odczucie jazdy',
+  'DRIVE FEEL': 'ODCZUCIE JAZDY',
+  'What matters to you on this route':
+      'To, na czym Ci zależy na tej trasie',
+  'How this route feels': 'Jak będzie się jechało',
+  'Glide weighs traffic, stops, lights, bumps and turns to estimate how the drive will feel. Items you care about most are highlighted.':
+      'Glide bierze pod uwagę ruch, postoje, światła, progi i zakręty, by ocenić, jak będzie się jechało. Elementy, które są dla Ciebie najważniejsze, są wyróżnione.',
   'flow score': 'wynik płynności',
   'FLOW SCORE': 'WYNIK PŁYNNOŚCI',
   'slow patches': 'wolniejsze odcinki',
@@ -419,4 +434,36 @@ const _polish = <String, String>{
       'Nie można połączyć się z serwerem tras. Sprawdź internet.',
   'Could not load routes. Try again.':
       'Nie udało się wczytać tras. Spróbuj ponownie.',
+  'App security check failed. Reinstall with a debug build, or enable App Attest in Firebase.':
+      'Błąd weryfikacji aplikacji. Zainstaluj wersję debug lub włącz App Attest w Firebase.',
+
+  'avg speed': 'śr. prędkość',
+  'median speed': 'mediana prędkości',
+  'Speed along the route': 'Prędkość na trasie',
+  'est. avg': 'śr. prognoza',
+  'actual avg': 'śr. rzeczywista',
+  'avg delta': 'różnica śr.',
+  'est. median': 'med. prognoza',
+  'actual median': 'med. rzeczywista',
+  'median delta': 'różnica med.',
+  'vs estimate': 'vs prognoza',
+  'Right on the estimated time.': 'Dokładnie w prognozowanym czasie.',
+  '{delta} longer than the {estimate} min estimate.':
+      '{delta} dłużej niż prognozowane {estimate} min.',
+  '{delta} faster than the {estimate} min estimate.':
+      '{delta} szybciej niż prognozowane {estimate} min.',
+  'Estimated {avg} avg · {median} median along this route.':
+      'Prognoza: {avg} średnio · {median} mediana na tej trasie.',
+  'Not enough speed samples to compare with the estimate.':
+      'Za mało próbek prędkości, by porównać z prognozą.',
+  'You drove close to the estimate — {avg} avg and {median} median.':
+      'Jechałeś zgodnie z prognozą — {avg} średnio i {median} mediana.',
+  'Slower than expected — {avg} avg ({avgDelta}) and {median} median ({medianDelta}).':
+      'Wolniej niż prognoza — {avg} średnio ({avgDelta}) i {median} mediana ({medianDelta}).',
+  'Faster than expected — {avg} avg ({avgDelta}) and {median} median ({medianDelta}).':
+      'Szybciej niż prognoza — {avg} średnio ({avgDelta}) i {median} mediana ({medianDelta}).',
+  'Mixed pace — {avg} avg ({avgDelta}), {median} median ({medianDelta}).':
+      'Mieszane tempo — {avg} średnio ({avgDelta}), {median} mediana ({medianDelta}).',
+  '{current} now · avg {median} · est {estimate}':
+      '{current} teraz · śr. {median} · prognoza {estimate}',
 };

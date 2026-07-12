@@ -446,6 +446,8 @@ class MetricTile extends StatelessWidget {
           const SizedBox(height: 9),
           Text(
             value,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
             style: sora(
               color: c.ink,
               fontSize: 20,

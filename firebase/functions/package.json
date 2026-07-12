@@ -8,7 +8,9 @@
   "scripts": {
     "serve": "firebase emulators:start --only functions",
     "deploy": "firebase deploy --only functions,hosting",
-    "test": "node --test test/**/*.test.js"
+    "test": "node --test test/**/*.test.js",
+    "audit:route": "node scripts/audit-route.js",
+    "audit:fixture": "node scripts/dump-route-fixture.js"
   },
   "dependencies": {
     "express": "^5.2.1",

@@ -41,14 +41,9 @@ bool _isTurnManeuver(String? maneuver) {
 }
 
 RouteStats computeRouteStats(ScoredRoute route) {
-  var slowStretches = 0;
-  if (route.usesDelayProxy) {
-    if (route.trafficDelay > 0 && route.congestedPct >= 5) slowStretches = 1;
-  } else {
-    slowStretches = route.intervals
-        .where((iv) => iv.speed != SpeedBand.normal)
-        .length;
-  }
+  final slowStretches = route.usesDelayProxy
+      ? 0
+      : route.intervals.where((iv) => iv.speed != SpeedBand.normal).length;
 
   var turns = 0;
   var roundabouts = 0;

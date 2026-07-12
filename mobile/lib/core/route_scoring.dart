@@ -153,6 +153,49 @@ class RouteFrictionPayload {
       turnBreakdown.total == 0;
 }
 
+enum CalmSignalKind { light, stop, bump }
+
+CalmSignalKind? calmSignalKindFromApi(String? value) => switch (value) {
+      'light' => CalmSignalKind.light,
+      'stop' => CalmSignalKind.stop,
+      'bump' => CalmSignalKind.bump,
+      _ => null,
+    };
+
+class CalmSignalEvent {
+  final CalmSignalKind kind;
+  final double lat;
+  final double lng;
+  final int distanceAlongRouteM;
+
+  const CalmSignalEvent({
+    required this.kind,
+    required this.lat,
+    required this.lng,
+    this.distanceAlongRouteM = 0,
+  });
+
+  factory CalmSignalEvent.fromJson(Map<String, dynamic> json) {
+    final kind = calmSignalKindFromApi(json['type'] as String?) ??
+        CalmSignalKind.light;
+    return CalmSignalEvent(
+      kind: kind,
+      lat: (json['lat'] as num?)?.toDouble() ?? 0,
+      lng: (json['lng'] as num?)?.toDouble() ?? 0,
+      distanceAlongRouteM:
+          (json['distanceAlongRouteM'] as num?)?.toInt() ?? 0,
+    );
+  }
+}
+
+List<CalmSignalEvent> parseCalmSignalEvents(dynamic raw) {
+  if (raw is! List) return const [];
+  return [
+    for (final item in raw)
+      if (item is Map<String, dynamic>) CalmSignalEvent.fromJson(item),
+  ];
+}
+
 class CalmSignals {
   final int trafficSignals;
   final int stopSigns;
@@ -192,6 +235,7 @@ class GoogleRoute {
   final List<SpeedInterval> speedReadingIntervals;
   final List<RouteStep> steps;
   final CalmSignals calmSignals;
+  final List<CalmSignalEvent> calmSignalEvents;
   final RouteFrictionPayload routeFriction;
   final String? candidateSource;
 
@@ -204,6 +248,7 @@ class GoogleRoute {
     this.speedReadingIntervals = const [],
     this.steps = const [],
     this.calmSignals = const CalmSignals(),
+    this.calmSignalEvents = const [],
     this.routeFriction = const RouteFrictionPayload(),
     this.candidateSource,
   });
@@ -259,6 +304,7 @@ class GoogleRoute {
       calmSignals: CalmSignals.fromJson(
         json['calmSignals'] as Map<String, dynamic>?,
       ),
+      calmSignalEvents: parseCalmSignalEvents(json['calmSignalEvents']),
       routeFriction: RouteFrictionPayload.fromJson(
         json['routeFriction'] as Map<String, dynamic>?,
       ),
@@ -283,6 +329,7 @@ class ScoredRoute {
   final bool usesDelayProxy;
   final int congestedPct;
   final CalmSignals calmSignals;
+  final List<CalmSignalEvent> calmSignalEvents;
   final RouteFrictionPayload routeFriction;
   final String? candidateSource;
   final double signalDelaySeconds;
@@ -306,6 +353,7 @@ class ScoredRoute {
     required this.usesDelayProxy,
     required this.congestedPct,
     this.calmSignals = const CalmSignals(),
+    this.calmSignalEvents = const [],
     this.routeFriction = const RouteFrictionPayload(),
     this.candidateSource,
     this.signalDelaySeconds = 0,
@@ -464,6 +512,26 @@ double freeFlowMps(double totalM, int staticSeconds) {
   return _defaultFreeFlowMps;
 }
 
+/// Implied uncongested speed for a scored route.
+double inferredFreeFlowMps(ScoredRoute route) {
+  final staticSeconds = route.trafficDelay > 0
+      ? route.seconds - route.trafficDelay
+      : route.seconds;
+  return freeFlowMps(route.totalM, staticSeconds);
+}
+
+/// Approximate speed for a traffic band relative to free-flow.
+double bandSpeedMps(SpeedBand band, double freeFlow) {
+  switch (band) {
+    case SpeedBand.slow:
+      return freeFlow * _segmentSlowSpeedFactor;
+    case SpeedBand.trafficJam:
+      return freeFlow * _segmentJamSpeedFactor;
+    case SpeedBand.normal:
+      return freeFlow;
+  }
+}
+
 double segmentDelaySeconds(double slowM, double jamM, double freeFlowMps) {
   final speed = freeFlowMps <= 0 ? _defaultFreeFlowMps : freeFlowMps;
   var extra = 0.0;
@@ -546,7 +614,10 @@ String? disqualifyRoute(ScoredRoute route) {
   if (route.calmSignals.trafficSignals > 15 && km > 0 && km < 3) {
     return 'too_many_lights_short_route';
   }
-  if (route.routeFriction.stopStartChains >= 4) {
+  final lights = route.calmSignals.trafficSignals;
+  final chains = route.routeFriction.stopStartChains;
+  final chainLimit = math.max(12, (lights * 0.55).ceil());
+  if (chains >= chainLimit && km > 0 && km < 4) {
     return 'too_many_stop_start_chains';
   }
   return null;
@@ -669,6 +740,7 @@ ScoredRoute scoreRoute(
         ? (total > 0 ? ((slow + jam) / total * 100).round() : 0)
         : (seconds > 0 ? (trafficDelay / seconds * 100).round() : 0),
     calmSignals: signals,
+    calmSignalEvents: route.calmSignalEvents,
     routeFriction: friction,
     candidateSource: route.candidateSource,
     signalDelaySeconds: signalDelay,
@@ -692,6 +764,7 @@ ScoredRoute scoreRoute(
     usesDelayProxy: scored.usesDelayProxy,
     congestedPct: scored.congestedPct,
     calmSignals: scored.calmSignals,
+    calmSignalEvents: scored.calmSignalEvents,
     routeFriction: scored.routeFriction,
     candidateSource: scored.candidateSource,
     signalDelaySeconds: scored.signalDelaySeconds,

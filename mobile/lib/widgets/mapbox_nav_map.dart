@@ -4,6 +4,7 @@ import 'package:mapbox_maps_flutter/mapbox_maps_flutter.dart';
 import '../core/geo.dart';
 import '../core/route_scoring.dart';
 import '../theme/glide_theme.dart';
+import 'mapbox_calm_signal_markers.dart';
 import 'mapbox_nav_puck.dart';
 import 'mapbox_route_renderer.dart';
 import 'mapbox_style.dart';
@@ -36,6 +37,7 @@ class _MapboxNavMapWidgetState extends State<MapboxNavMapWidget>
   MapboxMap? _mapboxMap;
   late final NavFollowEngine _followEngine;
   final MapboxRouteRenderer _routeRenderer = MapboxRouteRenderer();
+  final MapboxCalmSignalMarkers _calmSignals = MapboxCalmSignalMarkers();
   final MapboxNavPuck _navPuck = MapboxNavPuck();
   final MapboxDestinationMarker _destination = MapboxDestinationMarker();
 
@@ -105,6 +107,7 @@ class _MapboxNavMapWidgetState extends State<MapboxNavMapWidget>
     if (map == null) return;
 
     await _routeRenderer.attach(map, _colors);
+    await _calmSignals.attach(map, _colors);
     await _navPuck.attach(map);
     await _destination.attach(map);
 
@@ -119,6 +122,9 @@ class _MapboxNavMapWidgetState extends State<MapboxNavMapWidget>
       traveledThrough: widget.follow?.routeIndex ?? 0,
       drivenPath: widget.drivenPath,
       colors: _colors,
+    );
+    await _calmSignals.update(
+      events: widget.route?.calmSignalEvents ?? const [],
     );
   }
 

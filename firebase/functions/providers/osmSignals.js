@@ -45,17 +45,104 @@ function cumulativeDistances(points) {
   return dist;
 }
 
-function distanceAlongRoute(points, cumDist, node) {
-  let best = Infinity;
-  let bestAlong = 0;
-  for (let i = 0; i < points.length; i++) {
-    const d = haversineM(points[i], node);
-    if (d < best) {
-      best = d;
-      bestAlong = cumDist[i] ?? 0;
+function bearingDeg(a, b) {
+  const lat1 = (a.lat * Math.PI) / 180;
+  const lat2 = (b.lat * Math.PI) / 180;
+  const dLng = ((b.lng - a.lng) * Math.PI) / 180;
+  const y = Math.sin(dLng) * Math.cos(lat2);
+  const x =
+    Math.cos(lat1) * Math.sin(lat2) -
+    Math.sin(lat1) * Math.cos(lat2) * Math.cos(dLng);
+  return ((Math.atan2(y, x) * 180) / Math.PI + 360) % 360;
+}
+
+function relativeBearingDeg(forwardDeg, toDeg) {
+  return ((toDeg - forwardDeg + 540) % 360) - 180;
+}
+
+function pointToSegmentProjection(pt, a, b) {
+  const dx = b.lng - a.lng;
+  const dy = b.lat - a.lat;
+  const len2 = dx * dx + dy * dy;
+  let t = 0;
+  if (len2 > 0) {
+    t = Math.max(
+      0,
+      Math.min(1, ((pt.lng - a.lng) * dx + (pt.lat - a.lat) * dy) / len2),
+    );
+  }
+  const foot = { lat: a.lat + t * dy, lng: a.lng + t * dx };
+  return { distanceM: haversineM(pt, foot), t, foot };
+}
+
+function snapToRoutePolyline(points, cumDist, node) {
+  let best = { distanceM: Infinity };
+  for (let i = 0; i < points.length - 1; i++) {
+    const proj = pointToSegmentProjection(node, points[i], points[i + 1]);
+    if (proj.distanceM < best.distanceM) {
+      const along =
+        (cumDist[i] ?? 0) + proj.t * ((cumDist[i + 1] ?? 0) - (cumDist[i] ?? 0));
+      best = {
+        distanceM: proj.distanceM,
+        alongRouteM: along,
+        segmentIndex: i,
+        foot: proj.foot,
+        segStart: points[i],
+        segEnd: points[i + 1],
+      };
     }
   }
-  return { distanceM: best, alongRouteM: bestAlong };
+  return best;
+}
+
+/**
+ * Keep OSM nodes that apply to this route's travel direction (right-hand traffic).
+ * Opposite-direction lights/stops on the other carriageway or left roadside are dropped.
+ * Bumps are bidirectional but deduped later.
+ */
+function nodeAppliesToTravelDirection(snap, node, type) {
+  if (snap.distanceM > PROXIMITY_M) return false;
+  if (type === 'bump') return true;
+
+  const forward = bearingDeg(snap.segStart, snap.segEnd);
+  const toNode = bearingDeg(snap.foot, node);
+  const rel = relativeBearingDeg(forward, toNode);
+  const lateralM = haversineM(snap.foot, node);
+
+  // Overhead / centerline signals at intersections.
+  if (lateralM <= 6 && Math.abs(rel) <= 35) return true;
+
+  // Right-hand traffic: your approach controls sit ahead-right to abeam-right.
+  if (rel >= 10 && rel <= 155 && lateralM <= PROXIMITY_M) return true;
+
+  // Slightly ahead on the driven lane center.
+  if (rel >= -10 && rel <= 25 && lateralM <= 5) return true;
+
+  // Opposite-direction roadside: left of travel with meaningful offset.
+  if (rel <= -35 && lateralM > 2.5) return false;
+  if (rel >= 155 && lateralM > 2.5) return false;
+
+  return lateralM <= PROXIMITY_M * 0.7;
+}
+
+function dedupePositionedEvents(events, minAlongSepM) {
+  const sorted = [...events].sort(
+    (a, b) => a.distanceAlongRouteM - b.distanceAlongRouteM,
+  );
+  const out = [];
+  for (const event of sorted) {
+    const dup = out.find(
+      (o) =>
+        Math.abs(o.distanceAlongRouteM - event.distanceAlongRouteM) < minAlongSepM,
+    );
+    if (!dup) out.push(event);
+  }
+  return out;
+}
+
+function distanceAlongRoute(points, cumDist, node) {
+  const snap = snapToRoutePolyline(points, cumDist, node);
+  return { distanceM: snap.distanceM, alongRouteM: snap.alongRouteM };
 }
 
 function countNearRoute(nodes, points) {
@@ -82,19 +169,18 @@ function positionedNodesNearRoute(nodes, points, cumDist, type) {
   for (const node of nodes) {
     const key = `${node.lat.toFixed(5)},${node.lng.toFixed(5)}`;
     if (matched.has(key)) continue;
-    const snap = distanceAlongRoute(points, cumDist, node);
-    if (snap.distanceM <= PROXIMITY_M) {
-      matched.add(key);
-      out.push({
-        type,
-        lat: node.lat,
-        lng: node.lng,
-        distanceAlongRouteM: Math.round(snap.alongRouteM),
-      });
-    }
+    const snap = snapToRoutePolyline(points, cumDist, node);
+    if (!nodeAppliesToTravelDirection(snap, node, type)) continue;
+    matched.add(key);
+    out.push({
+      type,
+      lat: node.lat,
+      lng: node.lng,
+      distanceAlongRouteM: Math.round(snap.alongRouteM),
+    });
   }
-  out.sort((a, b) => a.distanceAlongRouteM - b.distanceAlongRouteM);
-  return out;
+  const minSep = type === 'bump' ? 14 : 9;
+  return dedupePositionedEvents(out, minSep);
 }
 
 function buildCalmSignals({ trafficSignals, stopSigns, speedBumps, turns, distanceMeters }) {
@@ -355,9 +441,9 @@ async function featuresAlongRoute(points, turnCount, distanceMeters, opts = {}) 
     };
   }
 
-  const lightEvents = positionedNodesNearRoute(nodes.signals, sampled, cumDist, 'light');
-  const stopEvents = positionedNodesNearRoute(nodes.stops, sampled, cumDist, 'stop');
-  const bumpEvents = positionedNodesNearRoute(nodes.bumps, sampled, cumDist, 'bump');
+  const lightEvents = positionedNodesNearRoute(nodes.signals, points, cumDist, 'light');
+  const stopEvents = positionedNodesNearRoute(nodes.stops, points, cumDist, 'stop');
+  const bumpEvents = positionedNodesNearRoute(nodes.bumps, points, cumDist, 'bump');
   const events = [...lightEvents, ...stopEvents, ...bumpEvents].sort(
     (a, b) => a.distanceAlongRouteM - b.distanceAlongRouteM,
   );
@@ -398,6 +484,9 @@ module.exports = {
   pointsFromEncodedPolyline,
   buildCalmSignals,
   positionedNodesNearRoute,
+  snapToRoutePolyline,
+  nodeAppliesToTravelDirection,
+  dedupePositionedEvents,
   computeRoadQualityPenaltySeconds,
   matchWaySegmentsToRoute,
 };

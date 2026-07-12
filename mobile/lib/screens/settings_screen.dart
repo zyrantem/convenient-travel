@@ -68,7 +68,7 @@ class SettingsScreen extends StatelessWidget {
           const SizedBox(height: 4),
           Text(
             l.text(
-              'Fine-tune how much each type of interruption affects your flow score and route picks.',
+              'Fine-tune how much each type of interruption affects your drive feel and route picks.',
             ),
             style: TextStyle(color: c.ink3, fontSize: 13, height: 1.35),
           ),

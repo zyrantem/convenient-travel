@@ -4,6 +4,7 @@ import 'detour_tracker.dart';
 import 'geo.dart';
 import 'navigation_engine.dart';
 import 'route_scoring.dart';
+import 'speed_tracker.dart';
 import 'trip_tracker.dart';
 
 /// Minimum time below the stop speed before a pause counts as a stop.
@@ -26,12 +27,14 @@ class TripResult {
   final TripStopSummary stops;
   final List<DetourSegment> detours;
   final List<LatLng> drivenPath;
+  final SpeedSummary speed;
 
   const TripResult({
     required this.progress,
     required this.stops,
     this.detours = const [],
     this.drivenPath = const [],
+    this.speed = SpeedSummary.empty,
   });
 }
 

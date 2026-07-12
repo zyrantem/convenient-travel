@@ -63,8 +63,15 @@ void main() {
         'turnBreakdown': {'unprotectedLeft': 1, 'merge': 1},
       },
       'candidateSource': 'fast',
+      'calmSignalEvents': [
+        {'type': 'light', 'lat': 51.11, 'lng': 17.04, 'distanceAlongRouteM': 120},
+        {'type': 'stop', 'lat': 51.12, 'lng': 17.05, 'distanceAlongRouteM': 340},
+      ],
     });
     expect(route.calmSignals.trafficSignals, 5);
+    expect(route.calmSignalEvents.length, 2);
+    expect(route.calmSignalEvents.first.kind, CalmSignalKind.light);
+    expect(route.calmSignalEvents.last.kind, CalmSignalKind.stop);
     expect(route.typicalDuration, '580s');
     expect(route.routeFriction.lightClusters, 1);
     expect(route.candidateSource, 'fast');
@@ -143,6 +150,24 @@ void main() {
     expect(disqualifyRoute(bad), 'too_many_lights_short_route');
   });
 
+  test('disqualifyRoute rejects extreme stop-start chains on short routes', () {
+    final bad = _minimalScored(
+      lights: 10,
+      meters: 3500,
+      stopStartChains: 15,
+    );
+    expect(disqualifyRoute(bad), 'too_many_stop_start_chains');
+  });
+
+  test('disqualifyRoute allows typical urban light spacing', () {
+    final urban = _minimalScored(
+      lights: 34,
+      meters: 11000,
+      stopStartChains: 8,
+    );
+    expect(disqualifyRoute(urban), isNull);
+  });
+
   test('rankRoutes puts disqualified routes last', () {
     final good = _minimalScored(calmMetric: 50, flowScore: 90);
     final badBase = _minimalScored(
@@ -150,7 +175,7 @@ void main() {
       flowScore: 95,
       lights: 20,
       meters: 2000,
-      stopStartChains: 5,
+      stopStartChains: 15,
     );
     final bad = ScoredRoute(
       pts: badBase.pts,

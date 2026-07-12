@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../core/drive_feel_rating.dart';
 import '../core/format.dart';
+import '../core/home_forecast_copy.dart';
 import '../core/route_comparison.dart';
 import '../core/route_stats.dart';
 import '../services/storage.dart';
@@ -10,7 +12,7 @@ import '../theme/glide_theme.dart';
 import '../widgets/address_autocomplete_field.dart';
 import '../widgets/calm_signal_chips.dart';
 import '../widgets/congestion_legend.dart';
-import '../widgets/gauge.dart';
+import '../widgets/drive_feel_badge.dart';
 import '../widgets/glide_ui.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -300,15 +302,19 @@ class _HomeScreenState extends State<HomeScreen> {
     required bool hasForecast,
   }) {
     final l = app.l10n;
+    final route = hasForecast ? app.calmRoute! : null;
+    final driveFeel = route != null
+        ? computeDriveFeelRatingRelative(route, app.routes)
+        : null;
     final badgeLabel = app.loading
         ? l.text('Checking...')
-        : hasForecast
-        ? l.text('Flowing now')
+        : hasForecast && driveFeel != null
+        ? forecastStatusLabel(driveFeel, polish: l.isPolish)
         : awaitingTrip
         ? l.text('Waiting')
         : l.text('No route');
-    final badgeColor = hasForecast
-        ? c.reward
+    final badgeColor = hasForecast && driveFeel != null
+        ? forecastStatusColor(driveFeel, c)
         : awaitingTrip
         ? c.ink3
         : c.hazard;
@@ -320,8 +326,8 @@ class _HomeScreenState extends State<HomeScreen> {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             IconLabel(
-              icon: hasForecast
-                  ? Icons.waves_rounded
+              icon: hasForecast && driveFeel != null
+                  ? forecastStatusIcon(driveFeel)
                   : awaitingTrip
                   ? Icons.more_horiz_rounded
                   : Icons.error_outline_rounded,
@@ -351,21 +357,24 @@ class _HomeScreenState extends State<HomeScreen> {
                       999,
                     );
               final arrival = formatArrivalFromSeconds(route.seconds);
-              final flowScore = route.flowScore;
+              final driveFeel = computeDriveFeelRatingRelative(route, app.routes);
               final tradeoff = formatTradeoffVsFastest(
                 route,
                 fastest,
                 polish: l.isPolish,
               );
-              final slowPatch = stats.slowStretches == 0
-                  ? l.text('No meaningful traffic slowdowns expected.')
-                  : stats.slowStretches == 1
-                  ? l.isPolish
-                        ? 'Jeden wolniejszy odcinek${app.choppyHint != null ? ' w pobliżu ${app.choppyHint}' : ''}; dalej powinno być płynnie.'
-                        : 'One slow patch${app.choppyHint != null ? ' near ${app.choppyHint}' : ''}; the rest should flow.'
-                  : l.isPolish
-                  ? '${l.slowPatches(stats.slowStretches)}; większość trasy powinna być płynna.'
-                  : '${stats.slowStretches} short slow patches; most of the route should flow.';
+              final reasonTitle = calmPickReasonTitle(
+                route,
+                fastest,
+                polish: l.isPolish,
+                pool: app.routes,
+              );
+              final reasonDetail = calmPickReasonDetail(
+                route,
+                fastest,
+                l,
+                pool: app.routes,
+              );
 
               return Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -376,38 +385,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       SizedBox(
                         width: 118,
                         height: 118,
-                        child: Stack(
-                          alignment: Alignment.center,
-                          children: [
-                            GaugeWidget(
-                              value: flowScore,
-                              size: 112,
-                              gradientId: 'home',
-                            ),
-                            Column(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Text(
-                                  '$flowScore',
-                                  style: sora(
-                                    fontSize: 27,
-                                    fontWeight: FontWeight.w900,
-                                    color: c.ink,
-                                    letterSpacing: -1,
-                                  ),
-                                ),
-                                Text(
-                                  l.text('FLOW SCORE'),
-                                  style: sora(
-                                    fontSize: 7,
-                                    fontWeight: FontWeight.w900,
-                                    color: c.ink2,
-                                    letterSpacing: .8,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ],
+                        child: DriveFeelBadge(
+                          rating: driveFeel,
+                          size: 112,
                         ),
                       ),
                       const SizedBox(width: 18),
@@ -467,10 +447,8 @@ class _HomeScreenState extends State<HomeScreen> {
                     c,
                     icon: Icons.waves_rounded,
                     color: c.reward,
-                    title: l.isPolish
-                        ? 'Wynik płynności: $flowScore/100'
-                        : 'Flow score: $flowScore/100',
-                    detail: slowPatch,
+                    title: reasonTitle,
+                    detail: reasonDetail,
                   ),
                   const SizedBox(height: 18),
                   _routeReason(
@@ -479,9 +457,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         ? Icons.bolt_rounded
                         : Icons.balance_rounded,
                     color: c.flow,
-                    title: extraMinutes == 0
-                        ? l.text('No time trade-off')
-                        : l.text('A calmer trade-off'),
+                    title: timeTradeoffTitle(extraMinutes, l),
                     detail: tradeoff,
                   ),
                   const SizedBox(height: 18),
@@ -511,7 +487,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     label: Text(
                       showRouteDetails
                           ? l.text('Hide route details')
-                          : l.text('How the score is calculated'),
+                          : l.text('How this route feels'),
                       style: const TextStyle(fontWeight: FontWeight.w900),
                     ),
                   ),
@@ -527,7 +503,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         const SizedBox(height: 8),
                         Text(
                           l.text(
-                            'Glide weighs traffic, stops, lights, bumps and turns to estimate how often the drive will interrupt your momentum.',
+                            'Glide weighs traffic, stops, lights, bumps and turns to estimate how the drive will feel. Items you care about most are highlighted.',
                           ),
                           style: TextStyle(
                             color: c.ink2,
@@ -538,7 +514,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         const SizedBox(height: 16),
                         CongestionBreakdownBar(route: route),
                         const SizedBox(height: 16),
-                        CalmSignalChips(route: route),
+                        CalmSignalChips(route: route, showTrafficChip: false),
                       ],
                     ),
                   ),

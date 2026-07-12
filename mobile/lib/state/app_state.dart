@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 
+import '../core/drive_feel_rating.dart';
 import '../core/format.dart';
 import '../core/app_localizations.dart';
 import '../core/profile_from_route.dart';
@@ -91,7 +92,9 @@ class AppState extends ChangeNotifier {
     }
     return ranked.length > 2 ? ranked[2] : null;
   }
-  int get homeScore => calmRoute?.flowScore ?? 0;
+  int get homeScore => calmRoute == null
+      ? 0
+      : computeDriveFeelRatingRelative(calmRoute!, routes).gaugeValue;
 
   bool get hasCommuteForecast =>
       destinationAddress.trim().isNotEmpty &&
@@ -124,7 +127,7 @@ class AppState extends ChangeNotifier {
   int get smoothCommuteStreak {
     var streak = 0;
     for (var i = commuteHistory.length - 1; i >= 0; i--) {
-      if (commuteHistory[i].score >= 80) {
+      if (normalizeCommuteFeelLevel(commuteHistory[i].score) >= 4) {
         streak++;
       } else {
         break;
@@ -262,7 +265,9 @@ class AppState extends ChangeNotifier {
     screen = next;
     if (next != 'report') animScore = 0;
     if (next == 'report' && selectedRoute != null && routes.isNotEmpty) {
-      _countUp(selectedRoute!.flowScore);
+      _countUp(
+        computeDriveFeelRatingRelative(selectedRoute!, routes).gaugeValue,
+      );
     }
     notifyListeners();
     if (next == 'home' || next == 'preview') {
@@ -382,8 +387,16 @@ class AppState extends ChangeNotifier {
       routes = [];
       routesAvailable = false;
       selectedRoute = null;
-      routeError = e.toString().contains('ROUTE_BACKEND_UNAVAILABLE')
+      final msg = e.toString();
+      routeError = msg.contains('ROUTE_BACKEND_UNAVAILABLE')
           ? 'Cannot reach route server. Check your connection.'
+          : msg.contains('API_AUTH_UNAVAILABLE') ||
+                msg.contains('App Check') ||
+                msg.contains('Authorization') ||
+                msg.contains('Unauthorized') ||
+                msg.contains('Invalid App Check') ||
+                msg.contains('401')
+          ? 'App security check failed. Reinstall with a debug build, or enable App Attest in Firebase.'
           : 'Could not load routes. Try again.';
     } finally {
       loading = false;
@@ -627,7 +640,10 @@ class AppState extends ChangeNotifier {
         progress.hasStartedDriving &&
         (progress.completed || progress.completionFraction >= 0.4);
     if (shouldRecord && selectedRoute != null && routes.isNotEmpty) {
-      commuteHistory = await _storage.recordCommute(selectedRoute!);
+      commuteHistory = await _storage.recordCommute(
+        selectedRoute!,
+        pool: routes,
+      );
     }
     go('report');
   }

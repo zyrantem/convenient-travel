@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../core/format.dart';
 import '../core/navigation_engine.dart';
 import '../core/reroute.dart';
+import '../core/route_speed.dart';
 import '../services/geolocation.dart';
 import '../services/route_api.dart';
 import '../state/app_state.dart';
@@ -118,6 +119,13 @@ class _NavigationScreenState extends State<NavigationScreen> {
         : route != null
         ? formatArrivalFromSeconds(route.seconds)
         : '--:--';
+
+    final speedEstimate =
+        route != null ? computeRouteSpeedEstimate(route) : null;
+    final showLiveSpeed =
+        _live.isDriving && _live.gpsStatus == GpsStatus.active;
+    final currentSpeed = _live.currentSpeedMps;
+    final liveMedian = _live.liveMedianSpeedMps;
 
     final currentStep =
         route != null &&
@@ -384,6 +392,30 @@ class _NavigationScreenState extends State<NavigationScreen> {
                             fontWeight: FontWeight.w700,
                           ),
                         ),
+                        if (showLiveSpeed && currentSpeed != null) ...[
+                          const SizedBox(height: 6),
+                          Text(
+                            speedEstimate == null
+                                ? formatSpeedKmh(currentSpeed)
+                                : l.replace(
+                                    '{current} now · avg {median} · est {estimate}',
+                                    {
+                                      'current': formatSpeedKmh(currentSpeed),
+                                      'median': formatSpeedKmh(
+                                        liveMedian ?? currentSpeed,
+                                      ),
+                                      'estimate': formatSpeedKmh(
+                                        speedEstimate.averageMps,
+                                      ),
+                                    },
+                                  ),
+                            style: TextStyle(
+                              color: c.flow2,
+                              fontWeight: FontWeight.w800,
+                              fontSize: 13,
+                            ),
+                          ),
+                        ],
                       ],
                     ),
                   ),

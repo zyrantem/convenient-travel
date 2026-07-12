@@ -2,20 +2,169 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../config/env.dart';
+import '../core/drive_feel_rating.dart';
 import '../core/format.dart';
-import '../core/route_comparison.dart';
+import '../core/route_scoring.dart';
+import '../core/route_speed.dart';
 import '../core/route_stats.dart';
 import '../state/app_state.dart';
 import '../theme/glide_theme.dart';
-import '../widgets/gauge.dart';
+import '../widgets/drive_feel_badge.dart';
 import '../widgets/glide_ui.dart';
 import '../widgets/calm_signal_chips.dart';
 import '../widgets/congestion_legend.dart';
 import '../widgets/mapbox_preview_map.dart';
 import '../widgets/nav_map.dart';
 
-class RoutePreviewScreen extends StatelessWidget {
+class RoutePreviewScreen extends StatefulWidget {
   const RoutePreviewScreen({super.key});
+
+  @override
+  State<RoutePreviewScreen> createState() => _RoutePreviewScreenState();
+}
+
+class _RoutePreviewOption {
+  final String pick;
+  final ScoredRoute route;
+  final String title;
+  final String subtitle;
+  final String pillLabel;
+  final Color pillColor;
+  final ScoredRoute? trafficCompareBaseline;
+  final bool baselineIsSmoother;
+  final bool showTrafficChip;
+
+  const _RoutePreviewOption({
+    required this.pick,
+    required this.route,
+    required this.title,
+    required this.subtitle,
+    required this.pillLabel,
+    required this.pillColor,
+    this.trafficCompareBaseline,
+    this.baselineIsSmoother = false,
+    this.showTrafficChip = true,
+  });
+}
+
+class _RoutePreviewScreenState extends State<RoutePreviewScreen> {
+  PageController? _pageController;
+  int _pageCount = 0;
+  int _currentPage = 0;
+
+  @override
+  void dispose() {
+    _pageController?.dispose();
+    super.dispose();
+  }
+
+  void _ensurePageController(int count, int initialPage) {
+    if (_pageController != null && _pageCount == count) return;
+    _pageController?.dispose();
+    _pageController = PageController(
+      initialPage: initialPage.clamp(0, count - 1),
+    );
+    _pageCount = count;
+    _currentPage = initialPage.clamp(0, count - 1);
+  }
+
+  int _initialPageIndex(List<_RoutePreviewOption> options, String pick) {
+    final idx = options.indexWhere((o) => o.pick == pick);
+    return idx >= 0 ? idx : 0;
+  }
+
+  void _selectOption(AppState app, _RoutePreviewOption option) {
+    switch (option.pick) {
+      case 'fast':
+        app.selectFastRoute();
+      case 'alternate':
+        app.selectAlternateRoute(option.route);
+      default:
+        app.selectSmoothRoute();
+    }
+  }
+
+  List<_RoutePreviewOption> _buildOptions(AppState app) {
+    final l = app.l10n;
+    final c = GlideTheme.of(context);
+    final calm = app.calmRoute!;
+    final fastest = app.fastestRoute;
+    final third = app.thirdRouteOption;
+    final calmMin = formatMinutes(calm.seconds);
+    final calmArrival = formatArrivalFromSeconds(calm.seconds);
+
+    if (app.previewState == 'tradeoff' && fastest != null) {
+      final fastMin = formatMinutes(fastest.seconds);
+      final minutesDelta =
+          (int.tryParse(fastMin) ?? 0) - (int.tryParse(calmMin) ?? 0);
+
+      final options = <_RoutePreviewOption>[
+        _RoutePreviewOption(
+          pick: 'smooth',
+          route: calm,
+          title: l.text('Smoother route'),
+          subtitle: l.isPolish
+              ? '$calmMin min, na miejscu o $calmArrival'
+              : '$calmMin min, arrives $calmArrival',
+          pillLabel: l.text('Recommended'),
+          pillColor: c.reward,
+          showTrafficChip: false,
+        ),
+        _RoutePreviewOption(
+          pick: 'fast',
+          route: fastest,
+          title: l.isPolish
+              ? 'Najszybsza trasa, $fastMin min'
+              : 'Fastest route, $fastMin min',
+          subtitle: minutesDelta > 0
+              ? (l.isPolish
+                    ? 'O $minutesDelta min szybciej, ale ruch będzie znacznie bardziej rwany.'
+                    : '$minutesDelta min quicker, but a lot more stop-and-go.')
+              : l.text('About the same time, with more stop-and-go.'),
+          pillLabel: l.text('Time first'),
+          pillColor: c.choppy,
+          trafficCompareBaseline: calm,
+          baselineIsSmoother: true,
+        ),
+      ];
+
+      if (third != null) {
+        final thirdFeel = computeDriveFeelRatingRelative(third, app.routes);
+        final thirdFeelLabel = localizedDriveFeelLongLabel(
+          thirdFeel.longLabelKey,
+          polish: l.isPolish,
+        );
+        options.add(
+          _RoutePreviewOption(
+            pick: 'alternate',
+            route: third,
+            title: l.text('Another option'),
+            subtitle:
+                '${formatMinutes(third.seconds)} min · $thirdFeelLabel',
+            pillLabel: l.text('Alternative'),
+            pillColor: c.flow2,
+            trafficCompareBaseline: calm,
+            baselineIsSmoother: true,
+          ),
+        );
+      }
+      return options;
+    }
+
+    return [
+      _RoutePreviewOption(
+        pick: 'smooth',
+        route: calm,
+        title: l.text('Best route right now'),
+        subtitle: l.isPolish
+            ? '$calmMin min, na miejscu o $calmArrival, przez większość drogi płynnie'
+            : '$calmMin min, arrives $calmArrival, steady most of the way',
+        pillLabel: l.text('Recommended'),
+        pillColor: c.reward,
+        showTrafficChip: false,
+      ),
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -65,25 +214,15 @@ class RoutePreviewScreen extends StatelessWidget {
       );
     }
 
-    final calm = app.calmRoute!;
-    final fastest = app.fastestRoute;
-    final third = app.thirdRouteOption;
-    final calmStats = computeRouteStats(calm);
-    final calmFlowScore = calm.flowScore;
-    final fastStats = fastest != null ? computeRouteStats(fastest) : calmStats;
-    final fastFlowScore = fastest?.flowScore ?? calmFlowScore;
-    final calmMin = formatMinutes(calm.seconds);
-    final fastMin = fastest != null ? formatMinutes(fastest.seconds) : calmMin;
-    final calmArrival = formatArrivalFromSeconds(calm.seconds);
-    final activeRoute = app.previewPick == 'fast' && fastest != null
-        ? fastest
-        : app.previewPick == 'alternate' && app.selectedRoute != null
-        ? app.selectedRoute!
-        : calm;
+    final options = _buildOptions(app);
+    final initialPage = _initialPageIndex(options, app.previewPick);
+    _ensurePageController(options.length, initialPage);
+
+    final activeOption = options[_currentPage.clamp(0, options.length - 1)];
+    final activeRoute = activeOption.route;
     final activeMin = formatMinutes(activeRoute.seconds);
     final activeArrival = formatArrivalFromSeconds(activeRoute.seconds);
-    final minutesDelta =
-        (int.tryParse(fastMin) ?? 0) - (int.tryParse(calmMin) ?? 0);
+    final activeSpeed = computeRouteSpeedEstimate(activeRoute);
 
     return GlideScaffold(
       safeArea: false,
@@ -116,7 +255,7 @@ class RoutePreviewScreen extends StatelessWidget {
                   left: 20,
                   bottom: 16,
                   child: Text(
-                    '${formatDistance(activeRoute.meters)} · $activeMin min',
+                    '${formatDistance(activeRoute.meters)} · $activeMin min · ${formatSpeedKmh(activeSpeed.averageMps)}',
                     style: sora(
                       fontSize: 20,
                       fontWeight: FontWeight.w900,
@@ -132,328 +271,115 @@ class RoutePreviewScreen extends StatelessWidget {
               ],
             ),
           ),
+          if (options.length > 1) ...[
+            const SizedBox(height: 10),
+            _RoutePageDots(
+              count: options.length,
+              index: _currentPage,
+              labels: options.map((o) => o.pillLabel).toList(),
+              colors: options.map((o) => o.pillColor).toList(),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              l.isPolish
+                  ? 'Przesuń, aby porównać trasy'
+                  : l.text('Swipe to compare routes'),
+              style: TextStyle(
+                color: c.ink3,
+                fontSize: 11,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ],
           Expanded(
-            child: ListView(
-              padding: const EdgeInsets.all(16),
-              children: [
-                if (app.previewState == 'tradeoff' && fastest != null) ...[
-                  GlideCard(
-                    selected: app.previewPick == 'smooth',
-                    onTap: app.selectSmoothRoute,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(
-                          children: [
-                            SizedBox(
-                              width: 74,
-                              height: 74,
-                              child: Stack(
-                                alignment: Alignment.center,
-                                children: [
-                                  GaugeWidget(
-                                    value: calmFlowScore,
-                                    size: 74,
-                                    gradientId: 'pvs',
-                                  ),
-                                  Text(
-                                    '$calmFlowScore',
-                                    style: TextStyle(
-                                      fontWeight: FontWeight.w800,
-                                      color: c.ink,
-                                    ),
-                                  ),
-                                ],
+            child: PageView.builder(
+              controller: _pageController,
+              itemCount: options.length,
+              onPageChanged: (index) {
+                setState(() => _currentPage = index);
+                _selectOption(app, options[index]);
+              },
+              itemBuilder: (context, index) {
+                final option = options[index];
+                final route = option.route;
+                final feel = computeDriveFeelRatingRelative(route, app.routes);
+                final stats = computeRouteStats(route);
+                final speed = computeRouteSpeedEstimate(route);
+                final feelLabel = localizedDriveFeelLongLabel(
+                  feel.longLabelKey,
+                  polish: l.isPolish,
+                );
+                final min = formatMinutes(route.seconds);
+
+                return ListView(
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+                  children: [
+                    _RouteSummaryCard(
+                      badgeSize: 92,
+                      feel: feel,
+                      title: option.title,
+                      subtitle: option.subtitle,
+                      accentColor: option.pick == 'smooth' ? c.flow : c.ink3,
+                      metrics: option.pick == 'smooth' &&
+                              app.previewState != 'tradeoff'
+                          ? [
+                              _MetricData(
+                                value: '$min min',
+                                label: l.text('travel time'),
+                                icon: Icons.schedule_rounded,
                               ),
-                            ),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text(
-                                    l.text('Smoother route'),
-                                    style: TextStyle(
-                                      color: c.flow,
-                                      fontWeight: FontWeight.w700,
-                                    ),
-                                  ),
-                                  Text(
-                                    l.text('Easier drive'),
-                                    style: TextStyle(
-                                      color: c.ink,
-                                      fontWeight: FontWeight.w800,
-                                      fontSize: 17,
-                                    ),
-                                  ),
-                                  Text(
-                                    l.isPolish
-                                        ? '$calmMin min, na miejscu o $calmArrival'
-                                        : '$calmMin min, arrives $calmArrival',
-                                    style: TextStyle(color: c.ink2),
-                                  ),
-                                ],
+                              _MetricData(
+                                value: formatDistance(route.meters),
+                                label: l.text('distance'),
+                                icon: Icons.route_rounded,
+                                color: c.flow2,
                               ),
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 16),
-                        Row(
-                          children: [
-                            MetricTile(
-                              value: '$calmMin min',
-                              label: l.text('travel time'),
-                              icon: Icons.schedule_rounded,
-                            ),
-                            const SizedBox(width: 10),
-                            MetricTile(
-                              value: '$calmFlowScore',
-                              label: l.text('flow score'),
-                              icon: Icons.waves_rounded,
-                              color: c.reward,
-                            ),
-                            const SizedBox(width: 10),
-                            MetricTile(
-                              value: '${calmStats.slowStretches}',
-                              label: l.text('slow patches'),
-                              icon: Icons.traffic_rounded,
-                              color: c.choppy,
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 10),
-                        Text(
-                          calmStats.slowStretches == 0
-                              ? l.text('Steady traffic for the full route.')
-                              : l.isPolish
-                              ? '${l.slowPatches(calmStats.slowStretches)} w jednym miejscu; poza tym płynnie.'
-                              : '${calmStats.slowStretches} concentrated slow ${calmStats.slowStretches == 1 ? 'patch' : 'patches'}; otherwise steady.',
-                          style: TextStyle(
-                            color: c.ink2,
-                            height: 1.4,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        const SizedBox(height: 12),
-                        CongestionBreakdownBar(route: calm),
-                        const SizedBox(height: 10),
-                        CalmSignalChips(route: calm),
-                      ],
-                    ),
-                  ),
-                  const SectionDivider(),
-                  GlideCard(
-                    selected: app.previewPick == 'fast',
-                    onTap: app.selectFastRoute,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(
-                          children: [
-                            SizedBox(
-                              width: 74,
-                              height: 74,
-                              child: Stack(
-                                alignment: Alignment.center,
-                                children: [
-                                  GaugeWidget(
-                                    value: fastFlowScore,
-                                    size: 74,
-                                    gradientId: 'pvf',
-                                  ),
-                                  Text(
-                                    '$fastFlowScore',
-                                    style: TextStyle(
-                                      fontWeight: FontWeight.w800,
-                                      color: c.ink2,
-                                    ),
-                                  ),
-                                ],
+                              _MetricData(
+                                value: feelLabel,
+                                label: l.text('drive feel'),
+                                icon: Icons.waves_rounded,
+                                color: feel.color(c),
                               ),
-                            ),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text(
-                                    l.isPolish
-                                        ? 'Najszybsza trasa, $fastMin min'
-                                        : 'Fastest route, $fastMin min',
-                                    style: TextStyle(
-                                      color: c.ink3,
-                                      fontWeight: FontWeight.w600,
-                                    ),
-                                  ),
-                                  Text(
-                                    minutesDelta > 0
-                                        ? l.isPolish
-                                              ? 'O $minutesDelta min szybciej, ale ruch będzie znacznie bardziej rwany.'
-                                              : '$minutesDelta min quicker, but a lot more stop-and-go.'
-                                        : l.text(
-                                            'About the same time, with more stop-and-go.',
-                                          ),
-                                    style: TextStyle(color: c.ink2),
-                                  ),
-                                ],
+                            ]
+                          : [
+                              _MetricData(
+                                value: '$min min',
+                                label: l.text('travel time'),
+                                icon: option.pick == 'fast'
+                                    ? Icons.bolt_rounded
+                                    : Icons.schedule_rounded,
+                                color: option.pick == 'fast' ? c.choppy : null,
                               ),
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 10),
-                        Row(
-                          children: [
-                            MetricTile(
-                              value: '$fastMin min',
-                              label: l.text('travel time'),
-                              icon: Icons.bolt_rounded,
-                              color: c.choppy,
-                            ),
-                            const SizedBox(width: 10),
-                            MetricTile(
-                              value: '$fastFlowScore',
-                              label: l.text('flow score'),
-                              icon: Icons.waves_rounded,
-                              color: c.flow,
-                            ),
-                            const SizedBox(width: 10),
-                            MetricTile(
-                              value: '${fastStats.slowStretches}',
-                              label: l.text('slow patches'),
-                              icon: Icons.traffic_rounded,
-                              color: c.hazard,
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 12),
-                        CongestionBreakdownBar(route: fastest),
-                        const SizedBox(height: 10),
-                        CalmSignalChips(route: fastest),
-                      ],
-                    ),
-                  ),
-                  if (third != null) ...[
-                    const SectionDivider(),
-                    GlideCard(
-                      selected: app.previewPick == 'alternate',
-                      onTap: () => app.selectAlternateRoute(third),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            l.text('Another option'),
-                            style: TextStyle(
-                              color: c.ink2,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                          const SizedBox(height: 8),
-                          Text(
-                            formatTradeoffSummary(
-                              compareRoutes(calm, third),
-                              polish: l.isPolish,
-                            ),
-                            style: TextStyle(
-                              color: c.ink,
-                              fontWeight: FontWeight.w800,
-                              fontSize: 16,
-                            ),
-                          ),
-                          const SizedBox(height: 6),
-                          Text(
-                            l.isPolish
-                                ? '${formatMinutes(third.seconds)} min · flow ${third.flowScore}'
-                                : '${formatMinutes(third.seconds)} min · flow score ${third.flowScore}',
-                            style: TextStyle(color: c.ink2),
-                          ),
-                          const SizedBox(height: 10),
-                          CalmSignalChips(route: third),
-                        ],
-                      ),
-                    ),
-                  ],
-                ] else
-                  GlideCard(
-                    selected: true,
-                    onTap: app.selectSmoothRoute,
-                    child: Column(
-                      children: [
-                        Text(
-                          l.text('This one looks good'),
-                          style: TextStyle(
-                            color: c.flow,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                        const SizedBox(height: 12),
-                        SizedBox(
-                          width: 88,
-                          height: 88,
-                          child: Stack(
-                            alignment: Alignment.center,
-                            children: [
-                              GaugeWidget(
-                                value: calmFlowScore,
-                                size: 88,
-                                gradientId: 'agr',
+                              _MetricData(
+                                value: feelLabel,
+                                label: l.text('drive feel'),
+                                icon: Icons.waves_rounded,
+                                color: feel.color(c),
                               ),
-                              Text(
-                                '$calmFlowScore',
-                                style: sora(
-                                  fontSize: 24,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.ink,
-                                ),
+                              _MetricData(
+                                value: '${stats.slowStretches}',
+                                label: l.text('slow patches'),
+                                icon: Icons.traffic_rounded,
+                                color: option.pick == 'fast' ? c.hazard : c.choppy,
                               ),
                             ],
-                          ),
-                        ),
-                        Text(
-                          l.text('Best route right now'),
-                          style: TextStyle(
-                            color: c.ink,
-                            fontWeight: FontWeight.w800,
-                            fontSize: 18,
-                          ),
-                        ),
-                        Text(
-                          l.isPolish
-                              ? '$calmMin min, na miejscu o $calmArrival, przez większość drogi płynnie'
-                              : '$calmMin min, arrives $calmArrival, steady most of the way',
-                          style: TextStyle(color: c.ink2),
-                        ),
-                        const SizedBox(height: 18),
-                        Row(
-                          children: [
-                            MetricTile(
-                              value: '$calmMin min',
-                              label: l.text('travel time'),
-                              icon: Icons.schedule_rounded,
-                            ),
-                            const SizedBox(width: 10),
-                            MetricTile(
-                              value: formatDistance(calm.meters),
-                              label: l.text('distance'),
-                              icon: Icons.route_rounded,
-                              color: c.flow2,
-                            ),
-                            const SizedBox(width: 10),
-                            MetricTile(
-                              value: '$calmFlowScore',
-                              label: l.text('flow score'),
-                              icon: Icons.waves_rounded,
-                              color: c.reward,
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 10),
-                        CongestionBreakdownBar(route: calm),
-                        const SizedBox(height: 10),
-                        CalmSignalChips(route: calm),
-                      ],
+                      description: stats.slowStretches == 0
+                          ? (route.usesDelayProxy
+                                ? l.text('Urban route with fewer stops.')
+                                : l.text('Steady traffic for the full route.'))
+                          : l.isPolish
+                          ? '${l.slowPatches(stats.slowStretches)} w jednym miejscu; poza tym płynnie.'
+                          : '${stats.slowStretches} concentrated slow ${stats.slowStretches == 1 ? 'patch' : 'patches'}; otherwise steady.',
+                      route: route,
+                      showTrafficChip: option.showTrafficChip,
+                      trafficCompareBaseline: option.trafficCompareBaseline,
+                      baselineIsSmoother: option.baselineIsSmoother,
+                      avgSpeedLabel: formatSpeedKmh(speed.averageMps),
+                      medianSpeedLabel: formatSpeedKmh(speed.medianMps),
                     ),
-                  ),
-              ],
+                  ],
+                );
+              },
             ),
           ),
           Container(
@@ -469,24 +395,19 @@ class RoutePreviewScreen extends StatelessWidget {
                   children: [
                     Expanded(
                       child: Text(
-                        '${l.text(app.previewPick == 'fast' ? 'Fastest' : app.previewPick == 'alternate' ? 'Alternative' : 'Smoothest')} · $activeMin min · $activeArrival',
+                        '${activeOption.title} · $activeMin min · $activeArrival',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           color: c.ink,
                           fontWeight: FontWeight.w800,
                         ),
                       ),
                     ),
+                    const SizedBox(width: 8),
                     PremiumPill(
-                      label: app.previewPick == 'fast'
-                          ? l.text('Time first')
-                          : app.previewPick == 'alternate'
-                          ? l.text('Alternative')
-                          : l.text('Recommended'),
-                      color: app.previewPick == 'fast'
-                          ? c.choppy
-                          : app.previewPick == 'alternate'
-                          ? c.flow2
-                          : c.reward,
+                      label: activeOption.pillLabel,
+                      color: activeOption.pillColor,
                     ),
                   ],
                 ),
@@ -498,6 +419,191 @@ class RoutePreviewScreen extends StatelessWidget {
                 ),
               ],
             ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _RoutePageDots extends StatelessWidget {
+  final int count;
+  final int index;
+  final List<String> labels;
+  final List<Color> colors;
+
+  const _RoutePageDots({
+    required this.count,
+    required this.index,
+    required this.labels,
+    required this.colors,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final c = GlideTheme.of(context);
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: List.generate(count, (i) {
+        final active = i == index;
+        final color = colors[i];
+        return AnimatedContainer(
+          duration: const Duration(milliseconds: 200),
+          margin: const EdgeInsets.symmetric(horizontal: 4),
+          width: active ? 22 : 8,
+          height: 8,
+          decoration: BoxDecoration(
+            color: active ? color : c.ink3.withValues(alpha: 0.35),
+            borderRadius: BorderRadius.circular(99),
+          ),
+        );
+      }),
+    );
+  }
+}
+
+class _MetricData {
+  final String value;
+  final String label;
+  final IconData icon;
+  final Color? color;
+
+  const _MetricData({
+    required this.value,
+    required this.label,
+    required this.icon,
+    this.color,
+  });
+}
+
+class _RouteSummaryCard extends StatelessWidget {
+  final double badgeSize;
+  final DriveFeelRating feel;
+  final String title;
+  final String subtitle;
+  final Color accentColor;
+  final List<_MetricData> metrics;
+  final String description;
+  final ScoredRoute route;
+  final bool showTrafficChip;
+  final ScoredRoute? trafficCompareBaseline;
+  final bool baselineIsSmoother;
+  final String avgSpeedLabel;
+  final String medianSpeedLabel;
+
+  const _RouteSummaryCard({
+    required this.badgeSize,
+    required this.feel,
+    required this.title,
+    required this.subtitle,
+    required this.accentColor,
+    required this.metrics,
+    required this.description,
+    required this.route,
+    required this.showTrafficChip,
+    this.trafficCompareBaseline,
+    this.baselineIsSmoother = false,
+    required this.avgSpeedLabel,
+    required this.medianSpeedLabel,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final c = GlideTheme.of(context);
+    final l = context.read<AppState>().l10n;
+
+    return GlideCard(
+      selected: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              SizedBox(
+                width: badgeSize,
+                height: badgeSize,
+                child: DriveFeelBadge(
+                  rating: feel,
+                  size: badgeSize,
+                  showScale: false,
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      style: TextStyle(
+                        color: accentColor,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      subtitle,
+                      style: TextStyle(
+                        color: c.ink2,
+                        height: 1.35,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          Row(
+            children: [
+              for (var i = 0; i < metrics.length; i++) ...[
+                if (i > 0) const SizedBox(width: 10),
+                MetricTile(
+                  value: metrics[i].value,
+                  label: metrics[i].label,
+                  icon: metrics[i].icon,
+                  color: metrics[i].color,
+                ),
+              ],
+            ],
+          ),
+          const SizedBox(height: 10),
+          Row(
+            children: [
+              MetricTile(
+                value: avgSpeedLabel,
+                label: l.text('avg speed'),
+                icon: Icons.speed_rounded,
+                color: c.flow,
+              ),
+              const SizedBox(width: 10),
+              MetricTile(
+                value: medianSpeedLabel,
+                label: l.text('median speed'),
+                icon: Icons.show_chart_rounded,
+                color: c.flow2,
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          Text(
+            description,
+            style: TextStyle(
+              color: c.ink2,
+              height: 1.4,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+          const SizedBox(height: 12),
+          CongestionBreakdownBar(route: route),
+          const SizedBox(height: 10),
+          CalmSignalChips(
+            route: route,
+            showTrafficChip: showTrafficChip,
+            trafficCompareBaseline: trafficCompareBaseline,
+            baselineIsSmoother: baselineIsSmoother,
           ),
         ],
       ),

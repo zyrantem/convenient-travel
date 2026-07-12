@@ -9,6 +9,7 @@ import '../core/detour_tracker.dart';
 import '../core/geo.dart';
 import '../core/navigation_engine.dart';
 import '../core/route_scoring.dart';
+import '../core/speed_tracker.dart';
 import '../core/stop_tracker.dart';
 import '../core/trip_tracker.dart';
 import '../services/geolocation.dart';
@@ -21,6 +22,7 @@ class LiveNavigationController extends ChangeNotifier {
   final StopTracker _stopTracker = StopTracker();
   final TripTracker _tripTracker = TripTracker();
   final DetourTracker _detourTracker = DetourTracker();
+  final SpeedTracker _speedTracker = SpeedTracker();
 
   ScoredRoute? _route;
   bool _active = false;
@@ -48,6 +50,8 @@ class LiveNavigationController extends ChangeNotifier {
 
   TripPhase get tripPhase => _tripTracker.phase;
   bool get isDriving => _tripTracker.isDriving;
+  double? get currentSpeedMps => _speedTracker.currentSpeedMps;
+  double? get liveMedianSpeedMps => _speedTracker.liveMedianMps;
   DetourTracker get detourTracker => _detourTracker;
   List<LatLng> get drivenPath => List.unmodifiable(_detourTracker.drivenPath);
 
@@ -108,11 +112,18 @@ class LiveNavigationController extends ChangeNotifier {
       _stopTracker,
       completionFraction: progress.completionFraction,
     );
+    final distanceAvgMps = progress.drivenSeconds > 0
+        ? progress.drivenMeters / progress.drivenSeconds
+        : null;
+    final speed = _speedTracker.buildSummary(
+      distanceAvgMps: distanceAvgMps?.round(),
+    );
     return TripResult(
       progress: progress,
       stops: stops,
       detours: List.unmodifiable(_detourTracker.segments),
       drivenPath: List.unmodifiable(_detourTracker.drivenPath),
+      speed: speed,
     );
   }
 
@@ -126,6 +137,7 @@ class LiveNavigationController extends ChangeNotifier {
     _stopTracker.reset();
     _tripTracker.reset();
     _detourTracker.reset();
+    _speedTracker.reset();
     anchors = buildAnchorsForRoute(route);
 
     if (route == null || route.pts.length < 2) {
@@ -278,6 +290,12 @@ class LiveNavigationController extends ChangeNotifier {
         at: now,
         remainingMeters: computed.remainingMeters,
         arrived: computed.arrived,
+      );
+
+      _speedTracker.onFix(
+        fix: fix!,
+        at: now,
+        isDriving: _tripTracker.isDriving,
       );
 
       if (_tripTracker.isDriving) {
