@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Glide";
+"NSLocationWhenInUseUsageDescription" = "Glide potrzebuje dostępu do Twojej lokalizacji, aby prowadzić Cię podczas codziennych przejazdów.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Glide korzysta z Twojej lokalizacji tylko podczas aktywnej nawigacji.";
+"NSLocalNetworkUsageDescription" = "Zezwól narzędziom Flutter na połączenie z komputerem podczas pracy nad aplikacją.";

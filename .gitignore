@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Firebase backend
+firebase/.firebase/
+firebase/functions/node_modules/
+firebase/functions/.env
+firebase/functions/osm-pl-signals.json
+
+# Flutter / Dart (also see mobile/.gitignore)
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/build/
+**/.pub-cache/
+**/.pub/
+
+# Local secrets (see *.example templates)
+mobile/dart_defines.json
+mobile/ios/Flutter/AppCheckDebugToken.xcconfig
+
+# Firebase client config (generate via `flutterfire configure`)
+mobile/lib/firebase_options.dart
+mobile/android/app/google-services.json
+mobile/ios/Runner/GoogleService-Info.plist
+mobile/macos/Runner/GoogleService-Info.plist
+
+# iOS CocoaPods
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+
+# Android signing
+**/*.keystore
+**/*.jks
+**/key.properties
+**/local.properties
+
+# Env / credentials
+.env
+.env.*
+!.env.example
