@@ -7,6 +7,7 @@ const { createSecurityMiddleware } = require('./security');
  * @param {object} config
  * @param {() => string} config.getHereKey
  * @param {() => string} config.getTomtomKey
+ * @param {'tomtom'|'here'} [config.routingProvider]
  * @param {'overpass'|'extract'} [config.osmMode]
  * @param {string} [config.overpassUrl]
  * @param {string} [config.osmExtractUrl]
@@ -33,6 +34,7 @@ function createApp(config) {
       ok: true,
       service: 'glide-route-api',
       providers: ['here', 'tomtom', 'osm'],
+      routingProvider: config.routingProvider ?? 'tomtom',
       authRequired: security.requireAuth,
       appCheckRequired: security.requireAppCheck,
     });
@@ -53,7 +55,7 @@ function createApp(config) {
   });
 
   app.post('/api/route', security.secureRoute, async (req, res) => {
-    const keys = { here: config.getHereKey?.() };
+    const keys = { here: config.getHereKey?.(), tomtom: config.getTomtomKey?.() };
     const result = await router.handleRoute(keys, config, req.body);
     res.status(result.status).json(result.body);
   });

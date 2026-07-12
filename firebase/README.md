@@ -3,7 +3,8 @@
 Cloud Functions proxy for Glide routing and search. Keeps vendor API keys server-side.
 
 **Providers:**
-- **HERE Routing v8** — traffic-aware driving routes with alternatives
+- **TomTom Routing v1** — default traffic-aware driving routes with alternatives (`ROUTING_PROVIDER=tomtom`)
+- **HERE Routing v8** — optional debug/comparison routing (`ROUTING_PROVIDER=here`)
 - **TomTom Search** — address autocomplete (Poland-biased)
 - **OSM (Overpass / prebuilt extract)** — calm-signal enrichment (traffic lights, stops, speed bumps)
 
@@ -84,7 +85,10 @@ Without a registered debug token, API calls from debug builds return **401**.
 REQUIRE_AUTH=true
 REQUIRE_APP_CHECK=true
 ALLOWED_ORIGINS=https://glide-commute.web.app,https://glide-commute.firebaseapp.com
+ROUTING_PROVIDER=tomtom
 ```
+
+Set `ROUTING_PROVIDER=here` to use HERE routing for debugging/comparison (requires `HERE_API_KEY` secret). Default is `tomtom`.
 
 To temporarily relax protection (not recommended in production):
 

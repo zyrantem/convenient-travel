@@ -1,6 +1,6 @@
 {
   "name": "glide-functions",
-  "description": "Glide route API proxy (HERE routing, TomTom search, OSM calm-signals)",
+  "description": "Glide route API proxy (TomTom routing, TomTom search, HERE routing fallback, OSM calm-signals)",
   "engines": {
     "node": "20"
   },
@@ -10,7 +10,8 @@
     "deploy": "firebase deploy --only functions,hosting",
     "test": "node --test test/**/*.test.js",
     "audit:route": "node scripts/audit-route.js",
-    "audit:fixture": "node scripts/dump-route-fixture.js"
+    "audit:fixture": "node scripts/dump-route-fixture.js",
+    "compare:providers": "node scripts/compare-routing-providers.js"
   },
   "dependencies": {
     "express": "^5.2.1",

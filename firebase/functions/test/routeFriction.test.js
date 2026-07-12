@@ -6,7 +6,7 @@ const {
   countStopStartChains,
   classifyTurn,
 } = require('../providers/routeFriction');
-const { dedupeRoutePool, routesAreSimilar } = require('../providers/here');
+const { dedupeRoutePool, routesAreSimilar } = require('../providers/routePool');
 
 test('countClusters finds light clusters within window', () => {
   const events = [

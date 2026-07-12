@@ -10,6 +10,11 @@ const {
   jamFactorToSpeed,
   hereActionToManeuver,
 } = require('../providers/here');
+const {
+  tomtomInstructionToManeuver,
+  tomtomTrafficToSpeedIntervals,
+  trafficSectionToSpeed,
+} = require('../providers/tomtomRouting');
 
 test('polyline round-trip google encode/decode', () => {
   const pts = [
@@ -94,6 +99,54 @@ test('here v8 action objects map with direction and severity', () => {
   assert.equal(hereActionToManeuver({ action: 'uTurn', direction: 'left' }), 'UTURN_LEFT');
   assert.equal(hereActionToManeuver({ action: 'roundaboutExit', direction: 'right' }), 'ROUNDABOUT_RIGHT');
   assert.equal(hereActionToManeuver({ action: 'continue' }), 'STRAIGHT');
+});
+
+test('tomtom instruction maps to google maneuver', () => {
+  assert.equal(tomtomInstructionToManeuver({ maneuver: 'TURN_LEFT' }), 'TURN_LEFT');
+  assert.equal(tomtomInstructionToManeuver({ maneuver: 'SHARP_RIGHT' }), 'TURN_SHARP_RIGHT');
+  assert.equal(tomtomInstructionToManeuver({ maneuver: 'KEEP_RIGHT' }), 'FORK_RIGHT');
+  assert.equal(tomtomInstructionToManeuver({ maneuver: 'ENTER_ROUNDABOUT' }), 'ROUNDABOUT_LEFT');
+  assert.equal(tomtomInstructionToManeuver({ maneuver: 'DEPART' }), 'DEPART');
+  assert.equal(tomtomInstructionToManeuver({ maneuver: 'ARRIVE' }), 'ARRIVE');
+});
+
+test('tomtom traffic section maps to speed bands', () => {
+  assert.equal(trafficSectionToSpeed({ simpleCategory: 'JAM' }), 'TRAFFIC_JAM');
+  assert.equal(trafficSectionToSpeed({ magnitudeOfDelay: 2 }), 'SLOW');
+  assert.equal(trafficSectionToSpeed({ delayInSeconds: 150 }), 'TRAFFIC_JAM');
+  assert.equal(trafficSectionToSpeed({}), 'NORMAL');
+});
+
+test('tomtom traffic->intervals covers full route and merges spans', () => {
+  const sections = [
+    { sectionType: 'TRAFFIC', startPointIndex: 10, endPointIndex: 20, magnitudeOfDelay: 2 },
+    { sectionType: 'TRAFFIC', startPointIndex: 21, endPointIndex: 25, simpleCategory: 'JAM' },
+  ];
+  const intervals = tomtomTrafficToSpeedIntervals(sections, 30);
+  assert.equal(intervals[0].startPolylinePointIndex, 0);
+  assert.equal(intervals[0].speed, 'NORMAL');
+  assert.ok(intervals.some((iv) => iv.speed === 'SLOW'));
+  assert.ok(intervals.some((iv) => iv.speed === 'TRAFFIC_JAM'));
+  assert.equal(intervals[intervals.length - 1].endPolylinePointIndex, 29);
+});
+
+test('tomtom traffic->intervals falls back to single NORMAL when empty', () => {
+  const intervals = tomtomTrafficToSpeedIntervals([], 8);
+  assert.equal(intervals.length, 1);
+  assert.equal(intervals[0].speed, 'NORMAL');
+  assert.equal(intervals[0].endPolylinePointIndex, 7);
+});
+
+test('tomtom route points encode as google polyline', () => {
+  const pts = [
+    { lat: 51.137, lng: 17.122 },
+    { lat: 51.138, lng: 17.12 },
+    { lat: 51.14, lng: 17.115 },
+  ];
+  const enc = encodeGooglePolyline(pts);
+  const dec = decodeGooglePolyline(enc);
+  assert.equal(dec.length, pts.length);
+  assert.ok(Math.abs(dec[1].lat - pts[1].lat) < 1e-4);
 });
 
 test('buildCalmSignals computes signalsPerKm', () => {

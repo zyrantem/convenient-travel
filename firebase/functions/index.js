@@ -16,6 +16,7 @@ exports.api = onRequest(
   createApp({
     getHereKey: () => hereApiKey.value(),
     getTomtomKey: () => tomtomApiKey.value(),
+    routingProvider: process.env.ROUTING_PROVIDER ?? 'tomtom',
     osmMode: process.env.OSM_MODE === 'extract' ? 'extract' : 'overpass',
     overpassUrl: process.env.OVERPASS_URL,
     osmExtractUrl: process.env.OSM_EXTRACT_URL,

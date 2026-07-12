@@ -1,4 +1,5 @@
 const here = require('./here');
+const tomtomRouting = require('./tomtomRouting');
 const tomtom = require('./tomtom');
 const osm = require('./osmSignals');
 const routeFriction = require('./routeFriction');
@@ -10,6 +11,15 @@ function toWaypoint(w) {
     return { lat: +w.lat, lng: +w.lng };
   }
   return null;
+}
+
+function normalizeRoutingProvider(value) {
+  const p = String(value ?? 'tomtom').toLowerCase();
+  return p === 'here' ? 'here' : 'tomtom';
+}
+
+function getRoutingProvider(config) {
+  return normalizeRoutingProvider(config?.routingProvider);
 }
 
 async function handleAutocomplete(keys, input) {
@@ -25,9 +35,7 @@ async function handleAutocomplete(keys, input) {
 }
 
 async function handleRoute(keys, config, body) {
-  if (!keys.here) {
-    return { status: 500, body: { error: { message: 'HERE_API_KEY not configured' } } };
-  }
+  const provider = getRoutingProvider(config);
 
   const origin = toWaypoint(body.origin);
   const destination = toWaypoint(body.destination);
@@ -53,9 +61,22 @@ async function handleRoute(keys, config, body) {
     }
   }
 
-  const result = await here.computeRoutePool(keys.here, origin, destination, {
-    departureTime: body.departureTime,
-  });
+  let result;
+  if (provider === 'here') {
+    if (!keys.here) {
+      return { status: 500, body: { error: { message: 'HERE_API_KEY not configured' } } };
+    }
+    result = await here.computeRoutePool(keys.here, origin, destination, {
+      departureTime: body.departureTime,
+    });
+  } else {
+    if (!keys.tomtom) {
+      return { status: 500, body: { error: { message: 'TOMTOM_API_KEY not configured' } } };
+    }
+    result = await tomtomRouting.computeRoutePool(keys.tomtom, origin, destination, {
+      departureTime: body.departureTime,
+    });
+  }
 
   if (result.status !== 200) return result;
 
@@ -94,7 +115,13 @@ async function handleRoute(keys, config, body) {
     });
   }
 
-  return { status: 200, body: { routes: enrichedRoutes } };
+  return { status: 200, body: { routes: enrichedRoutes, routingProvider: provider } };
 }
 
-module.exports = { handleAutocomplete, handleRoute, toWaypoint };
+module.exports = {
+  handleAutocomplete,
+  handleRoute,
+  toWaypoint,
+  getRoutingProvider,
+  normalizeRoutingProvider,
+};

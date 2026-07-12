@@ -6,16 +6,27 @@
 const { execSync } = require('child_process');
 const router = require('../providers/router');
 
-function getHereKey() {
-  if (process.env.HERE_API_KEY) return process.env.HERE_API_KEY;
+function getKeys() {
+  const keys = {};
+  if (process.env.HERE_API_KEY) keys.here = process.env.HERE_API_KEY;
+  if (process.env.TOMTOM_API_KEY) keys.tomtom = process.env.TOMTOM_API_KEY;
   try {
-    return execSync('firebase functions:secrets:access HERE_API_KEY', {
-      cwd: `${__dirname}/../..`,
-      encoding: 'utf8',
-    }).trim();
+    if (!keys.here) {
+      keys.here = execSync('firebase functions:secrets:access HERE_API_KEY', {
+        cwd: `${__dirname}/../..`,
+        encoding: 'utf8',
+      }).trim();
+    }
+    if (!keys.tomtom) {
+      keys.tomtom = execSync('firebase functions:secrets:access TOMTOM_API_KEY', {
+        cwd: `${__dirname}/../..`,
+        encoding: 'utf8',
+      }).trim();
+    }
   } catch {
-    throw new Error('Set HERE_API_KEY or run firebase functions:secrets:access');
+    throw new Error('Set HERE_API_KEY / TOMTOM_API_KEY or run firebase functions:secrets:access');
   }
+  return keys;
 }
 
 function parseSec(v) {
@@ -70,13 +81,13 @@ function frictionSummary(friction) {
 }
 
 async function main() {
-  const hereKey = getHereKey();
   const config = {
     osmMode: process.env.OSM_MODE === 'overpass' ? 'overpass' : 'extract',
     osmExtractUrl:
       process.env.OSM_EXTRACT_URL ||
       'https://storage.googleapis.com/glide-commute-osm-signals/osm/osm-pl-signals.json',
     overpassUrl: process.env.OVERPASS_URL,
+    routingProvider: process.env.ROUTING_PROVIDER ?? 'tomtom',
   };
 
   const body = {
@@ -84,9 +95,11 @@ async function main() {
     destination: { address: 'Lelewela 4, Wrocław' },
   };
 
+  const routingProvider = process.env.ROUTING_PROVIDER ?? 'tomtom';
   console.log('Fetching routes:', body.origin.address, '→', body.destination.address);
+  console.log('Provider:', routingProvider);
   const t0 = Date.now();
-  const result = await router.handleRoute({ here: hereKey }, config, body);
+  const result = await router.handleRoute(getKeys(), { routingProvider }, body);
   console.log(`Status ${result.status} in ${Date.now() - t0}ms\n`);
 
   if (result.status !== 200) {

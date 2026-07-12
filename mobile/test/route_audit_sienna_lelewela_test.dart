@@ -96,9 +96,16 @@ void main() {
       );
     }
 
-    expect(
-      formatCongestionChipLabel(calm, polish: true),
-      'Ruch: +${calm.congestedPct}% czasu przejazdu',
-    );
+    if (calm.congestedPct <= 0) {
+      expect(
+        formatCongestionChipLabel(calm, polish: true),
+        'Bez dodatkowego opóźnienia',
+      );
+    } else {
+      expect(
+        formatCongestionChipLabel(calm, polish: true),
+        'Ruch: +${calm.congestedPct}% czasu przejazdu',
+      );
+    }
   });
 }

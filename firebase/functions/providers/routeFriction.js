@@ -1,5 +1,3 @@
-const { hereActionToManeuver } = require('./here');
-
 const LIGHT_CLUSTER_WINDOW_M = 300;
 const STOP_CLUSTER_WINDOW_M = 200;
 const SEQUENCE_GAP_M = 100;
@@ -87,7 +85,8 @@ function turnBreakdownFromActions(rawActions) {
     complex: 0,
   };
   for (const ra of rawActions ?? []) {
-    const maneuver = ra.maneuver ?? hereActionToManeuver(ra.action);
+    const maneuver = ra.maneuver;
+    if (!maneuver) continue;
     const kind = classifyTurn(maneuver);
     if (!kind) continue;
     breakdown[kind] = (breakdown[kind] ?? 0) + 1;
@@ -96,7 +95,7 @@ function turnBreakdownFromActions(rawActions) {
 }
 
 /**
- * Build versioned route friction payload from OSM events and HERE actions.
+ * Build versioned route friction payload from OSM events and route maneuvers.
  */
 function buildRouteFriction({ events = [], rawActions = [], roadQualityPenaltySeconds = 0 }) {
   const lightClusters = countClusters(events, 'light', LIGHT_CLUSTER_WINDOW_M);

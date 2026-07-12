@@ -1,18 +1,18 @@
 {
   "routes": [
     {
-      "duration": "1387s",
-      "staticDuration": "1256s",
-      "typicalDuration": "1256s",
-      "distanceMeters": 11149,
+      "duration": "1534s",
+      "staticDuration": "1534s",
+      "typicalDuration": "1534s",
+      "distanceMeters": 12541,
       "polyline": {
-        "encodedPolyline": "cubwHmcogBPJE~BKr@]`@cAbAgCv@a@Bo@Lq@lB{ArBa@tAkA|H?lBjAbIMdB}ApIIzAC`EYnBa@v@m@l@mA^uA`Ag@Lc@?cAOcB}@yAs@[OsCsASjAo@bCaAtD{@zBWx@MR_@`@@FTnAZpBVnBXtBHj@Ff@Jv@[zBiAvHIr@EdAB\\FZHVLTPPTJVDNCt@DNBPHPLn@n@Xz@\\vA\\rB^rC\\fCXfC`@pD~AxLNhAbAtHjBjNVnBJr@jCbSd@fD^|BL~@\\hCZ`CJ|@J|@Fp@\\@VHp@Rn@N`@Lb@Lv@Rl@P|Ab@tA^^Jv@TzA`@rDbAh@NjCr@^Jj@Pf@Np@RdCn@vA`@xAd@\\Lj@Rz@Xj@PjAZd@FlAHR@hBFX@jCLrAFt@DtBJx@D^@fCHjEFj@Bd@Bb@B~J^f@Bf@BpCLr@FZD^D^Fb@Hf@L^JXJb@NlBj@h@PTJh@Xh@Zt@j@p@j@bA`AbBjBx@`AnBzBr@p@VP|@`@PFTHPFNFLF`@X^`@b@l@^n@@b@?L?R?\\DjB@b@Av@JtANz@Jj@Nv@RbAj@xCVrA`AdFNv@FXPbA\\fBTlANx@Lp@P`ANz@Hf@P~@Ll@b@xBVpAXzAVpAL|@HnA@l@@f@D`ABXBVHh@Pj@FPZr@Vb@LTZx@TbAVvA`@rBJ`@Jd@b@xBPbAXjBLz@Hh@F`@Hf@Jh@Ll@d@jBDXDXHh@bAdHF`@PhAFr@Lt@Nv@Nv@JzA`@nCNbA`@rCTlAJj@^~AFVFXH\\|@hELl@v@vDL~@@fAE~@SxBQrBEp@MtBARMj@Gd@YtDMbBBv@D^FVLX`@h@rAFb@Dd@J~Ad@dElARHRFXJ\\LXJXHRFhAZXHEXEXY~B?VFZj@`A@FBHNv@@b@Ez@c@nEI|@AnAAtAAdC?|AAzAEj@Gb@v@V`A`@VJTJJLv@v@NJPFh@FXH^NLFbA`@hAh@XHIj@ObA{@~EGXMt@y@hEOt@I\\LNPTT\\HLR\\p@jAv@nARXE`@Il@E\\}@tGKj@oAuCM[MY"
+        "encodedPolyline": "cubwHicogBRNF_D}EwCm@]qOqLoApCaAzDOz@MdAMd@c@bAU^k@z@GBi@r@]f@k@jAa@bAOf@U~@?Pc@zAiB|GgBbEy@hBQR}@j@SFa@H_@LMFEDSRQVgAnBg@p@A?_@^ED_@TUDK@SAEGCAC?K?EBA?CDEHAHCLMNKHULA?GNu@\\QDkBh@m@Py@RUDYBq@?I?MAe@As@O_@O{Am@k@g@_@[GOCIAIAK@]JWHUBS@WCSIUUQs@g@e@nAENh@`APXXf@FJVZ^Zj@f@zAl@^Nr@Nd@@L@H?r@LNRH^lAnI`@hCr@hEBJRv@rD`WT|ATrA^bBh@hB\\x@`@r@b@r@p@~@hAfAlA~@TPz@p@d@h@t@`A^n@d@~@Xr@Pj@V|@TfAf@jDNdABTF`@r@zF`@jDfAhI@HPtAJr@l@vEtCnTN~@PrAvBdPVhBNjATxAXhBt@zFh@hCDNFNHLLJJFj@Rn@N`@LzAb@jBf@rBl@hAXpBj@nA\\pBh@XJhBf@lA\\HBfAXr@RzBn@\\JvAd@f@Pp@Rl@Pn@TNDJBdAX~@Nd@D`BH`AFvAH`AB~AJ~AFxAFtAFxBJbDBrCHR?dLf@`BFhCN~@Lh@L|Bl@nCt@fA`@p@`@f@\\tAfAfAbAvA|Ar@x@hCzCh@f@XRRJZLnA`@VNTLJJNNPPRZJPFNFPDP@N@D@x@@^DlB@n@@f@@RHp@DZJj@Nh@BLRfAv@hER`AnAvGjAjGd@|Cz@pEJh@\\jBnAhGJz@J|BBhABf@J`AHZFXDH\\z@FLRRRFFZVx@x@jER`ATfA^hBrAvILn@Lv@Nz@NPTtAHj@dArHBHBVHf@BVAL@LJr@DTBTDTBTFb@|@bGJr@`@bCLt@TlAJj@XpAThAl@pCFZpAbGJz@A`@KrAa@hFGx@f@TfBXfFn@pDb@hALvAPd@NLJRV@HDJFXRx@AjAyArLIn@Ip@WrAEZKz@?V@TFLf@|@HVJ^DVB^Ep@e@tEGv@G`A?T?b@?lDG|D@N?L@N@PBTBJDRXL|Al@TJ|@r@FFVJHB`@Bx@V~BfAt@ZM|@AHGb@Gb@SjAk@|CoApG?L?L?P@P@J@F@BFP|A`CV^PZLDDDRXGb@[fD_@fDSbAWYi@uAu@yA"
       },
       "travelAdvisory": {
         "speedReadingIntervals": [
           {
             "startPolylinePointIndex": 0,
-            "endPolylinePointIndex": 337,
+            "endPolylinePointIndex": 386,
             "speed": "NORMAL"
           }
         ]
@@ -21,322 +21,322 @@
         {
           "startLocation": {
             "latLng": {
-              "latitude": 51.136978,
-              "longitude": 17.121992
+              "latitude": 51.13698,
+              "longitude": 17.12197
             }
           },
           "endLocation": {
             "latLng": {
-              "latitude": 51.102331,
-              "longitude": 17.023089
+              "latitude": 51.10237,
+              "longitude": 17.02305
             }
           },
           "steps": [
             {
-              "distanceMeters": 11,
-              "staticDuration": "4s",
+              "distanceMeters": 13,
+              "staticDuration": "6s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.136978,
-                  "longitude": 17.121992
+                  "latitude": 51.13698,
+                  "longitude": 17.12197
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź w kierunku ulica Sienna. Jedź 11 metrów.",
+                "instructions": "Wyrusz z Sienna 4-4s",
                 "maneuver": "DEPART"
               }
             },
             {
-              "distanceMeters": 45,
-              "staticDuration": "7s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13689,
-                  "longitude": 17.12193
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Sienna. Jedź 45 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 182,
-              "staticDuration": "33s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13692,
-                  "longitude": 17.12129
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Mazepy. Jedź 182 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 1220,
-              "staticDuration": "200s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13832,
-                  "longitude": 17.12022
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej w kierunku ulica Zielna. Jedź 1.2 kilometra.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 268,
-              "staticDuration": "57s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14395,
-                  "longitude": 17.11072
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Zielna. Jedź 268 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 215,
+              "distanceMeters": 56,
               "staticDuration": "22s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.14527,
-                  "longitude": 17.10759
+                  "latitude": 51.13688,
+                  "longitude": 17.12189
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Bolesława Krzywoustego. Jedź 215 metrów.",
+                "instructions": "Skręć w lewo w Sienna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 297,
-              "staticDuration": "24s",
+              "distanceMeters": 493,
+              "staticDuration": "102s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.14461,
-                  "longitude": 17.10473
+                  "latitude": 51.13684,
+                  "longitude": 17.12269
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć lekko w prawo w kierunku Most Bolesława Krzywoustego/98. Jedź 297 metrów.",
+                "instructions": "Skręć w lewo w Rzeczna",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1019,
+              "staticDuration": "114s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14083,
+                  "longitude": 17.12577
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tarasa Szewczenki",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 508,
+              "staticDuration": "53s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14683,
+                  "longitude": 17.11537
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Opuść rondo drugim zjazdem w Generała Tadeusza Bora-Komorowskiego",
+                "maneuver": "ROUNDABOUT_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 50,
+              "staticDuration": "13s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.15112,
+                  "longitude": 17.11501
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Zakrzowska",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 1492,
-              "staticDuration": "115s",
+              "distanceMeters": 78,
+              "staticDuration": "10s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.14462,
-                  "longitude": 17.10126
+                  "latitude": 51.15108,
+                  "longitude": 17.11563
                 }
               },
               "navigationInstruction": {
-                "instructions": "Wjedź najazdem w ulicę Most Bolesława Krzywoustego (98). Jedź 1.5 kilometra.",
-                "maneuver": "RAMP_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 3004,
-              "staticDuration": "323s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13966,
-                  "longitude": 17.08216
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę aleja Aleksandra Brücknera (98) w kierunku Kudowa-Słone/Poznań/Jelenia Góra/Zielona Góra/Katowice/A4/Jędrzychowice/Centrum/Stadion/Port Lotniczy. Jedź 3.0 kilometra.",
+                "instructions": "Skręć w lewo w Zakrzowska",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 928,
-              "staticDuration": "101s",
+              "distanceMeters": 43,
+              "staticDuration": "14s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.11471,
-                  "longitude": 17.07136
+                  "latitude": 51.15149,
+                  "longitude": 17.11635
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć lekko w lewo w ulicę plac Grunwaldzki (98). Jedź 928 metrów.",
+                "instructions": "Skręć w lewo w Zakrzowska",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 701,
-              "staticDuration": "61s",
+              "distanceMeters": 273,
+              "staticDuration": "32s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.11146,
-                  "longitude": 17.0593
+                  "latitude": 51.15171,
+                  "longitude": 17.11587
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą plac Grunwaldzki (98) w kierunku Centrum/Wrocław Główny/pl. Powstańców Śl./Kudowa-Słone/Poznań/Jelenia Góra/Zielona Góra/Katowice/A4/Jędrzychowice. Jedź 701 metrów.",
-                "maneuver": "STRAIGHT"
+                "instructions": "Skręć w lewo w Generała Tadeusza Bora-Komorowskiego",
+                "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 503,
-              "staticDuration": "76s",
+              "distanceMeters": 2521,
+              "staticDuration": "152s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10895,
-                  "longitude": 17.05026
+                  "latitude": 51.14955,
+                  "longitude": 17.11426
                 }
               },
               "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo na ulicy plac Społeczny jadąc do Centrum/Stadion/Port Lotniczy. Jedź 503 metry.",
+                "instructions": "Kieruj się na prawo w Aleja Jana III Sobieskiego/372",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 2791,
+              "staticDuration": "255s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.1398,
+                  "longitude": 17.08288
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się lewej strony przy Bolesława Krzywoustego/372 w kierunku Kudowa-Słone",
+                "maneuver": "FORK_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1042,
+              "staticDuration": "170s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.11593,
+                  "longitude": 17.07387
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Aleja Jana Kochanowskiego/372",
                 "maneuver": "FORK_RIGHT"
               }
             },
             {
-              "distanceMeters": 127,
-              "staticDuration": "17s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10727,
-                  "longitude": 17.04367
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica gen. Romualda Traugutta. Jedź 127 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 49,
-              "staticDuration": "7s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10752,
-                  "longitude": 17.04191
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Oławska. Jedź 49 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 133,
+              "distanceMeters": 149,
               "staticDuration": "18s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.1076,
-                  "longitude": 17.04122
+                  "latitude": 51.11198,
+                  "longitude": 17.061
                 }
               },
               "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo jadąc do ulica Piotra Skargi. Jedź 133 metry.",
+                "instructions": "Opuść rondo drugim zjazdem w Plac Grunwaldzki w kierunku Centrum",
+                "maneuver": "ROUNDABOUT_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 686,
+              "staticDuration": "52s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.11137,
+                  "longitude": 17.05927
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Zjedź w Plac Grunwaldzki",
+                "maneuver": "TAKE_EXIT"
+              }
+            },
+            {
+              "distanceMeters": 633,
+              "staticDuration": "109s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10901,
+                  "longitude": 17.05027
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Plac Powstańców Warszawy w kierunku Centrum",
                 "maneuver": "FORK_RIGHT"
               }
             },
             {
-              "distanceMeters": 486,
-              "staticDuration": "77s",
+              "distanceMeters": 490,
+              "staticDuration": "58s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10791,
-                  "longitude": 17.0394
+                  "latitude": 51.10753,
+                  "longitude": 17.04187
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Piotra Skargi w kierunku Jelenia Góra/Kraków/Kudowa Zdrój/Zgorzelec. Jedź 486 metrów.",
+                "instructions": "Skręć w lewo w Podwale",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 480,
-              "staticDuration": "86s",
+              "distanceMeters": 673,
+              "staticDuration": "129s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10398,
-                  "longitude": 17.03723
+                  "latitude": 51.10341,
+                  "longitude": 17.04026
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Podwale. Jedź 480 metrów.",
-                "maneuver": "TURN_RIGHT"
+                "instructions": "Kieruj się na prawo w Podwale",
+                "maneuver": "TURN_SLIGHT_RIGHT"
               }
             },
             {
-              "distanceMeters": 327,
-              "staticDuration": "49s",
+              "distanceMeters": 349,
+              "staticDuration": "71s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10416,
-                  "longitude": 17.03071
+                  "latitude": 51.10411,
+                  "longitude": 17.03114
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Świdnicka. Jedź 327 metrów.",
+                "instructions": "Skręć w lewo w Świdnicka",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 270,
-              "staticDuration": "39s",
+              "distanceMeters": 248,
+              "staticDuration": "48s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.1014,
-                  "longitude": 17.02921
+                  "latitude": 51.10141,
+                  "longitude": 17.02917
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 270 metrów.",
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 156,
-              "staticDuration": "27s",
+              "distanceMeters": 167,
+              "staticDuration": "23s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10236,
-                  "longitude": 17.0257
+                  "latitude": 51.10229,
+                  "longitude": 17.02591
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Tadeusza Zielińskiego. Jedź 156 metrów.",
+                "instructions": "Skręć w lewo w Tadeusza Zielińskiego",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 161,
-              "staticDuration": "29s",
+              "distanceMeters": 162,
+              "staticDuration": "37s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10131,
-                  "longitude": 17.02423
+                  "latitude": 51.10133,
+                  "longitude": 17.02424
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Kolejowa. Jedź 161 metrów.",
+                "instructions": "Skręć w prawo w Kolejowa",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 94,
-              "staticDuration": "15s",
+              "distanceMeters": 97,
+              "staticDuration": "46s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10179,
-                  "longitude": 17.02207
+                  "latitude": 51.10177,
+                  "longitude": 17.02204
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 94 metry.",
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
                 "maneuver": "TURN_RIGHT"
               }
             },
@@ -345,12 +345,12 @@
               "staticDuration": "0s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.102331,
-                  "longitude": 17.023089
+                  "latitude": 51.10237,
+                  "longitude": 17.02305
                 }
               },
               "navigationInstruction": {
-                "instructions": "Przyjazd na ulicę ulica marsz. Józefa Piłsudskiego. Cel podróży po lewej stronie.",
+                "instructions": "Dotarłeś do Marszałka Józefa Piłsudskiego. Twój cel podróży jest po lewej stronie",
                 "maneuver": "ARRIVE"
               }
             }
@@ -359,24 +359,266 @@
       ],
       "candidateSource": "fast",
       "calmSignals": {
-        "trafficSignals": 40,
-        "stopSigns": 2,
-        "speedBumps": 7,
-        "turns": 16,
-        "signalsPerKm": 3.6
+        "trafficSignals": 27,
+        "stopSigns": 1,
+        "speedBumps": 12,
+        "turns": 19,
+        "signalsPerKm": 2.2
       },
+      "calmSignalEvents": [
+        {
+          "type": "bump",
+          "lat": 51.1375308,
+          "lng": 17.1231917,
+          "distanceAlongRouteM": 154
+        },
+        {
+          "type": "bump",
+          "lat": 51.1384504,
+          "lng": 17.1238898,
+          "distanceAlongRouteM": 268
+        },
+        {
+          "type": "bump",
+          "lat": 51.1425771,
+          "lng": 17.1220711,
+          "distanceAlongRouteM": 892
+        },
+        {
+          "type": "bump",
+          "lat": 51.1452993,
+          "lng": 17.1168833,
+          "distanceAlongRouteM": 1373
+        },
+        {
+          "type": "bump",
+          "lat": 51.1461915,
+          "lng": 17.1160472,
+          "distanceAlongRouteM": 1492
+        },
+        {
+          "type": "light",
+          "lat": 51.1403937,
+          "lng": 17.0855018,
+          "distanceAlongRouteM": 4850
+        },
+        {
+          "type": "light",
+          "lat": 51.1397482,
+          "lng": 17.0825999,
+          "distanceAlongRouteM": 5065
+        },
+        {
+          "type": "light",
+          "lat": 51.1370247,
+          "lng": 17.0809598,
+          "distanceAlongRouteM": 5400
+        },
+        {
+          "type": "light",
+          "lat": 51.1340467,
+          "lng": 17.0798309,
+          "distanceAlongRouteM": 5740
+        },
+        {
+          "type": "light",
+          "lat": 51.1318576,
+          "lng": 17.078966,
+          "distanceAlongRouteM": 5991
+        },
+        {
+          "type": "bump",
+          "lat": 51.1246611,
+          "lng": 17.0779769,
+          "distanceAlongRouteM": 6796
+        },
+        {
+          "type": "bump",
+          "lat": 51.124499,
+          "lng": 17.0781404,
+          "distanceAlongRouteM": 6813
+        },
+        {
+          "type": "bump",
+          "lat": 51.1224846,
+          "lng": 17.0777863,
+          "distanceAlongRouteM": 7039
+        },
+        {
+          "type": "bump",
+          "lat": 51.1223104,
+          "lng": 17.0779509,
+          "distanceAlongRouteM": 7057
+        },
+        {
+          "type": "light",
+          "lat": 51.1205787,
+          "lng": 17.077437,
+          "distanceAlongRouteM": 7252
+        },
+        {
+          "type": "light",
+          "lat": 51.1203689,
+          "lng": 17.0773611,
+          "distanceAlongRouteM": 7276
+        },
+        {
+          "type": "light",
+          "lat": 51.120281,
+          "lng": 17.0771324,
+          "distanceAlongRouteM": 7294
+        },
+        {
+          "type": "bump",
+          "lat": 51.1186165,
+          "lng": 17.0764878,
+          "distanceAlongRouteM": 7481
+        },
+        {
+          "type": "light",
+          "lat": 51.1156341,
+          "lng": 17.073746,
+          "distanceAlongRouteM": 7867
+        },
+        {
+          "type": "light",
+          "lat": 51.1149766,
+          "lng": 17.0731852,
+          "distanceAlongRouteM": 7951
+        },
+        {
+          "type": "light",
+          "lat": 51.1136576,
+          "lng": 17.0674274,
+          "distanceAlongRouteM": 8385
+        },
+        {
+          "type": "light",
+          "lat": 51.1127274,
+          "lng": 17.064082,
+          "distanceAlongRouteM": 8641
+        },
+        {
+          "type": "light",
+          "lat": 51.1120014,
+          "lng": 17.0613777,
+          "distanceAlongRouteM": 8846
+        },
+        {
+          "type": "light",
+          "lat": 51.1116611,
+          "lng": 17.0596129,
+          "distanceAlongRouteM": 8978
+        },
+        {
+          "type": "light",
+          "lat": 51.1101516,
+          "lng": 17.0549719,
+          "distanceAlongRouteM": 9351
+        },
+        {
+          "type": "light",
+          "lat": 51.1085188,
+          "lng": 17.048224,
+          "distanceAlongRouteM": 9859
+        },
+        {
+          "type": "light",
+          "lat": 51.1083128,
+          "lng": 17.0470633,
+          "distanceAlongRouteM": 9939
+        },
+        {
+          "type": "light",
+          "lat": 51.107365,
+          "lng": 17.0443862,
+          "distanceAlongRouteM": 10156
+        },
+        {
+          "type": "light",
+          "lat": 51.1074863,
+          "lng": 17.0422453,
+          "distanceAlongRouteM": 10311
+        },
+        {
+          "type": "bump",
+          "lat": 51.1040723,
+          "lng": 17.0410884,
+          "distanceAlongRouteM": 10726
+        },
+        {
+          "type": "light",
+          "lat": 51.1038497,
+          "lng": 17.037768,
+          "distanceAlongRouteM": 11009
+        },
+        {
+          "type": "light",
+          "lat": 51.1040623,
+          "lng": 17.0321325,
+          "distanceAlongRouteM": 11428
+        },
+        {
+          "type": "light",
+          "lat": 51.1041193,
+          "lng": 17.0310374,
+          "distanceAlongRouteM": 11505
+        },
+        {
+          "type": "light",
+          "lat": 51.1033329,
+          "lng": 17.0302104,
+          "distanceAlongRouteM": 11620
+        },
+        {
+          "type": "light",
+          "lat": 51.1028831,
+          "lng": 17.0296556,
+          "distanceAlongRouteM": 11682
+        },
+        {
+          "type": "light",
+          "lat": 51.102279,
+          "lng": 17.0296572,
+          "distanceAlongRouteM": 11744
+        },
+        {
+          "type": "bump",
+          "lat": 51.1019598,
+          "lng": 17.0294868,
+          "distanceAlongRouteM": 11782
+        },
+        {
+          "type": "light",
+          "lat": 51.1015667,
+          "lng": 17.0292761,
+          "distanceAlongRouteM": 11828
+        },
+        {
+          "type": "light",
+          "lat": 51.1022685,
+          "lng": 17.0259702,
+          "distanceAlongRouteM": 12090
+        },
+        {
+          "type": "stop",
+          "lat": 51.1013488,
+          "lng": 17.0241771,
+          "distanceAlongRouteM": 12266
+        }
+      ],
       "routeFriction": {
         "version": 1,
-        "lightClusters": 12,
-        "stopClusters": 1,
-        "stopStartChains": 4,
-        "clusterPenaltySeconds": 390,
-        "sequencePenaltySeconds": 40,
-        "roadQualityPenaltySeconds": 762,
+        "lightClusters": 9,
+        "stopClusters": 0,
+        "stopStartChains": 2,
+        "clusterPenaltySeconds": 195,
+        "sequencePenaltySeconds": 20,
+        "roadQualityPenaltySeconds": 677,
         "turnBreakdown": {
-          "unprotectedLeft": 7,
+          "unprotectedLeft": 9,
           "merge": 0,
-          "roundabout": 0,
+          "roundabout": 2,
           "simpleRight": 6,
           "simple": 0,
           "complex": 3
@@ -384,18 +626,18 @@
       }
     },
     {
-      "duration": "1555s",
-      "staticDuration": "1277s",
-      "typicalDuration": "1277s",
-      "distanceMeters": 11333,
+      "duration": "1588s",
+      "staticDuration": "1588s",
+      "typicalDuration": "1588s",
+      "distanceMeters": 11588,
       "polyline": {
-        "encodedPolyline": "cubwHmcogBPJE~BKr@]`@cAbAgCv@a@Bo@Lq@lB{ArBa@tAkA|H?lBjAbIMdB}ApIIzAC`EYnBa@v@m@l@mA^uA`Ag@Lc@?cAOcB}@yAs@[OsCsASjAo@bCaAtD{@zBWx@MR_@`@@FTnAZpBVnBXtBHj@Ff@Jv@[zBiAvHIr@EdAB\\FZHVLTPPTJVDNCt@DNBPHPLn@n@Xz@\\vA\\rB^rC\\fCXfC`@pD~AxLNhAbAtHjBjNVnBJr@jCbSd@fD^|BL~@\\hCZ`CJ|@J|@Fp@R~ALz@L|@L~@Hn@L|@Fd@^rCNhA\\dCTbBHl@p@`FHl@Jp@Hn@Jt@NjAJz@tA|J\\rBVfAp@hB`@|@\\j@v@bAh@n@j@j@`@j@nBxBnCzCl@r@fAvAv@lAhAvB^r@xAhCXh@x@|A\\x@XdAThARnANr@~AdHt@vBdApDRj@bCnIhAzDZdAV~@Rz@Jd@FVhA~Er@xC\\~@FXTfAnAxFFZPhALz@ZvBDVV~AH`@`@hBrA|FDRNn@Rj@T`A\\|@FNPf@LVPTl@x@n@z@p@z@TTXXn@h@VRz@h@b@Th@PZH\\Jd@FX?b@LNFLF\\LXJLFfBv@ZNjAl@`@R\\RjAp@v@d@HDJFZPPL~A~@j@\\RHZLNPJFLDP?j@Et@Et@Ep@An@@x@@`@AARI~@Kl@ELKd@Sl@gBxEUt@Ml@Gd@IrA?hABz@Hx@P|ALpAPpBRjCDh@Fl@Fd@Jf@Xv@R\\HHNPt@r@NNLL^ZNJXNJDVDH?VEb@EbAWbBc@ZGLCJCtA_@PGXKH\\rA`Gb@pB\\rAFVHXLj@h@fCDXD`@f@hFT|BNhAPp@JX`@n@\\\\\\TZNZLZL?^@ZJdBNtCDt@XnFBj@A\\Gj@C\\Ml@YxAMt@Kf@UbAl@RJBb@BPARCb@KVIfCk@PAlBMf@@`@FnC^ZVj@ZVJLD^FT?h@?d@?\\?z@AjBCL?B?J?`@?j@?`@?d@CVGLCl@YHEb@]JId@e@RSj@u@Xa@Ta@n@iAZk@N[P_@t@aBn@}AJWt@kBHSVu@PTT\\HLR\\p@jAv@nARXE`@Il@E\\}@tGKj@oAuCM[MY"
+        "encodedPolyline": "cubwHicogBRNF_D}EwCm@]qOqLoApCaAzDOz@MdAMd@c@bAU^k@z@GBi@r@]f@k@jAa@bAOf@U~@?Pc@zAiB|GgBbEy@hBQR}@j@SF@d@?D?TMrDc@nEYxBCXOjAAL?H@FBDfBz@HJHX?t@CdAErB@^HXRFb@Av@RhBbAHHDHBPCNCRg@xAYbAu@pCENAL?L@J@LBJb@v@bB|BZd@nBrCHR@NCNIPgB|CW^uB`C_@`@Qh@EPI\\If@e@rDCTIh@Id@CLO`AAl@BXHb@HRNVJLNJTDZ@d@AX?`@LRRP^Vp@V|@Rz@TvAJr@Lj@Rv@BTF`@r@zF`@jDfAhI@HPtAJr@l@vEtCnTN~@PrAvBdPVhBNjATxAXhBt@zFNtAHt@Fj@NxAFp@Lv@`@tCNdAb@|CJt@^hCXxBHl@dAhIf@rDvAfK?Dl@lDTz@@@j@bBr@xARZr@dAh@l@\\`@j@p@`BlBfBlBbCnC~@lAhAlB^p@P\\Td@pAhCHPHLT^j@bABDLXN`@XfAFZHf@FZJr@F`@h@jCz@lDFVv@bC|@hCHV@DDH^pAdB`Gd@dBn@tBPn@Z`AZhAPt@HZH^Nz@JLPNRN\\Lr@D|CTTGXDzBVTFTF\\JbAX|@\\DBvAh@p@^ZP`Ab@pCxAr@\\vCxAlAl@d@PvFjBbCx@fBj@tCZzEYLH|AF~@Fd@DhDVZDd@Fl@PTH^Lh@RbA\\x@Zf@PNDj@PdAZLBzA`@pAr@f@\\pDvBJHLJNJjCdBTNXNnAp@~@h@^LNFv@HpAb@B@TLJJXl@ThAl@pCFZpAbGJz@A`@KrAa@hFGx@f@TfBXfFn@pDb@hALvAPd@NLJRV@HDJFXRx@AjAyArLIn@Ip@WrAEZKz@?V@TFLf@|@HVJ^DVB^Ep@e@tEGv@G`A?T?b@?lDG|D@N?L@N@PBTBJDRXL|Al@TJ|@r@FFVJHB`@Bx@V~BfAt@ZM|@AHGb@Gb@SjAk@|CoApG?L?L?P@P@J@F@BFP|A`CV^PZLDDDRXGb@[fD_@fDSbAWYi@uAu@yA"
       },
       "travelAdvisory": {
         "speedReadingIntervals": [
           {
             "startPolylinePointIndex": 0,
-            "endPolylinePointIndex": 357,
+            "endPolylinePointIndex": 353,
             "speed": "NORMAL"
           }
         ]
@@ -404,982 +646,76 @@
         {
           "startLocation": {
             "latLng": {
-              "latitude": 51.136978,
-              "longitude": 17.121992
+              "latitude": 51.13698,
+              "longitude": 17.12197
             }
           },
           "endLocation": {
             "latLng": {
-              "latitude": 51.102331,
-              "longitude": 17.023089
+              "latitude": 51.10237,
+              "longitude": 17.02305
             }
           },
           "steps": [
             {
-              "distanceMeters": 11,
-              "staticDuration": "4s",
+              "distanceMeters": 13,
+              "staticDuration": "6s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.136978,
-                  "longitude": 17.121992
+                  "latitude": 51.13698,
+                  "longitude": 17.12197
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź w kierunku ulica Sienna. Jedź 11 metrów.",
+                "instructions": "Wyrusz z Sienna 4-4s",
                 "maneuver": "DEPART"
               }
             },
             {
-              "distanceMeters": 45,
-              "staticDuration": "7s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13689,
-                  "longitude": 17.12193
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Sienna. Jedź 45 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 182,
-              "staticDuration": "33s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13692,
-                  "longitude": 17.12129
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Mazepy. Jedź 182 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 1220,
-              "staticDuration": "200s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13832,
-                  "longitude": 17.12022
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej w kierunku ulica Zielna. Jedź 1.2 kilometra.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 268,
-              "staticDuration": "57s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14395,
-                  "longitude": 17.11072
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Zielna. Jedź 268 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 215,
+              "distanceMeters": 56,
               "staticDuration": "22s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.14527,
-                  "longitude": 17.10759
+                  "latitude": 51.13688,
+                  "longitude": 17.12189
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Bolesława Krzywoustego. Jedź 215 metrów.",
+                "instructions": "Skręć w lewo w Sienna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 297,
-              "staticDuration": "24s",
+              "distanceMeters": 493,
+              "staticDuration": "102s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.14461,
-                  "longitude": 17.10473
+                  "latitude": 51.13684,
+                  "longitude": 17.12269
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć lekko w prawo w kierunku Most Bolesława Krzywoustego/98. Jedź 297 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 2478,
-              "staticDuration": "198s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14462,
-                  "longitude": 17.10126
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Wjedź najazdem w ulicę Most Bolesława Krzywoustego (98). Jedź 2.5 kilometra.",
-                "maneuver": "RAMP_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 918,
-              "staticDuration": "93s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13601,
-                  "longitude": 17.06974
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą aleja Marcina Kromera. Jedź 918 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 236,
-              "staticDuration": "17s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13062,
-                  "longitude": 17.06018
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most Warszawski. Jedź 236 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 104,
-              "staticDuration": "8s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12949,
-                  "longitude": 17.05734
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Jedności Narodowej. Jedź 104 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 1256,
-              "staticDuration": "143s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12903,
-                  "longitude": 17.05606
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo na ulicy ulica Jedności Narodowej jadąc do Poznań. Jedź 1.3 kilometra.",
-                "maneuver": "FORK_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 316,
-              "staticDuration": "50s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12185,
-                  "longitude": 17.04374
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Księcia Józefa Poniatowskiego. Jedź 316 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 227,
-              "staticDuration": "50s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11921,
-                  "longitude": 17.04205
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica gen. Józefa Bema. Jedź 227 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 775,
-              "staticDuration": "140s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.1172,
-                  "longitude": 17.04198
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Bolesława Drobnera. Jedź 775 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 201,
-              "staticDuration": "29s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11603,
-                  "longitude": 17.03344
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most Uniwersytecki. Jedź 201 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 608,
-              "staticDuration": "120s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11427,
-                  "longitude": 17.03408
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Grodzka. Jedź 608 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 259,
-              "staticDuration": "33s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11161,
-                  "longitude": 17.02693
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica św. Mikołaja w kierunku Zielona Góra. Jedź 259 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 101,
-              "staticDuration": "38s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11133,
-                  "longitude": 17.02331
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą plac Jana Pawła II. Jedź 101 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 465,
-              "staticDuration": "107s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11168,
-                  "longitude": 17.02201
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Podwale. Jedź 465 metrów.",
+                "instructions": "Skręć w lewo w Rzeczna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 750,
-              "staticDuration": "120s",
+              "distanceMeters": 813,
+              "staticDuration": "88s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10794,
-                  "longitude": 17.02144
+                  "latitude": 51.14083,
+                  "longitude": 17.12577
                 }
               },
               "navigationInstruction": {
-                "instructions": "Trzymaj się lewego pasa na ulicy ulica marsz. Józefa Piłsudskiego. Jedź 750 metrów.",
-                "maneuver": "FORK_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 146,
-              "staticDuration": "18s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10229,
-                  "longitude": 17.02562
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Tadeusza Zielińskiego. Jedź 146 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 161,
-              "staticDuration": "29s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10131,
-                  "longitude": 17.02423
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Kolejowa. Jedź 161 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 94,
-              "staticDuration": "15s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10179,
-                  "longitude": 17.02207
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 94 metry.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 0,
-              "staticDuration": "0s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.102331,
-                  "longitude": 17.023089
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Przyjazd na ulicę ulica marsz. Józefa Piłsudskiego. Cel podróży po lewej stronie.",
-                "maneuver": "ARRIVE"
-              }
-            }
-          ]
-        }
-      ],
-      "candidateSource": "fast",
-      "calmSignals": {
-        "trafficSignals": 37,
-        "stopSigns": 2,
-        "speedBumps": 12,
-        "turns": 14,
-        "signalsPerKm": 3.3
-      },
-      "routeFriction": {
-        "version": 1,
-        "lightClusters": 14,
-        "stopClusters": 1,
-        "stopStartChains": 2,
-        "clusterPenaltySeconds": 345,
-        "sequencePenaltySeconds": 20,
-        "roadQualityPenaltySeconds": 657,
-        "turnBreakdown": {
-          "unprotectedLeft": 3,
-          "merge": 0,
-          "roundabout": 0,
-          "simpleRight": 8,
-          "simple": 0,
-          "complex": 3
-        }
-      }
-    },
-    {
-      "duration": "1638s",
-      "staticDuration": "1428s",
-      "typicalDuration": "1428s",
-      "distanceMeters": 12858,
-      "polyline": {
-        "encodedPolyline": "cubwHmcogBPJE~BKr@]`@cAbAgCv@a@Bo@Lq@lB{ArBa@tAkA|H?lBjAbIMdB}ApIIzAC`EYnBa@v@m@l@mA^uA`Ag@Lc@?cAOcB}@yAs@[OsCsASjAo@bCaAtD{@zBWx@MR_@`@@FTnAZpBVnBXtBHj@Ff@Jv@[zBiAvHIr@EdAB\\FZHVLTPPTJVDNCt@DNBPHPLn@n@Xz@\\vA\\rB^rC\\fCXfC`@pD~AxLNhAbAtHjBjNVnBJr@jCbSd@fD^|BL~@\\hCZ`CJ|@J|@Fp@R~ALz@L|@L~@Hn@L|@Fd@^rCNhA\\dCTbBHl@p@`FHl@Jp@Hn@Jt@NjAJz@tA|J\\rBVfAp@hB`@|@\\j@v@bAh@n@j@j@`@j@nBxBnCzCl@r@fAvAv@lAhAvB^r@xAhCXh@x@|A\\x@XdAThA}@dC_@bA[v@cAbCQ`@O\\}CvHu@dBk@vAKVe@jAyBrFO\\KTwAjDuChHWn@mDvIQXYROFD~@NhCNnBHhAF|@Bd@^fGDn@Dr@`@tGLrBTpDBb@B\\TxDDn@ZhFDl@B`@PjCBb@ZjFXpEDv@NjCPhCHbAH~A@~A@hBB~EBbD?d@Aj@G`AGl@QfAm@`CMj@KXWn@Yj@WRc@j@WZk@n@i@f@KJOLRN`@\\bAp@pB~@bEfBl@Pv@NxAPfCPjBRf@FRBVCVIbHt@bCT\\D`@Bp@H|AN`@D^@xACNAvBKbDMVATCHF~BQl@IZGNGHGN?TBb@Fl@LHFHDPHVJVLfAp@fAn@RHz@^`Bp@VJVJnA^TAb@KhAg@^On@_@XSXU^c@`@u@LWv@wARYLMHIXOd@MNAT@bALPBTBJ@L@p@HVDz@N\\DZD^DXDXrANp@F^~@fGXtBVhBHp@r@Lh@ITGp@SRChADZARH|@^t@\\p@RfC^b@HLFl@ZNJz@r@b@`@bAbA\\`Aj@rAP^d@r@`@Zl@RJBb@BPARCb@KVIfCk@PAlBMf@@`@FnC^ZVj@ZVJLD^FT?h@?d@?\\?z@AjBCL?B?J?`@?j@?`@?d@CVGLCl@YHEb@]JId@e@RSj@u@Xa@Ta@n@iAZk@N[P_@t@aBn@}AJWt@kBHSVu@PTT\\HLR\\p@jAv@nARXE`@Il@E\\}@tGKj@oAuCM[MY"
-      },
-      "travelAdvisory": {
-        "speedReadingIntervals": [
-          {
-            "startPolylinePointIndex": 0,
-            "endPolylinePointIndex": 375,
-            "speed": "NORMAL"
-          }
-        ]
-      },
-      "legs": [
-        {
-          "startLocation": {
-            "latLng": {
-              "latitude": 51.136978,
-              "longitude": 17.121992
-            }
-          },
-          "endLocation": {
-            "latLng": {
-              "latitude": 51.102331,
-              "longitude": 17.023089
-            }
-          },
-          "steps": [
-            {
-              "distanceMeters": 11,
-              "staticDuration": "4s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.136978,
-                  "longitude": 17.121992
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź w kierunku ulica Sienna. Jedź 11 metrów.",
-                "maneuver": "DEPART"
-              }
-            },
-            {
-              "distanceMeters": 45,
-              "staticDuration": "7s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13689,
-                  "longitude": 17.12193
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Sienna. Jedź 45 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 182,
-              "staticDuration": "33s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13692,
-                  "longitude": 17.12129
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Mazepy. Jedź 182 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 1220,
-              "staticDuration": "200s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13832,
-                  "longitude": 17.12022
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej w kierunku ulica Zielna. Jedź 1.2 kilometra.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 268,
-              "staticDuration": "57s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14395,
-                  "longitude": 17.11072
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Zielna. Jedź 268 metrów.",
+                "instructions": "Skręć w lewo w Tarasa Szewczenki",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 215,
-              "staticDuration": "22s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14527,
-                  "longitude": 17.10759
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Bolesława Krzywoustego. Jedź 215 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 297,
-              "staticDuration": "24s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14461,
-                  "longitude": 17.10473
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć lekko w prawo w kierunku Most Bolesława Krzywoustego/98. Jedź 297 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 2478,
-              "staticDuration": "198s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14462,
-                  "longitude": 17.10126
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Wjedź najazdem w ulicę Most Bolesława Krzywoustego (98). Jedź 2.5 kilometra.",
-                "maneuver": "RAMP_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 625,
-              "staticDuration": "72s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13601,
-                  "longitude": 17.06974
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą aleja Marcina Kromera. Jedź 625 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 1036,
-              "staticDuration": "107s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.1319,
-                  "longitude": 17.0638
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę aleja Tadeusza Boya-Żeleńskiego. Jedź 1.0 kilometra.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 1135,
-              "staticDuration": "146s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13778,
-                  "longitude": 17.05246
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę aleja Jana Kasprowicza. Jedź 1.1 kilometra.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 485,
-              "staticDuration": "65s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13586,
-                  "longitude": 17.03667
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Władysława Broniewskiego (342). Jedź 485 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 600,
-              "staticDuration": "67s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13701,
-                  "longitude": 17.03047
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Bałtycka. Jedź 600 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 339,
-              "staticDuration": "29s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13304,
-                  "longitude": 17.02809
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most Osobowicki. Jedź 339 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 467,
-              "staticDuration": "58s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13001,
-                  "longitude": 17.02766
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Władysława S. Reymonta. Jedź 467 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 477,
-              "staticDuration": "48s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12584,
-                  "longitude": 17.02795
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Łowiecka. Jedź 477 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 472,
-              "staticDuration": "80s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12174,
-                  "longitude": 17.02669
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Kurkowa. Jedź 472 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 53,
-              "staticDuration": "9s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11791,
-                  "longitude": 17.02806
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Stanisława Dubois. Jedź 53 metry.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 112,
-              "staticDuration": "18s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.1177,
-                  "longitude": 17.02739
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most Mieszczański. Jedź 112 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 102,
-              "staticDuration": "24s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11734,
-                  "longitude": 17.02591
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Romana Dmowskiego w kierunku Jelenia Góra/5/Kraków/Kudowa Zdrój/Zgorzelec/Zielona Góra. Jedź 102 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 163,
-              "staticDuration": "30s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11704,
-                  "longitude": 17.02454
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Władysława Jagiełły w kierunku Jelenia Góra/5/Kraków/Kudowa Zdrój/Zgorzelec/Zielona Góra. Jedź 163 metry.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 109,
-              "staticDuration": "13s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.1156,
-                  "longitude": 17.02466
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Mostowa. Jedź 109 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 104,
-              "staticDuration": "12s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11467,
-                  "longitude": 17.0242
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most gen. Władysława Sikorskiego. Jedź 104 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 712,
-              "staticDuration": "133s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11374,
-                  "longitude": 17.02395
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Podwale. Jedź 712 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 750,
-              "staticDuration": "120s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10794,
-                  "longitude": 17.02144
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Trzymaj się lewego pasa na ulicy ulica marsz. Józefa Piłsudskiego. Jedź 750 metrów.",
-                "maneuver": "FORK_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 146,
-              "staticDuration": "18s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10229,
-                  "longitude": 17.02562
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Tadeusza Zielińskiego. Jedź 146 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 161,
-              "staticDuration": "29s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10131,
-                  "longitude": 17.02423
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Kolejowa. Jedź 161 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 94,
-              "staticDuration": "15s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10179,
-                  "longitude": 17.02207
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 94 metry.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 0,
-              "staticDuration": "0s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.102331,
-                  "longitude": 17.023089
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Przyjazd na ulicę ulica marsz. Józefa Piłsudskiego. Cel podróży po lewej stronie.",
-                "maneuver": "ARRIVE"
-              }
-            }
-          ]
-        }
-      ],
-      "candidateSource": "fast",
-      "calmSignals": {
-        "trafficSignals": 37,
-        "stopSigns": 2,
-        "speedBumps": 12,
-        "turns": 15,
-        "signalsPerKm": 2.9
-      },
-      "routeFriction": {
-        "version": 1,
-        "lightClusters": 14,
-        "stopClusters": 1,
-        "stopStartChains": 1,
-        "clusterPenaltySeconds": 345,
-        "sequencePenaltySeconds": 10,
-        "roadQualityPenaltySeconds": 800,
-        "turnBreakdown": {
-          "unprotectedLeft": 5,
-          "merge": 0,
-          "roundabout": 0,
-          "simpleRight": 8,
-          "simple": 0,
-          "complex": 2
-        }
-      }
-    },
-    {
-      "duration": "1443s",
-      "staticDuration": "1319s",
-      "typicalDuration": "1319s",
-      "distanceMeters": 12548,
-      "polyline": {
-        "encodedPolyline": "cubwHmcogBPJFkCuAeAyB}A{@q@wJwGo@e@qBwAKVoAhDGVSr@Kf@ERMpAO`AQ`@KVq@z@mAjB]j@KNGLUj@Yv@M`@Uz@g@rBMb@s@hC_AvCq@bBg@fAeAnBk@j@g@TGBy@LYJ]XY`@o@nAMTy@dAURYNIDIBOBOPMWOEK@ONC^@RID[NkAf@wA`@q@RIB_@D_@HaBTeAEk@Ig@Ms@Yo@_@i@_@a@c@EYCW?Q^q@?e@Kg@KI}@q@Un@Sj@r@zAXd@LPLN`@b@h@^n@^r@Xf@Lj@HdAD^FRRJVBLf@pDhApHp@xCJn@xAhKxB~N^|BR|@\\lAj@|Ab@|@Vb@Xb@x@bA~@x@\\VpAz@RPn@p@t@`AXd@p@tA^~@Xz@\\vA\\rB^rC\\fCXfC`@pD~AxLNhAbAtHjBjNVnBJr@jCbSd@fD^|BL~@\\hCZ`CJ|@J|@Fp@\\@VHp@Rn@N`@Lb@Lv@Rl@P|Ab@tA^^Jv@TzA`@rDbAh@NjCr@^Jj@Pf@Np@RdCn@vA`@xAd@\\Lj@Rz@Xj@PjAZd@FlAHR@hBFX@jCLrAFt@DtBJx@D^@fCHjEFj@Bd@Bb@B~J^f@Bf@BpCLr@FZD^D^Fb@Hf@L^JXJb@NlBj@h@PTJh@Xh@Zt@j@p@j@bA`AbBjBx@`AnBzBr@p@VP|@`@PFTHPFNFLF`@X^`@b@l@^n@@b@?L?R?\\DjB@b@Av@JtANz@Jj@Nv@RbAj@xCVrA`AdFNv@FXPbA\\fBTlANx@Lp@P`ANz@Hf@P~@Ll@b@xBVpAXzAVpAL|@HnA@l@@f@D`ABXBVHh@Pj@FPZr@Vb@LTZx@TbAVvA`@rBJ`@Jd@b@xBPbAXjBLz@Hh@F`@Hf@Jh@Ll@d@jBDXDXHh@bAdHF`@PhAFr@Lt@Nv@Nv@JzA`@nCNbA`@rCTlAJj@^~AFVFXH\\|@hELl@v@vDL~@@fAE~@SxBQrBEp@MtBARMj@Gd@YtDMbBBv@D^FVLX`@h@rAFb@Dd@J~Ad@dElARHRFXJ\\LXJXHRFhAZXHEXEXY~B?VFZj@`A@FBHNv@@b@Ez@c@nEI|@AnAAtAAdC?|AAzAEj@Gb@v@V`A`@VJTJJLv@v@NJPFh@FXH^NLFbA`@hAh@XHIj@ObA{@~EGXMt@y@hEOt@I\\LNPTT\\HLR\\p@jAv@nARXE`@Il@E\\}@tGKj@oAuCM[MY"
-      },
-      "travelAdvisory": {
-        "speedReadingIntervals": [
-          {
-            "startPolylinePointIndex": 0,
-            "endPolylinePointIndex": 395,
-            "speed": "NORMAL"
-          }
-        ]
-      },
-      "legs": [
-        {
-          "startLocation": {
-            "latLng": {
-              "latitude": 51.136978,
-              "longitude": 17.121992
-            }
-          },
-          "endLocation": {
-            "latLng": {
-              "latitude": 51.102331,
-              "longitude": 17.023089
-            }
-          },
-          "steps": [
-            {
-              "distanceMeters": 11,
-              "staticDuration": "14s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.136978,
-                  "longitude": 17.121992
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź w kierunku ulica Sienna. Jedź 11 metrów.",
-                "maneuver": "DEPART"
-              }
-            },
-            {
-              "distanceMeters": 50,
-              "staticDuration": "16s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13689,
-                  "longitude": 17.12193
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Sienna. Jedź 50 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 499,
-              "staticDuration": "87s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13685,
-                  "longitude": 17.12263
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Rzeczna. Jedź 499 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 140,
-              "staticDuration": "12s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14088,
-                  "longitude": 17.12573
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Tarasa Szewczenki. Jedź 140 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 30,
-              "staticDuration": "3s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14157,
-                  "longitude": 17.12408
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Gorlicka. Jedź 30 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 639,
-              "staticDuration": "57s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14164,
-                  "longitude": 17.12367
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Gorlicka. Jedź 639 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 239,
-              "staticDuration": "39s",
+              "distanceMeters": 256,
+              "staticDuration": "49s",
               "endLocation": {
                 "latLng": {
                   "latitude": 51.14529,
@@ -1387,287 +723,203 @@
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica ks. Mariana Stanety. Jedź 239 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 494,
-              "staticDuration": "53s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14709,
-                  "longitude": 17.11526
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "2-gi zjazd z ronda rondo Lotników Polskich w ulicę ulica Tadeusza Bora-Komorowskiego. Jedź 494 metry.",
-                "maneuver": "ROUNDABOUT_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 50,
-              "staticDuration": "11s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.15116,
-                  "longitude": 17.11505
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Zakrzowska. Jedź 50 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 76,
-              "staticDuration": "19s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.15105,
-                  "longitude": 17.11564
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Zakrzowska. Jedź 76 metrów.",
+                "instructions": "Skręć w lewo w Gorlicka",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 40,
-              "staticDuration": "13s",
+              "distanceMeters": 328,
+              "staticDuration": "59s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.15148,
-                  "longitude": 17.11633
+                  "latitude": 51.14576,
+                  "longitude": 17.11334
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w kierunku ulica Tadeusza Bora-Komorowskiego. Jedź 40 metrów.",
+                "instructions": "Skręć w lewo w Tylna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 277,
-              "staticDuration": "22s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.15169,
-                  "longitude": 17.11587
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Tadeusza Bora-Komorowskiego. Jedź 277 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 2584,
-              "staticDuration": "172s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14951,
-                  "longitude": 17.11427
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Wjedź najazdem w ulicę aleja Jana III Sobieskiego (98). Jedź 2.6 kilometra.",
-                "maneuver": "RAMP_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 3004,
-              "staticDuration": "323s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13966,
-                  "longitude": 17.08216
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę aleja Aleksandra Brücknera (98) w kierunku Kudowa-Słone/Poznań/Jelenia Góra/Zielona Góra/Katowice/A4/Jędrzychowice/Centrum/Stadion/Port Lotniczy. Jedź 3.0 kilometra.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 928,
-              "staticDuration": "101s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11471,
-                  "longitude": 17.07136
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć lekko w lewo w ulicę plac Grunwaldzki (98). Jedź 928 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 701,
+              "distanceMeters": 294,
               "staticDuration": "61s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.11146,
-                  "longitude": 17.0593
+                  "latitude": 51.14394,
+                  "longitude": 17.11076
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą plac Grunwaldzki (98) w kierunku Centrum/Wrocław Główny/pl. Powstańców Śl./Kudowa-Słone/Poznań/Jelenia Góra/Zielona Góra/Katowice/A4/Jędrzychowice. Jedź 701 metrów.",
+                "instructions": "Skręć w prawo w Zielna",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 90,
+              "staticDuration": "10s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14374,
+                  "longitude": 17.10746
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Podążaj prosto",
                 "maneuver": "STRAIGHT"
               }
             },
             {
-              "distanceMeters": 503,
-              "staticDuration": "76s",
+              "distanceMeters": 1940,
+              "staticDuration": "152s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10895,
-                  "longitude": 17.05026
+                  "latitude": 51.14313,
+                  "longitude": 17.10662
                 }
               },
               "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo na ulicy plac Społeczny jadąc do Centrum/Stadion/Port Lotniczy. Jedź 503 metry.",
+                "instructions": "Skręć w prawo w Aleja Jana III Sobieskiego/372",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 2345,
+              "staticDuration": "216s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.1398,
+                  "longitude": 17.08288
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Bolesława Krzywoustego",
                 "maneuver": "FORK_RIGHT"
               }
             },
             {
-              "distanceMeters": 127,
-              "staticDuration": "17s",
+              "distanceMeters": 2314,
+              "staticDuration": "336s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10727,
-                  "longitude": 17.04367
+                  "latitude": 51.12879,
+                  "longitude": 17.05533
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica gen. Romualda Traugutta. Jedź 127 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 49,
-              "staticDuration": "7s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10752,
-                  "longitude": 17.04191
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Oławska. Jedź 49 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 133,
-              "staticDuration": "18s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.1076,
-                  "longitude": 17.04122
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo jadąc do ulica Piotra Skargi. Jedź 133 metry.",
-                "maneuver": "FORK_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 486,
-              "staticDuration": "77s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10791,
-                  "longitude": 17.0394
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Piotra Skargi w kierunku Jelenia Góra/Kraków/Kudowa Zdrój/Zgorzelec. Jedź 486 metrów.",
+                "instructions": "Skręć w lewo w Kardynała Stefana Wyszyńskiego",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 480,
-              "staticDuration": "86s",
+              "distanceMeters": 460,
+              "staticDuration": "75s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10398,
-                  "longitude": 17.03723
+                  "latitude": 51.10883,
+                  "longitude": 17.04731
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Podwale. Jedź 480 metrów.",
-                "maneuver": "TURN_RIGHT"
+                "instructions": "Kieruj się na prawo w Plac Powstańców Warszawy",
+                "maneuver": "TURN_SLIGHT_RIGHT"
               }
             },
             {
-              "distanceMeters": 327,
-              "staticDuration": "49s",
+              "distanceMeters": 490,
+              "staticDuration": "59s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10416,
-                  "longitude": 17.03071
+                  "latitude": 51.10753,
+                  "longitude": 17.04187
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Świdnicka. Jedź 327 metrów.",
+                "instructions": "Skręć w lewo w Podwale",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 270,
-              "staticDuration": "39s",
+              "distanceMeters": 673,
+              "staticDuration": "128s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.1014,
-                  "longitude": 17.02921
+                  "latitude": 51.10341,
+                  "longitude": 17.04026
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 270 metrów.",
-                "maneuver": "TURN_RIGHT"
+                "instructions": "Kieruj się na prawo w Podwale",
+                "maneuver": "TURN_SLIGHT_RIGHT"
               }
             },
             {
-              "distanceMeters": 156,
-              "staticDuration": "27s",
+              "distanceMeters": 349,
+              "staticDuration": "71s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10236,
-                  "longitude": 17.0257
+                  "latitude": 51.10411,
+                  "longitude": 17.03114
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Tadeusza Zielińskiego. Jedź 156 metrów.",
+                "instructions": "Skręć w lewo w Świdnicka",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 161,
-              "staticDuration": "29s",
+              "distanceMeters": 248,
+              "staticDuration": "48s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10131,
-                  "longitude": 17.02423
+                  "latitude": 51.10141,
+                  "longitude": 17.02917
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Kolejowa. Jedź 161 metrów.",
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 94,
-              "staticDuration": "15s",
+              "distanceMeters": 167,
+              "staticDuration": "23s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10179,
-                  "longitude": 17.02207
+                  "latitude": 51.10229,
+                  "longitude": 17.02591
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 94 metry.",
+                "instructions": "Skręć w lewo w Tadeusza Zielińskiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 162,
+              "staticDuration": "37s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10133,
+                  "longitude": 17.02424
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Kolejowa",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 97,
+              "staticDuration": "46s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10177,
+                  "longitude": 17.02204
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
                 "maneuver": "TURN_RIGHT"
               }
             },
@@ -1676,12 +928,12 @@
               "staticDuration": "0s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.102331,
-                  "longitude": 17.023089
+                  "latitude": 51.10237,
+                  "longitude": 17.02305
                 }
               },
               "navigationInstruction": {
-                "instructions": "Przyjazd na ulicę ulica marsz. Józefa Piłsudskiego. Cel podróży po lewej stronie.",
+                "instructions": "Dotarłeś do Marszałka Józefa Piłsudskiego. Twój cel podróży jest po lewej stronie",
                 "maneuver": "ARRIVE"
               }
             }
@@ -1690,43 +942,273 @@
       ],
       "candidateSource": "fast",
       "calmSignals": {
-        "trafficSignals": 40,
-        "stopSigns": 2,
-        "speedBumps": 8,
-        "turns": 19,
-        "signalsPerKm": 3.2
+        "trafficSignals": 25,
+        "stopSigns": 1,
+        "speedBumps": 12,
+        "turns": 17,
+        "signalsPerKm": 2.2
       },
+      "calmSignalEvents": [
+        {
+          "type": "bump",
+          "lat": 51.1375308,
+          "lng": 17.1231917,
+          "distanceAlongRouteM": 154
+        },
+        {
+          "type": "bump",
+          "lat": 51.1384504,
+          "lng": 17.1238898,
+          "distanceAlongRouteM": 268
+        },
+        {
+          "type": "bump",
+          "lat": 51.1425771,
+          "lng": 17.1220711,
+          "distanceAlongRouteM": 892
+        },
+        {
+          "type": "bump",
+          "lat": 51.1452993,
+          "lng": 17.1168833,
+          "distanceAlongRouteM": 1373
+        },
+        {
+          "type": "bump",
+          "lat": 51.1446046,
+          "lng": 17.1111972,
+          "distanceAlongRouteM": 1874
+        },
+        {
+          "type": "bump",
+          "lat": 51.1441174,
+          "lng": 17.1100812,
+          "distanceAlongRouteM": 2008
+        },
+        {
+          "type": "bump",
+          "lat": 51.1443165,
+          "lng": 17.1095389,
+          "distanceAlongRouteM": 2052
+        },
+        {
+          "type": "light",
+          "lat": 51.1403937,
+          "lng": 17.0855018,
+          "distanceAlongRouteM": 4080
+        },
+        {
+          "type": "light",
+          "lat": 51.1397482,
+          "lng": 17.0825999,
+          "distanceAlongRouteM": 4294
+        },
+        {
+          "type": "light",
+          "lat": 51.1393448,
+          "lng": 17.0806521,
+          "distanceAlongRouteM": 4437
+        },
+        {
+          "type": "light",
+          "lat": 51.1381167,
+          "lng": 17.074998,
+          "distanceAlongRouteM": 4855
+        },
+        {
+          "type": "light",
+          "lat": 51.1334484,
+          "lng": 17.0666471,
+          "distanceAlongRouteM": 5663
+        },
+        {
+          "type": "light",
+          "lat": 51.1321618,
+          "lng": 17.0645384,
+          "distanceAlongRouteM": 5868
+        },
+        {
+          "type": "light",
+          "lat": 51.1287101,
+          "lng": 17.0550846,
+          "distanceAlongRouteM": 6634
+        },
+        {
+          "type": "bump",
+          "lat": 51.1262517,
+          "lng": 17.0546768,
+          "distanceAlongRouteM": 6904
+        },
+        {
+          "type": "bump",
+          "lat": 51.1259974,
+          "lng": 17.0545742,
+          "distanceAlongRouteM": 6933
+        },
+        {
+          "type": "bump",
+          "lat": 51.1244834,
+          "lng": 17.0538152,
+          "distanceAlongRouteM": 7110
+        },
+        {
+          "type": "light",
+          "lat": 51.1223457,
+          "lng": 17.0525097,
+          "distanceAlongRouteM": 7365
+        },
+        {
+          "type": "light",
+          "lat": 51.1218968,
+          "lng": 17.0522831,
+          "distanceAlongRouteM": 7417
+        },
+        {
+          "type": "light",
+          "lat": 51.1197079,
+          "lng": 17.0513475,
+          "distanceAlongRouteM": 7669
+        },
+        {
+          "type": "light",
+          "lat": 51.1193859,
+          "lng": 17.0512357,
+          "distanceAlongRouteM": 7705
+        },
+        {
+          "type": "light",
+          "lat": 51.1169825,
+          "lng": 17.0511735,
+          "distanceAlongRouteM": 7974
+        },
+        {
+          "type": "light",
+          "lat": 51.1141332,
+          "lng": 17.0503047,
+          "distanceAlongRouteM": 8298
+        },
+        {
+          "type": "light",
+          "lat": 51.1104423,
+          "lng": 17.0481817,
+          "distanceAlongRouteM": 8736
+        },
+        {
+          "type": "light",
+          "lat": 51.1083128,
+          "lng": 17.0470633,
+          "distanceAlongRouteM": 8986
+        },
+        {
+          "type": "light",
+          "lat": 51.107365,
+          "lng": 17.0443862,
+          "distanceAlongRouteM": 9203
+        },
+        {
+          "type": "light",
+          "lat": 51.1074863,
+          "lng": 17.0422453,
+          "distanceAlongRouteM": 9358
+        },
+        {
+          "type": "bump",
+          "lat": 51.1040723,
+          "lng": 17.0410884,
+          "distanceAlongRouteM": 9773
+        },
+        {
+          "type": "light",
+          "lat": 51.1038497,
+          "lng": 17.037768,
+          "distanceAlongRouteM": 10056
+        },
+        {
+          "type": "light",
+          "lat": 51.1040623,
+          "lng": 17.0321325,
+          "distanceAlongRouteM": 10476
+        },
+        {
+          "type": "light",
+          "lat": 51.1041193,
+          "lng": 17.0310374,
+          "distanceAlongRouteM": 10553
+        },
+        {
+          "type": "light",
+          "lat": 51.1033329,
+          "lng": 17.0302104,
+          "distanceAlongRouteM": 10667
+        },
+        {
+          "type": "light",
+          "lat": 51.1028831,
+          "lng": 17.0296556,
+          "distanceAlongRouteM": 10729
+        },
+        {
+          "type": "light",
+          "lat": 51.102279,
+          "lng": 17.0296572,
+          "distanceAlongRouteM": 10792
+        },
+        {
+          "type": "bump",
+          "lat": 51.1019598,
+          "lng": 17.0294868,
+          "distanceAlongRouteM": 10829
+        },
+        {
+          "type": "light",
+          "lat": 51.1015667,
+          "lng": 17.0292761,
+          "distanceAlongRouteM": 10875
+        },
+        {
+          "type": "light",
+          "lat": 51.1022685,
+          "lng": 17.0259702,
+          "distanceAlongRouteM": 11138
+        },
+        {
+          "type": "stop",
+          "lat": 51.1013488,
+          "lng": 17.0241771,
+          "distanceAlongRouteM": 11313
+        }
+      ],
       "routeFriction": {
         "version": 1,
-        "lightClusters": 12,
-        "stopClusters": 1,
-        "stopStartChains": 4,
-        "clusterPenaltySeconds": 390,
-        "sequencePenaltySeconds": 40,
-        "roadQualityPenaltySeconds": 623,
+        "lightClusters": 8,
+        "stopClusters": 0,
+        "stopStartChains": 1,
+        "clusterPenaltySeconds": 150,
+        "sequencePenaltySeconds": 10,
+        "roadQualityPenaltySeconds": 502,
         "turnBreakdown": {
-          "unprotectedLeft": 11,
+          "unprotectedLeft": 9,
           "merge": 0,
-          "roundabout": 1,
-          "simpleRight": 5,
+          "roundabout": 0,
+          "simpleRight": 7,
           "simple": 0,
-          "complex": 3
+          "complex": 1
         }
       }
     },
     {
-      "duration": "1452s",
-      "staticDuration": "1249s",
-      "typicalDuration": "1249s",
-      "distanceMeters": 10955,
+      "duration": "1965s",
+      "staticDuration": "1965s",
+      "typicalDuration": "1965s",
+      "distanceMeters": 14736,
       "polyline": {
-        "encodedPolyline": "cubwHmcogBPJE~BKr@]`@cAbAgCv@a@Bo@Lq@lB{ArBa@tAkA|H?lBjAbIMdB}ApIIzAC`EYnBa@v@m@l@mA^uA`Ag@Lc@?cAOcB}@yAs@[OsCsASjAo@bCaAtD{@zBWx@MR_@`@@FTnAZpBVnBXtBHj@Ff@Jv@[zBiAvHIr@EdAB\\FZHVLTPPTJVDNCt@DNBPHPLn@n@Xz@\\vA\\rB^rC\\fCXfC`@pD~AxLNhAbAtHjBjNVnBJr@jCbSd@fD^|BL~@\\hCZ`CJ|@J|@Fp@R~ALz@L|@L~@Hn@L|@Fd@^rCNhA\\dCTbBHl@p@`FHl@Jp@Hn@Jt@NjAJz@tA|J\\rBVfAp@hB`@|@\\j@v@bAh@n@j@j@`@j@nBxBnCzCl@r@fAvAv@lAhAvB^r@xAhCXh@x@|A\\x@XdAThARnANr@~AdHt@vBdApDRj@bCnIhAzDZdAV~@Rz@Jd@FVXz@Xx@Tf@RTPJPDF@PBLBb@BdCB\\D`@Fx@Lv@Nr@PRDRH^LbA\\XLx@Zt@\\b@TNHXNjCtATJPHVN|DrBLFZLPHTHVH|Ah@|Bv@THVH~@Zp@TjA^RDLBJB`@FXDf@BZA|ASd@Cb@Ad@Hr@Bx@Df@FN@L@f@Df@Bh@BjAJpARn@Nt@VlAb@tAh@RHVJNDTFzCx@j@Pn@XLHXNJFbElCNJNJXRn@`@`Al@JFNJLHPJ~@j@`Af@XJt@LdAb@d@P|@b@FVFXH\\|@hELl@v@vDL~@@fAE~@SxBQrBEp@MtBARMj@Gd@YtDMbBBv@D^FVLX`@h@rAFb@Dd@J~Ad@dElARHRFXJ\\LXJXHRFhAZXHEXEXY~B?VFZj@`A@FBHNv@@b@Ez@c@nEI|@AnAAtAAdC?|AAzAEj@Gb@v@V`A`@VJTJJLv@v@NJPFh@FXH^NLFbA`@hAh@XHIj@ObA{@~EGXMt@y@hEOt@I\\LNPTT\\HLR\\p@jAv@nARXE`@Il@E\\}@tGKj@oAuCM[MY"
+        "encodedPolyline": "cubwHicogBRNF_D}EwCm@]qOqLoApCaAzDOz@MdAMd@c@bAU^k@z@GBi@r@]f@k@jAa@bAOf@U~@?Pc@zAiB|GgBbEy@hBQR}@j@SFa@H_@LMFEDSRQVgAnBg@p@A?_@^ED_@TUDK@SAEGCAC?K?EBA?CDEHAHCLMNKHULA?GNu@\\QDkBh@m@Py@RUDYBq@?I?MAe@As@O_@O{Am@k@g@_@[GOCIAIAK@]JWHUBS@WCSIUUQs@g@e@nAENh@`APXXf@FJVZ^Zj@f@zAl@^Nr@Nd@@L@H?r@LNRH^lAnI`@hCr@hEBJRv@rD`WT|ATrA^bBh@hB\\x@`@r@b@r@p@~@hAfAlA~@TPz@p@d@h@t@`A^n@d@~@Xr@Pj@V|@TfAf@jDNdABTF`@r@zF`@jDfAhI@HPtAJr@DjANnBFf@RzA\\dCGz@ERKVKPQNOD_@?WAKCSAE[EKICICOFIBCDCFAJAHAJ@J@HDJBF]bCUlCItB\\`I|AnMl@bEHTLTJFNH\\VJJLTLb@FT?Vz@`EG`@EL}AV}BJiBNiBL_@x@}@fD}AbGQp@uC`LU|@o@bCGRQx@_B~Gx@fA^`@r@n@NNr@l@r@j@ZVbAv@p@b@\\Rl@f@nB~A\\LPFh@RXBTBZBdAJhEbATF~@b@fAf@lAj@p@n@n@p@p@x@NRr@nAr@xAbBbDeAxBe@pAwB~HO`@{BjGM`@Mf@I\\_AhDtA|@l@^j@Zr@`@hBx@FDFFBJDJ@JFr@Fz@Dj@Fj@b@lH\\pGPrCn@nKPpCVnDTlDLxBF`AFpAj@bJpAdSZbFb@lHr@nLZjGHlAHnAL|BJrBFt@DfABhBBrHBbBAlAItAKn@Qz@k@zBQr@Uf@_@x@SZMBm@v@y@p@gAdARLjC|A|@h@dCdAb@RxBt@~BXhFb@b@FVBNBR@LI^Df@DvBRz@Jj@FxBP\\DPB^Dj@F|@H~@FtBBlCITAdDSVAdC[^Gn@SJGx@NhAXv@ZVJx@f@`@ZdAb@ZPrChAhA`@\\H^BJAfAa@~@c@j@[r@c@TU^u@jA}BNYPOZSVMj@IbANv@NfAF`@FHNlAPl@H@DBBJBFBJHFHv@hDLn@F\\F\\L~@Ff@Z~BDVTfAL^JPHHNLf@Mn@STE`@GT?P?f@JH@fCfARFTDfAPjBZRFNHf@d@|@v@d@^r@r@NT\\p@j@nA`@l@v@x@l@ZRDN@LAP?`@E`@GRSbAUt@Ol@IvAIh@?`@Dz@NPBJP\\HTD@?XHf@TZLLBH@d@D`A?jB@|BBvBCf@At@_@VKh@[ROFEb@_@BCJKdAuAh@y@P[`@s@FSFKRd@JZlEbLR\\Le@x@qEWYi@uAu@yA"
       },
       "travelAdvisory": {
         "speedReadingIntervals": [
           {
             "startPolylinePointIndex": 0,
-            "endPolylinePointIndex": 330,
+            "endPolylinePointIndex": 459,
             "speed": "NORMAL"
           }
         ]
@@ -1735,337 +1217,365 @@
         {
           "startLocation": {
             "latLng": {
-              "latitude": 51.136978,
-              "longitude": 17.121992
+              "latitude": 51.13698,
+              "longitude": 17.12197
             }
           },
           "endLocation": {
             "latLng": {
-              "latitude": 51.102331,
-              "longitude": 17.023089
+              "latitude": 51.10237,
+              "longitude": 17.02305
             }
           },
           "steps": [
             {
-              "distanceMeters": 11,
-              "staticDuration": "4s",
+              "distanceMeters": 13,
+              "staticDuration": "6s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.136978,
-                  "longitude": 17.121992
+                  "latitude": 51.13698,
+                  "longitude": 17.12197
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź w kierunku ulica Sienna. Jedź 11 metrów.",
+                "instructions": "Wyrusz z Sienna 4-4s",
                 "maneuver": "DEPART"
               }
             },
             {
-              "distanceMeters": 45,
-              "staticDuration": "7s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13689,
-                  "longitude": 17.12193
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Sienna. Jedź 45 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 182,
-              "staticDuration": "33s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13692,
-                  "longitude": 17.12129
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Mazepy. Jedź 182 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 1220,
-              "staticDuration": "200s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13832,
-                  "longitude": 17.12022
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej w kierunku ulica Zielna. Jedź 1.2 kilometra.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 268,
-              "staticDuration": "57s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14395,
-                  "longitude": 17.11072
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Zielna. Jedź 268 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 215,
+              "distanceMeters": 56,
               "staticDuration": "22s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.14527,
-                  "longitude": 17.10759
+                  "latitude": 51.13688,
+                  "longitude": 17.12189
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Bolesława Krzywoustego. Jedź 215 metrów.",
+                "instructions": "Skręć w lewo w Sienna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 297,
-              "staticDuration": "24s",
+              "distanceMeters": 493,
+              "staticDuration": "102s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.14461,
-                  "longitude": 17.10473
+                  "latitude": 51.13684,
+                  "longitude": 17.12269
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć lekko w prawo w kierunku Most Bolesława Krzywoustego/98. Jedź 297 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 2478,
-              "staticDuration": "198s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.14462,
-                  "longitude": 17.10126
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Wjedź najazdem w ulicę Most Bolesława Krzywoustego (98). Jedź 2.5 kilometra.",
-                "maneuver": "RAMP_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 918,
-              "staticDuration": "93s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13601,
-                  "longitude": 17.06974
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą aleja Marcina Kromera. Jedź 918 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 236,
-              "staticDuration": "17s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13062,
-                  "longitude": 17.06018
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most Warszawski. Jedź 236 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 104,
-              "staticDuration": "8s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12949,
-                  "longitude": 17.05734
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Jedności Narodowej. Jedź 104 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 2348,
-              "staticDuration": "376s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12903,
-                  "longitude": 17.05606
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica kard. Stefana Wyszyńskiego w kierunku Jelenia Góra/Kraków/Kudowa Zdrój/Zgorzelec/Lotnisko/Poznań/Zielona Góra. Jedź 2.3 kilometra.",
+                "instructions": "Skręć w lewo w Rzeczna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 350,
-              "staticDuration": "49s",
+              "distanceMeters": 1019,
+              "staticDuration": "114s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10899,
-                  "longitude": 17.04736
+                  "latitude": 51.14083,
+                  "longitude": 17.12577
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w kierunku Poznań/Zielona Góra/Centrum/Lotnisko. Jedź 350 metrów.",
+                "instructions": "Skręć w lewo w Tarasa Szewczenki",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 508,
+              "staticDuration": "53s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14683,
+                  "longitude": 17.11537
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Opuść rondo drugim zjazdem w Generała Tadeusza Bora-Komorowskiego",
+                "maneuver": "ROUNDABOUT_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 50,
+              "staticDuration": "13s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.15112,
+                  "longitude": 17.11501
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Zakrzowska",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 127,
-              "staticDuration": "17s",
+              "distanceMeters": 78,
+              "staticDuration": "10s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10727,
-                  "longitude": 17.04367
+                  "latitude": 51.15108,
+                  "longitude": 17.11563
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica gen. Romualda Traugutta. Jedź 127 metrów.",
-                "maneuver": "STRAIGHT"
+                "instructions": "Skręć w lewo w Zakrzowska",
+                "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 49,
-              "staticDuration": "7s",
+              "distanceMeters": 43,
+              "staticDuration": "14s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10752,
-                  "longitude": 17.04191
+                  "latitude": 51.15149,
+                  "longitude": 17.11635
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Oławska. Jedź 49 metrów.",
-                "maneuver": "STRAIGHT"
+                "instructions": "Skręć w lewo w Zakrzowska",
+                "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 133,
-              "staticDuration": "18s",
+              "distanceMeters": 273,
+              "staticDuration": "32s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.1076,
-                  "longitude": 17.04122
+                  "latitude": 51.15171,
+                  "longitude": 17.11587
                 }
               },
               "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo jadąc do ulica Piotra Skargi. Jedź 133 metry.",
+                "instructions": "Skręć w lewo w Generała Tadeusza Bora-Komorowskiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1693,
+              "staticDuration": "91s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14955,
+                  "longitude": 17.11426
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na prawo w Aleja Jana III Sobieskiego/372",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 166,
+              "staticDuration": "12s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14226,
+                  "longitude": 17.09404
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Zjedź w Bolesława Krzywoustego",
+                "maneuver": "TAKE_EXIT"
+              }
+            },
+            {
+              "distanceMeters": 118,
+              "staticDuration": "16s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14186,
+                  "longitude": 17.09177
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Bolesława Krzywoustego",
                 "maneuver": "FORK_RIGHT"
               }
             },
             {
-              "distanceMeters": 486,
+              "distanceMeters": 761,
               "staticDuration": "77s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10791,
-                  "longitude": 17.0394
+                  "latitude": 51.14266,
+                  "longitude": 17.09109
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Piotra Skargi w kierunku Jelenia Góra/Kraków/Kudowa Zdrój/Zgorzelec. Jedź 486 metrów.",
-                "maneuver": "TURN_LEFT"
+                "instructions": "Opuść rondo drugim zjazdem w Kowalska",
+                "maneuver": "ROUNDABOUT_LEFT"
               }
             },
             {
-              "distanceMeters": 480,
-              "staticDuration": "86s",
+              "distanceMeters": 871,
+              "staticDuration": "113s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10398,
-                  "longitude": 17.03723
+                  "latitude": 51.14146,
+                  "longitude": 17.08197
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Podwale. Jedź 480 metrów.",
+                "instructions": "Skręć w prawo w Aleja Poprzeczna",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 327,
-              "staticDuration": "49s",
+              "distanceMeters": 1043,
+              "staticDuration": "124s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10416,
-                  "longitude": 17.03071
+                  "latitude": 51.14643,
+                  "longitude": 17.07383
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Świdnicka. Jedź 327 metrów.",
+                "instructions": "Skręć w lewo w Sołtysowicka",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 270,
-              "staticDuration": "39s",
+              "distanceMeters": 466,
+              "staticDuration": "55s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.1014,
-                  "longitude": 17.02921
+                  "latitude": 51.13824,
+                  "longitude": 17.06731
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 270 metrów.",
+                "instructions": "Skręć w prawo w Piotra Czajkowskiego",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 156,
+              "distanceMeters": 2439,
+              "staticDuration": "356s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14059,
+                  "longitude": 17.06181
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Stanisława Przybyszewskiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1382,
+              "staticDuration": "182s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.13727,
+                  "longitude": 17.03026
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Bałtycka/342",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 932,
+              "staticDuration": "134s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.12587,
+                  "longitude": 17.028
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na prawo w Łowiecka",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 224,
               "staticDuration": "27s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10236,
-                  "longitude": 17.0257
+                  "latitude": 51.1181,
+                  "longitude": 17.02803
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Tadeusza Zielińskiego. Jedź 156 metrów.",
+                "instructions": "Skręć w prawo w Stanisława Dubois/342",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 9,
+              "staticDuration": "4s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.11719,
+                  "longitude": 17.02529
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się lewej strony przy Stanisława Dubois/342",
+                "maneuver": "FORK_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1674,
+              "staticDuration": "289s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.11716,
+                  "longitude": 17.02517
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Władysława Jagiełły/342",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 161,
-              "staticDuration": "29s",
+              "distanceMeters": 231,
+              "staticDuration": "45s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10131,
-                  "longitude": 17.02423
+                  "latitude": 51.10342,
+                  "longitude": 17.02338
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Kolejowa. Jedź 161 metrów.",
+                "instructions": "Skręć w prawo w Joachima Lelewela",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 94,
-              "staticDuration": "15s",
+              "distanceMeters": 96,
+              "staticDuration": "25s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10179,
-                  "longitude": 17.02207
+                  "latitude": 51.10213,
+                  "longitude": 17.0208
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 94 metry.",
-                "maneuver": "TURN_RIGHT"
+                "instructions": "Skręć w lewo w Kolejowa",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 98,
+              "staticDuration": "49s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10177,
+                  "longitude": 17.02204
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Marszałka Józefa Piłsudskiego",
+                "maneuver": "TURN_LEFT"
               }
             },
             {
@@ -2073,38 +1583,220 @@
               "staticDuration": "0s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.102331,
-                  "longitude": 17.023089
+                  "latitude": 51.10237,
+                  "longitude": 17.02305
                 }
               },
               "navigationInstruction": {
-                "instructions": "Przyjazd na ulicę ulica marsz. Józefa Piłsudskiego. Cel podróży po lewej stronie.",
+                "instructions": "Dotarłeś do Marszałka Józefa Piłsudskiego. Twój cel podróży jest po lewej stronie",
                 "maneuver": "ARRIVE"
               }
             }
           ]
         }
       ],
-      "candidateSource": "short",
+      "candidateSource": "fast",
       "calmSignals": {
-        "trafficSignals": 36,
-        "stopSigns": 2,
-        "speedBumps": 6,
-        "turns": 15,
-        "signalsPerKm": 3.3
+        "trafficSignals": 15,
+        "stopSigns": 0,
+        "speedBumps": 15,
+        "turns": 22,
+        "signalsPerKm": 1
       },
+      "calmSignalEvents": [
+        {
+          "type": "bump",
+          "lat": 51.1375308,
+          "lng": 17.1231917,
+          "distanceAlongRouteM": 154
+        },
+        {
+          "type": "bump",
+          "lat": 51.1384504,
+          "lng": 17.1238898,
+          "distanceAlongRouteM": 268
+        },
+        {
+          "type": "bump",
+          "lat": 51.1425771,
+          "lng": 17.1220711,
+          "distanceAlongRouteM": 892
+        },
+        {
+          "type": "bump",
+          "lat": 51.1452993,
+          "lng": 17.1168833,
+          "distanceAlongRouteM": 1373
+        },
+        {
+          "type": "bump",
+          "lat": 51.1461915,
+          "lng": 17.1160472,
+          "distanceAlongRouteM": 1492
+        },
+        {
+          "type": "bump",
+          "lat": 51.1385865,
+          "lng": 17.0598981,
+          "distanceAlongRouteM": 7905
+        },
+        {
+          "type": "bump",
+          "lat": 51.138629,
+          "lng": 17.059238,
+          "distanceAlongRouteM": 7952
+        },
+        {
+          "type": "bump",
+          "lat": 51.1385811,
+          "lng": 17.0588531,
+          "distanceAlongRouteM": 7979
+        },
+        {
+          "type": "light",
+          "lat": 51.1378205,
+          "lng": 17.052836,
+          "distanceAlongRouteM": 8407
+        },
+        {
+          "type": "light",
+          "lat": 51.1377273,
+          "lng": 17.0520246,
+          "distanceAlongRouteM": 8464
+        },
+        {
+          "type": "light",
+          "lat": 51.1358366,
+          "lng": 17.0361127,
+          "distanceAlongRouteM": 9594
+        },
+        {
+          "type": "light",
+          "lat": 51.1369959,
+          "lng": 17.0304868,
+          "distanceAlongRouteM": 10037
+        },
+        {
+          "type": "light",
+          "lat": 51.1332579,
+          "lng": 17.0280884,
+          "distanceAlongRouteM": 10624
+        },
+        {
+          "type": "bump",
+          "lat": 51.1287819,
+          "lng": 17.0274758,
+          "distanceAlongRouteM": 11124
+        },
+        {
+          "type": "light",
+          "lat": 51.1270113,
+          "lng": 17.0274907,
+          "distanceAlongRouteM": 11320
+        },
+        {
+          "type": "light",
+          "lat": 51.1256936,
+          "lng": 17.0279398,
+          "distanceAlongRouteM": 11471
+        },
+        {
+          "type": "light",
+          "lat": 51.1250589,
+          "lng": 17.0276989,
+          "distanceAlongRouteM": 11544
+        },
+        {
+          "type": "bump",
+          "lat": 51.1222769,
+          "lng": 17.0263913,
+          "distanceAlongRouteM": 11867
+        },
+        {
+          "type": "bump",
+          "lat": 51.1203904,
+          "lng": 17.0282717,
+          "distanceAlongRouteM": 12121
+        },
+        {
+          "type": "light",
+          "lat": 51.1180921,
+          "lng": 17.0280045,
+          "distanceAlongRouteM": 12384
+        },
+        {
+          "type": "light",
+          "lat": 51.1171246,
+          "lng": 17.0249111,
+          "distanceAlongRouteM": 12634
+        },
+        {
+          "type": "bump",
+          "lat": 51.1163674,
+          "lng": 17.0244457,
+          "distanceAlongRouteM": 12724
+        },
+        {
+          "type": "light",
+          "lat": 51.113193,
+          "lng": 17.0232152,
+          "distanceAlongRouteM": 13106
+        },
+        {
+          "type": "light",
+          "lat": 51.1119759,
+          "lng": 17.0218624,
+          "distanceAlongRouteM": 13276
+        },
+        {
+          "type": "light",
+          "lat": 51.1115169,
+          "lng": 17.0213571,
+          "distanceAlongRouteM": 13337
+        },
+        {
+          "type": "bump",
+          "lat": 51.1077953,
+          "lng": 17.0212429,
+          "distanceAlongRouteM": 13759
+        },
+        {
+          "type": "light",
+          "lat": 51.1068932,
+          "lng": 17.0213794,
+          "distanceAlongRouteM": 13856
+        },
+        {
+          "type": "light",
+          "lat": 51.1047345,
+          "lng": 17.0217551,
+          "distanceAlongRouteM": 14101
+        },
+        {
+          "type": "bump",
+          "lat": 51.1034174,
+          "lng": 17.0231673,
+          "distanceAlongRouteM": 14273
+        },
+        {
+          "type": "bump",
+          "lat": 51.1033872,
+          "lng": 17.0234786,
+          "distanceAlongRouteM": 14288
+        }
+      ],
       "routeFriction": {
         "version": 1,
-        "lightClusters": 12,
-        "stopClusters": 1,
-        "stopStartChains": 3,
-        "clusterPenaltySeconds": 330,
-        "sequencePenaltySeconds": 30,
-        "roadQualityPenaltySeconds": 662,
+        "lightClusters": 5,
+        "stopClusters": 0,
+        "stopStartChains": 0,
+        "clusterPenaltySeconds": 105,
+        "sequencePenaltySeconds": 0,
+        "roadQualityPenaltySeconds": 651,
         "turnBreakdown": {
-          "unprotectedLeft": 6,
+          "unprotectedLeft": 12,
           "merge": 0,
-          "roundabout": 0,
+          "roundabout": 2,
           "simpleRight": 7,
           "simple": 0,
           "complex": 2
@@ -2112,18 +1804,18 @@
       }
     },
     {
-      "duration": "1923s",
-      "staticDuration": "1765s",
-      "typicalDuration": "1765s",
-      "distanceMeters": 15636,
+      "duration": "2008s",
+      "staticDuration": "2008s",
+      "typicalDuration": "2008s",
+      "distanceMeters": 16458,
       "polyline": {
-        "encodedPolyline": "cubwHmcogBPJFkCLkGLsDCyDc@cGL{D?{B?cBdD@l@sAb@]zAObAcBmAcD_@mAs@eDs@mCGY?ULwAZsBz@sENsALcCBqAAs@Lc@b@mBT_APq@XiAx@yCh@oBnAqExAsFNa@Pa@Pe@HWpFwONe@vAyD~AwET}@FSDWFYBMx@{Eb@aCRiARw@BQJo@Hc@VPfGzAR\\HJRL|@Rp@JZFdAj@d@L`CJbDBl@Cv@kATPP?LId@aATw@RsAVoDPaAlA{Ef@eBj@wAp@ZE`ADbEDhAFfAb@rEDZJt@Hh@H^FLP`@Tb@Ld@Ln@FXlB`JZtAFd@MnDCr@QhH?ZG`CUtBCLEl@?h@BdAPnDJj@Rr@Xj@`@f@j@l@lClCdChCzHdIjCfCf@\\z@^t@RdCh@rAZhJxBVDV?IRGVC`@?h@JrAT|CHtABr@A|@Cb@Gh@U|@M\\Ud@oBrCWZ]ZIAKBILEZIPKJk@v@a@n@uAxBOT[f@c@r@U`@MZo@rBuArE_@rAk@bBg@fAORg@`@UTY^Wd@kBzEUf@[l@iAbB[`@YXe@\\YTu@j@m@`@e@VmAr@eBlAiAz@{@f@dE~NzAtFRp@HLLJfBx@RJLFhEtBxBpAzEzCf@b@l@j@p@d@p@b@hBhATLc@`COjAAt@Dj@Jp@Nr@N\\Rf@~@dBjAbCnAfC~@jBn@lAVf@N`@Dt@A~@y@lMCb@KhBOxBKhBErA?nBBlBB|CD|D@~@BdBB`D?T@^@lDFlCHzH?P?P@~@@z@D`E@t@Bx@@XB^RfBL`AD\\RjBNtA`AvI`@nDl@nD\\fBFXDVJd@jAhG|@nEjBxJNz@bBzI|DrSj@vCn@dDDTfAtFRjAr@nDJj@Hb@P`AObAETa@|CIf@ERGXGXEPGTMf@Qp@Qr@CJGTOn@I^I^Kd@GTERMf@Ml@U|@I\\GZGVGXSz@]pAMj@Kj@c@nB]~AQXUf@GXI\\_@`BKZU`@q@h@m@b@QLSVo@Za@N@f@D`ABXBVHh@Pj@FPZr@Vb@LTZx@TbAVvA`@rBJ`@Jd@b@xBPbAXjBLz@Hh@F`@Hf@Jh@Ll@d@jBDXDXHh@bAdHF`@PhAFr@Lt@Nv@Nv@JzA`@nCNbA`@rCTlAJj@^~AFVFXH\\|@hELl@v@vDL~@@fAE~@SxBQrBEp@MtBARMj@Gd@YtDMbBBv@D^FVLX`@h@rAFb@Dd@J~Ad@dElARHRFXJ\\LXJXHRFhAZXHEXEXY~B?VFZj@`A@FBHNv@@b@Ez@c@nEI|@AnAAtAAdC?|AAzAEj@Gb@v@V`A`@VJTJJLv@v@NJPFh@FXH^NLFbA`@hAh@XHIj@ObA{@~EGXMt@y@hEOt@I\\LNPTT\\HLR\\p@jAv@nARXE`@Il@E\\}@tGKj@oAuCM[MY"
+        "encodedPolyline": "cubwHicogBRNF_D}EwCm@]qOqLhA_DLWfAkDhAuD|BwHz@iCt@gBZs@pEwI`@cA`@aAL]HYpBuG^{@JO~CkFj@qCH[r@iChEeOrA{EFWh@aB~@wClDiK\\y@pAcDvBeHX{A^yBBKjAmGd@oCBYd@iER}BPkBH}BjCEl@HVDp@Bb@Bb@D|@L`@Zl@pA\\\\HN^Xl@PTNVTl@|@ZhA\\rAFT^z@Xf@Tf@`AtBV\\FBJADEHGT[Tm@Jg@TeBTwCRwALk@n@cCh@sBf@sALYHAh@PE|@@x@?pAHnCJzA`@dETbBNh@HP^`A^|AxBbKLl@Hp@Bn@Cr@IdCS`IC~AEt@Gf@K`AEd@Ah@DjBDx@JzAJx@Rn@JTZd@`AbAbEhEdDjDhIrI|A`A`FvAxAb@hH`Bx@Rf@LObA?f@Bf@\\xDJbBBtAA\\A`@Gh@Ol@Ut@GLIRqAnBc@p@[VSJG?G?G@EDABABCFyA~BgAbB[`@s@lAm@pAINo@rBGRyAtE_B|EeA~AaA~AINiA|Bm@xASb@{BjDsAdAe@X{Ax@sAt@MH}AjAc@`@i@d@m@\\hGfUTx@HVJNlDlBpDhBlIlFx@d@zAjAnDdC[bBOdAEh@?h@@`@F`@Jf@Pj@`@dAx@bBz@fB~A`D|@dBp@lAP^Pl@Hp@?x@u@hMARGz@Cr@A|@@pA?XG~@Iv@Op@E\\?`@DpCA^HpD?rBBZ?d@@z@@zFDnCHhEDbEBlB?t@FxG?TBhAD~@Dd@^lD@P^dDDZbA|Ih@vEvArHdGv[hBlJVvAdD|P~AhIz@tEH\\f@tC`@tBBR\\vBIl@CNMdAEVQhAGZG\\CNCHI^{C~L}@nDc@nBa@hBOn@EPKh@a@rBENa@bBS`Ac@lBIR_@f@g@`@s@f@YZIEM?MBODOJGFEJAHBhABf@J`AHZFXDH\\z@FLRRRFFZVx@x@jER`ATfA^hBrAvILn@Lv@Nz@NPTtAHj@dArHBHBVHf@BVAL@LJr@DTBTDTBTFb@NLHTXdB\\hBLx@Hb@HTDJFPHLVZXVJDXHJ@\\?b@IPGt@]HAVAF@PDNF`Aj@JBRFBBVRb@j@b@j@HMzA_Bd@k@b@[v@aAFGJGPAZHh@j@XVjBfB`At@pCnBrAx@WfAEPUv@gB`Ia@dBiAnFk@pC_@rBAP?D?TB^@HDJFXRx@AjAyArLIn@Ip@WrAEZKz@?V@TFLf@|@HVJ^DVB^Ep@e@tEGv@G`A?T?b@?lDG|D@N?L@N@PBTBJDRXL|Al@TJ|@r@FFVJHB`@Bx@V~BfAt@ZM|@AHGb@Gb@SjAk@|CoApG?L?L?P@P@J@F@BFP|A`CV^PZLDDDRXGb@[fD_@fDSbAWYi@uAu@yA"
       },
       "travelAdvisory": {
         "speedReadingIntervals": [
           {
             "startPolylinePointIndex": 0,
-            "endPolylinePointIndex": 457,
+            "endPolylinePointIndex": 454,
             "speed": "NORMAL"
           }
         ]
@@ -2132,462 +1824,322 @@
         {
           "startLocation": {
             "latLng": {
-              "latitude": 51.136978,
-              "longitude": 17.121992
+              "latitude": 51.13698,
+              "longitude": 17.12197
             }
           },
           "endLocation": {
             "latLng": {
-              "latitude": 51.102331,
-              "longitude": 17.023089
+              "latitude": 51.10237,
+              "longitude": 17.02305
             }
           },
           "steps": [
             {
-              "distanceMeters": 11,
-              "staticDuration": "14s",
+              "distanceMeters": 13,
+              "staticDuration": "6s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.136978,
-                  "longitude": 17.121992
+                  "latitude": 51.13698,
+                  "longitude": 17.12197
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź w kierunku ulica Sienna. Jedź 11 metrów.",
+                "instructions": "Wyrusz z Sienna 4-4s",
                 "maneuver": "DEPART"
               }
             },
             {
-              "distanceMeters": 513,
-              "staticDuration": "84s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13689,
-                  "longitude": 17.12193
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Sienna. Jedź 513 metry.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 92,
-              "staticDuration": "20s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13684,
-                  "longitude": 17.12916
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Miejska. Jedź 92 metry.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 113,
+              "distanceMeters": 56,
               "staticDuration": "22s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.13601,
-                  "longitude": 17.12915
+                  "latitude": 51.13688,
+                  "longitude": 17.12189
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć lekko w lewo w ulicę ulica Miejska. Jedź 113 metry.",
+                "instructions": "Skręć w lewo w Sienna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 52,
-              "staticDuration": "16s",
+              "distanceMeters": 493,
+              "staticDuration": "102s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.13514,
-                  "longitude": 17.1298
+                  "latitude": 51.13684,
+                  "longitude": 17.12269
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć lekko w lewo w ulicę ulica Dłutowa. Jedź 52 metry.",
+                "instructions": "Skręć w lewo w Rzeczna",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 528,
-              "staticDuration": "83s",
+              "distanceMeters": 2405,
+              "staticDuration": "201s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.1348,
-                  "longitude": 17.1303
+                  "latitude": 51.14083,
+                  "longitude": 17.12577
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Mroźna. Jedź 528 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 444,
-              "staticDuration": "28s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.13524,
-                  "longitude": 17.13712
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć lekko w prawo w ulicę ulica Tarasa Szewczenki. Jedź 444 metry.",
+                "instructions": "Skręć w prawo w Tarasa Szewczenki",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 746,
-              "staticDuration": "97s",
+              "distanceMeters": 1021,
+              "staticDuration": "120s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.13323,
-                  "longitude": 17.14256
+                  "latitude": 51.12933,
+                  "longitude": 17.15442
                 }
               },
               "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Wrocławska. Jedź 746 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 530,
-              "staticDuration": "86s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12975,
-                  "longitude": 17.15156
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Szkolna. Jedź 530 metrów.",
+                "instructions": "Skręć w prawo w Dworska",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 41,
-              "staticDuration": "8s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12512,
-                  "longitude": 17.15018
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć lekko w lewo w ulicę ulica Dworska. Jedź 41 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 378,
-              "staticDuration": "51s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12484,
-                  "longitude": 17.15056
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Wilczycka. Jedź 378 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 29,
-              "staticDuration": "11s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.12315,
-                  "longitude": 17.15481
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Wilczycka. Jedź 29 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 231,
-              "staticDuration": "20s",
+              "distanceMeters": 1967,
+              "staticDuration": "142s",
               "endLocation": {
                 "latLng": {
                   "latitude": 51.1229,
-                  "longitude": 17.15467
+                  "longitude": 17.15466
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w kierunku Most Wilczycki. Jedź 231 metrów.",
+                "instructions": "Skręć w prawo w Wilczycka",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 1773,
-              "staticDuration": "126s",
+              "distanceMeters": 390,
+              "staticDuration": "50s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.12262,
-                  "longitude": 17.15143
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most Wilczycki. Jedź 1.8 kilometra.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 406,
-              "staticDuration": "47s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11333,
+                  "latitude": 51.11359,
                   "longitude": 17.13543
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Strachocińska (455). Jedź 406 metrów.",
+                "instructions": "Skręć w prawo w Swojczycka/455/372",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 1139,
-              "staticDuration": "156s",
+              "distanceMeters": 1167,
+              "staticDuration": "122s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.11439,
-                  "longitude": 17.13056
+                  "latitude": 51.11415,
+                  "longitude": 17.13075
                 }
               },
               "navigationInstruction": {
-                "instructions": "Zjedź z ronda, 3-ci zjazd w ulicę ulica Miłoszycka. Jedź 1.1 kilometra.",
-                "maneuver": "ROUNDABOUT_RIGHT"
+                "instructions": "Opuść rondo trzecim zjazdem w Miłoszycka",
+                "maneuver": "ROUNDABOUT_LEFT"
               }
             },
             {
-              "distanceMeters": 953,
-              "staticDuration": "111s",
+              "distanceMeters": 947,
+              "staticDuration": "97s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.12199,
-                  "longitude": 17.12028
+                  "latitude": 51.12198,
+                  "longitude": 17.12026
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Mydlana. Jedź 953 metry.",
+                "instructions": "Skręć w lewo w Mydlana",
                 "maneuver": "TURN_LEFT"
               }
             },
             {
-              "distanceMeters": 3200,
-              "staticDuration": "304s",
+              "distanceMeters": 3956,
+              "staticDuration": "481s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.11534,
-                  "longitude": 17.11273
+                  "latitude": 51.11537,
+                  "longitude": 17.1127
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Swojczycka (455). Jedź 3.2 kilometra.",
+                "instructions": "Skręć w prawo w Swojczycka/455/372",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 783,
-              "staticDuration": "99s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10802,
-                  "longitude": 17.07056
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą Most Zwierzyniecki (455). Jedź 783 metry.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 187,
-              "staticDuration": "39s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11157,
-                  "longitude": 17.06126
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę plac Grunwaldzki (98) w kierunku Kudowa-Słone. Jedź 187 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 701,
-              "staticDuration": "61s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.11146,
-                  "longitude": 17.0593
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą plac Grunwaldzki (98). Jedź 701 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 503,
-              "staticDuration": "76s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10895,
-                  "longitude": 17.05026
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo na ulicy plac Społeczny jadąc do Centrum/Stadion/Port Lotniczy. Jedź 503 metry.",
-                "maneuver": "FORK_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 127,
-              "staticDuration": "17s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10727,
-                  "longitude": 17.04367
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica gen. Romualda Traugutta. Jedź 127 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 49,
-              "staticDuration": "7s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10752,
-                  "longitude": 17.04191
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Jedź dalej ulicą ulica Oławska. Jedź 49 metrów.",
-                "maneuver": "STRAIGHT"
-              }
-            },
-            {
-              "distanceMeters": 133,
-              "staticDuration": "18s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.1076,
-                  "longitude": 17.04122
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Trzymaj się kierunku w prawo jadąc do ulica Piotra Skargi. Jedź 133 metry.",
-                "maneuver": "FORK_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 486,
-              "staticDuration": "77s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10791,
-                  "longitude": 17.0394
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Piotra Skargi w kierunku Jelenia Góra/Kraków/Kudowa Zdrój/Zgorzelec. Jedź 486 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 480,
-              "staticDuration": "86s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10398,
-                  "longitude": 17.03723
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Podwale. Jedź 480 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 327,
-              "staticDuration": "49s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.10416,
-                  "longitude": 17.03071
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Świdnicka. Jedź 327 metrów.",
-                "maneuver": "TURN_LEFT"
-              }
-            },
-            {
-              "distanceMeters": 270,
-              "staticDuration": "39s",
-              "endLocation": {
-                "latLng": {
-                  "latitude": 51.1014,
-                  "longitude": 17.02921
-                }
-              },
-              "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 270 metrów.",
-                "maneuver": "TURN_RIGHT"
-              }
-            },
-            {
-              "distanceMeters": 156,
+              "distanceMeters": 204,
               "staticDuration": "27s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10236,
-                  "longitude": 17.0257
+                  "latitude": 51.11155,
+                  "longitude": 17.06123
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w lewo w ulicę ulica Tadeusza Zielińskiego. Jedź 156 metrów.",
-                "maneuver": "TURN_LEFT"
+                "instructions": "Opuść rondo trzecim zjazdem w Plac Grunwaldzki",
+                "maneuver": "ROUNDABOUT_LEFT"
               }
             },
             {
-              "distanceMeters": 161,
-              "staticDuration": "29s",
+              "distanceMeters": 686,
+              "staticDuration": "51s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10131,
-                  "longitude": 17.02423
+                  "latitude": 51.11137,
+                  "longitude": 17.05927
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica Kolejowa. Jedź 161 metrów.",
+                "instructions": "Zjedź w Plac Grunwaldzki",
+                "maneuver": "TAKE_EXIT"
+              }
+            },
+            {
+              "distanceMeters": 569,
+              "staticDuration": "89s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10901,
+                  "longitude": 17.05027
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się lewej strony przy Kujawska w kierunku Kudowa-Słone",
+                "maneuver": "FORK_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 397,
+              "staticDuration": "61s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10505,
+                  "longitude": 17.04801
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Generała Kazimierza Pułaskiego",
+                "maneuver": "FORK_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 319,
+              "staticDuration": "58s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.1019,
+                  "longitude": 17.04654
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Komuny Paryskiej",
                 "maneuver": "TURN_RIGHT"
               }
             },
             {
-              "distanceMeters": 94,
-              "staticDuration": "15s",
+              "distanceMeters": 171,
+              "staticDuration": "27s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.10179,
-                  "longitude": 17.02207
+                  "latitude": 51.10322,
+                  "longitude": 17.04249
                 }
               },
               "navigationInstruction": {
-                "instructions": "Skręć w prawo w ulicę ulica marsz. Józefa Piłsudskiego. Jedź 94 metry.",
+                "instructions": "Trzymaj się lewej strony przy Komuny Paryskiej",
+                "maneuver": "FORK_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 674,
+              "staticDuration": "127s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10341,
+                  "longitude": 17.04026
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na prawo w Podwale",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 349,
+              "staticDuration": "71s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10411,
+                  "longitude": 17.03114
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Świdnicka",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 248,
+              "staticDuration": "48s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10141,
+                  "longitude": 17.02917
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 166,
+              "staticDuration": "23s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10229,
+                  "longitude": 17.02591
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tadeusza Zielińskiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 162,
+              "staticDuration": "37s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10133,
+                  "longitude": 17.02424
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Kolejowa",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 98,
+              "staticDuration": "46s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10177,
+                  "longitude": 17.02204
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
                 "maneuver": "TURN_RIGHT"
               }
             },
@@ -2596,12 +2148,653 @@
               "staticDuration": "0s",
               "endLocation": {
                 "latLng": {
-                  "latitude": 51.102331,
-                  "longitude": 17.023089
+                  "latitude": 51.10237,
+                  "longitude": 17.02305
                 }
               },
               "navigationInstruction": {
-                "instructions": "Przyjazd na ulicę ulica marsz. Józefa Piłsudskiego. Cel podróży po lewej stronie.",
+                "instructions": "Dotarłeś do Marszałka Józefa Piłsudskiego. Twój cel podróży jest po lewej stronie",
+                "maneuver": "ARRIVE"
+              }
+            }
+          ]
+        }
+      ],
+      "candidateSource": "fast",
+      "calmSignals": {
+        "trafficSignals": 26,
+        "stopSigns": 3,
+        "speedBumps": 9,
+        "turns": 19,
+        "signalsPerKm": 1.6
+      },
+      "calmSignalEvents": [
+        {
+          "type": "bump",
+          "lat": 51.1375308,
+          "lng": 17.1231917,
+          "distanceAlongRouteM": 154
+        },
+        {
+          "type": "bump",
+          "lat": 51.1384504,
+          "lng": 17.1238898,
+          "distanceAlongRouteM": 268
+        },
+        {
+          "type": "bump",
+          "lat": 51.1306049,
+          "lng": 17.1484422,
+          "distanceAlongRouteM": 2517
+        },
+        {
+          "type": "bump",
+          "lat": 51.1161351,
+          "lng": 17.1280915,
+          "distanceAlongRouteM": 6626
+        },
+        {
+          "type": "bump",
+          "lat": 51.1167404,
+          "lng": 17.1265829,
+          "distanceAlongRouteM": 6752
+        },
+        {
+          "type": "bump",
+          "lat": 51.1170638,
+          "lng": 17.1257457,
+          "distanceAlongRouteM": 6822
+        },
+        {
+          "type": "light",
+          "lat": 51.1218181,
+          "lng": 17.1203806,
+          "distanceAlongRouteM": 7477
+        },
+        {
+          "type": "light",
+          "lat": 51.1155636,
+          "lng": 17.1110875,
+          "distanceAlongRouteM": 8561
+        },
+        {
+          "type": "light",
+          "lat": 51.1153602,
+          "lng": 17.1105922,
+          "distanceAlongRouteM": 8602
+        },
+        {
+          "type": "light",
+          "lat": 51.1136535,
+          "lng": 17.1043437,
+          "distanceAlongRouteM": 9126
+        },
+        {
+          "type": "light",
+          "lat": 51.1136715,
+          "lng": 17.1041893,
+          "distanceAlongRouteM": 9137
+        },
+        {
+          "type": "light",
+          "lat": 51.1134723,
+          "lng": 17.0910049,
+          "distanceAlongRouteM": 10065
+        },
+        {
+          "type": "bump",
+          "lat": 51.1084996,
+          "lng": 17.069164,
+          "distanceAlongRouteM": 11724
+        },
+        {
+          "type": "light",
+          "lat": 51.1085182,
+          "lng": 17.0688084,
+          "distanceAlongRouteM": 11749
+        },
+        {
+          "type": "light",
+          "lat": 51.1094246,
+          "lng": 17.0661101,
+          "distanceAlongRouteM": 11963
+        },
+        {
+          "type": "light",
+          "lat": 51.1099408,
+          "lng": 17.0645723,
+          "distanceAlongRouteM": 12085
+        },
+        {
+          "type": "light",
+          "lat": 51.1103472,
+          "lng": 17.0632677,
+          "distanceAlongRouteM": 12187
+        },
+        {
+          "type": "light",
+          "lat": 51.1113442,
+          "lng": 17.0614778,
+          "distanceAlongRouteM": 12360
+        },
+        {
+          "type": "light",
+          "lat": 51.1116611,
+          "lng": 17.0596129,
+          "distanceAlongRouteM": 12550
+        },
+        {
+          "type": "light",
+          "lat": 51.1101516,
+          "lng": 17.0549719,
+          "distanceAlongRouteM": 12922
+        },
+        {
+          "type": "light",
+          "lat": 51.1058622,
+          "lng": 17.0473665,
+          "distanceAlongRouteM": 13737
+        },
+        {
+          "type": "light",
+          "lat": 51.1042789,
+          "lng": 17.0485101,
+          "distanceAlongRouteM": 13944
+        },
+        {
+          "type": "light",
+          "lat": 51.1040217,
+          "lng": 17.0482489,
+          "distanceAlongRouteM": 13979
+        },
+        {
+          "type": "light",
+          "lat": 51.103768,
+          "lng": 17.0480139,
+          "distanceAlongRouteM": 14011
+        },
+        {
+          "type": "light",
+          "lat": 51.1020734,
+          "lng": 17.0466485,
+          "distanceAlongRouteM": 14222
+        },
+        {
+          "type": "bump",
+          "lat": 51.1030967,
+          "lng": 17.0428753,
+          "distanceAlongRouteM": 14531
+        },
+        {
+          "type": "stop",
+          "lat": 51.1031367,
+          "lng": 17.0427531,
+          "distanceAlongRouteM": 14541
+        },
+        {
+          "type": "stop",
+          "lat": 51.1031899,
+          "lng": 17.042581,
+          "distanceAlongRouteM": 14554
+        },
+        {
+          "type": "light",
+          "lat": 51.1038497,
+          "lng": 17.037768,
+          "distanceAlongRouteM": 14914
+        },
+        {
+          "type": "light",
+          "lat": 51.1040623,
+          "lng": 17.0321325,
+          "distanceAlongRouteM": 15334
+        },
+        {
+          "type": "light",
+          "lat": 51.1041193,
+          "lng": 17.0310374,
+          "distanceAlongRouteM": 15410
+        },
+        {
+          "type": "light",
+          "lat": 51.1033329,
+          "lng": 17.0302104,
+          "distanceAlongRouteM": 15525
+        },
+        {
+          "type": "light",
+          "lat": 51.1028831,
+          "lng": 17.0296556,
+          "distanceAlongRouteM": 15587
+        },
+        {
+          "type": "light",
+          "lat": 51.102279,
+          "lng": 17.0296572,
+          "distanceAlongRouteM": 15649
+        },
+        {
+          "type": "bump",
+          "lat": 51.1019598,
+          "lng": 17.0294868,
+          "distanceAlongRouteM": 15687
+        },
+        {
+          "type": "light",
+          "lat": 51.1015667,
+          "lng": 17.0292761,
+          "distanceAlongRouteM": 15733
+        },
+        {
+          "type": "light",
+          "lat": 51.1022685,
+          "lng": 17.0259702,
+          "distanceAlongRouteM": 15995
+        },
+        {
+          "type": "stop",
+          "lat": 51.1013488,
+          "lng": 17.0241771,
+          "distanceAlongRouteM": 16171
+        }
+      ],
+      "routeFriction": {
+        "version": 1,
+        "lightClusters": 7,
+        "stopClusters": 1,
+        "stopStartChains": 2,
+        "clusterPenaltySeconds": 195,
+        "sequencePenaltySeconds": 20,
+        "roadQualityPenaltySeconds": 856,
+        "turnBreakdown": {
+          "unprotectedLeft": 5,
+          "merge": 0,
+          "roundabout": 2,
+          "simpleRight": 10,
+          "simple": 0,
+          "complex": 3
+        }
+      }
+    },
+    {
+      "duration": "1730s",
+      "staticDuration": "1730s",
+      "typicalDuration": "1730s",
+      "distanceMeters": 11425,
+      "polyline": {
+        "encodedPolyline": "cubwHicogBRNF_D}EwCm@]qOqLoApCaAzDOz@MdAMd@c@bAU^k@z@GBi@r@]f@k@jAa@bAOf@U~@?Pc@zAiB|GgBbEy@hBQR}@j@SF@d@?D?TMrDc@nEYxBCXOjAAL?H@FBDfBz@HJHX?t@CdAErB@^HXRFb@Av@RhBbAHHDHBPCNCRg@xAYbAu@pCENAL?L@J@LBJb@v@bB|BZd@sA`Cs@vAGHIFKFu@XMJ`A`HQh@EPI\\If@e@rDCTIh@Id@CLO`AAl@BXHb@HRNVJLNJTDZ@d@AX?`@LRRP^Vp@V|@Rz@TvAJr@Lj@Rv@BTF`@r@zF`@jDfAhI@HPtAJr@l@vEtCnTN~@PrAvBdPVhBNjATxAXhBt@zFNtAHt@Fj@NxAFp@Lv@`@tCNdAb@|CJt@^hCXxBHl@dAhIf@rDvAfK?Dl@lDTz@@@j@bBr@xARZr@dAh@l@\\`@j@p@`BlBfBlBbCnC~@lAhAlB^p@P\\Td@pAhCHPHLT^j@bABDLXN`@XfAFZHf@FZJr@F`@h@jCz@lDFVv@bC|@hCHV@DDH^pAdB`Gd@dBn@tBPn@Z`AZhAPt@HZH^Nz@JLPNRN\\Lr@D|CTTGXDzBVTFTF\\JbAX|@\\DBvAh@p@^ZP`Ab@pCxAr@\\vCxAlAl@d@PvFjBbCx@fBj@tCZzEYLH|AF~@Fd@DhDVZDd@Fl@PTH^Lh@RbA\\x@Zf@PNDj@PdAZLBzA`@pAr@f@\\pDvBJHLJNJjCdBTNXNnAp@~@h@^Lv@nAHb@@p@?THbGDf@LtFl@`BLZN\\n@tA`@|@HZXt@FRTj@A^INIn@Gr@_@jH@PBVDXFRBHHNZ^\\DTDvALt@PdBh@hAXj@Rp@PXLVFb@Px@XTFp@PJD\\JWrAEZKz@?V@TFLf@|@HVJ^DVB^Ep@e@tEGv@G`A?T?b@?lDG|D@N?L@N@PBTBJDRXL|Al@TJ|@r@?FDV?FA`@ATAZE^KbACN[tCjBr@~@^`Bv@oApG?L?L?P@P@J@F@BFP|A`CV^PZLDDDRXGb@[fD_@fDSbAWYi@uAu@yA"
+      },
+      "travelAdvisory": {
+        "speedReadingIntervals": [
+          {
+            "startPolylinePointIndex": 0,
+            "endPolylinePointIndex": 363,
+            "speed": "NORMAL"
+          }
+        ]
+      },
+      "legs": [
+        {
+          "startLocation": {
+            "latLng": {
+              "latitude": 51.13698,
+              "longitude": 17.12197
+            }
+          },
+          "endLocation": {
+            "latLng": {
+              "latitude": 51.10237,
+              "longitude": 17.02305
+            }
+          },
+          "steps": [
+            {
+              "distanceMeters": 13,
+              "staticDuration": "6s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.13698,
+                  "longitude": 17.12197
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Wyrusz z Sienna 4-4s",
+                "maneuver": "DEPART"
+              }
+            },
+            {
+              "distanceMeters": 56,
+              "staticDuration": "22s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.13688,
+                  "longitude": 17.12189
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Sienna",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 493,
+              "staticDuration": "102s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.13684,
+                  "longitude": 17.12269
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Rzeczna",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 813,
+              "staticDuration": "88s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14083,
+                  "longitude": 17.12577
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tarasa Szewczenki",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 256,
+              "staticDuration": "49s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14529,
+                  "longitude": 17.11689
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Gorlicka",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 328,
+              "staticDuration": "59s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14576,
+                  "longitude": 17.11334
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tylna",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 294,
+              "staticDuration": "61s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14394,
+                  "longitude": 17.11076
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Zielna",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 168,
+              "staticDuration": "42s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14374,
+                  "longitude": 17.10746
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 107,
+              "staticDuration": "24s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14491,
+                  "longitude": 17.10605
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Bolesława Krzywoustego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1721,
+              "staticDuration": "127s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14458,
+                  "longitude": 17.1046
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na prawo w Aleja Jana III Sobieskiego/372",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 2345,
+              "staticDuration": "216s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.1398,
+                  "longitude": 17.08288
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Bolesława Krzywoustego",
+                "maneuver": "FORK_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 2274,
+              "staticDuration": "328s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.12879,
+                  "longitude": 17.05533
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Kardynała Stefana Wyszyńskiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 272,
+              "staticDuration": "60s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10919,
+                  "longitude": 17.0474
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na prawo w Aleja Juliusza Słowackiego",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 139,
+              "staticDuration": "39s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.1087,
+                  "longitude": 17.04373
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na lewo w Podwale",
+                "maneuver": "TURN_SLIGHT_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 225,
+              "staticDuration": "68s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10791,
+                  "longitude": 17.04221
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Księdza Piotra Skargi",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 477,
+              "staticDuration": "95s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10789,
+                  "longitude": 17.03924
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Księdza Piotra Skargi",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 449,
+              "staticDuration": "98s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10397,
+                  "longitude": 17.03721
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Podwale",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 165,
+              "staticDuration": "28s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10411,
+                  "longitude": 17.03114
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Świdnicka",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 141,
+              "staticDuration": "23s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10299,
+                  "longitude": 17.02993
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Tadeusza Kościuszki",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 157,
+              "staticDuration": "56s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10324,
+                  "longitude": 17.02798
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Michała Bałuckiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 106,
+              "staticDuration": "33s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10189,
+                  "longitude": 17.02728
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 166,
+              "staticDuration": "23s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10229,
+                  "longitude": 17.02591
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tadeusza Zielińskiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 162,
+              "staticDuration": "37s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10133,
+                  "longitude": 17.02424
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Kolejowa",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 98,
+              "staticDuration": "46s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10177,
+                  "longitude": 17.02204
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 0,
+              "staticDuration": "0s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10237,
+                  "longitude": 17.02305
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Dotarłeś do Marszałka Józefa Piłsudskiego. Twój cel podróży jest po lewej stronie",
                 "maneuver": "ARRIVE"
               }
             }
@@ -2610,29 +2803,883 @@
       ],
       "candidateSource": "short",
       "calmSignals": {
-        "trafficSignals": 29,
-        "stopSigns": 2,
-        "speedBumps": 2,
-        "turns": 24,
+        "trafficSignals": 22,
+        "stopSigns": 1,
+        "speedBumps": 11,
+        "turns": 23,
         "signalsPerKm": 1.9
       },
+      "calmSignalEvents": [
+        {
+          "type": "bump",
+          "lat": 51.1375308,
+          "lng": 17.1231917,
+          "distanceAlongRouteM": 154
+        },
+        {
+          "type": "bump",
+          "lat": 51.1384504,
+          "lng": 17.1238898,
+          "distanceAlongRouteM": 268
+        },
+        {
+          "type": "bump",
+          "lat": 51.1425771,
+          "lng": 17.1220711,
+          "distanceAlongRouteM": 892
+        },
+        {
+          "type": "bump",
+          "lat": 51.1452993,
+          "lng": 17.1168833,
+          "distanceAlongRouteM": 1373
+        },
+        {
+          "type": "bump",
+          "lat": 51.1446046,
+          "lng": 17.1111972,
+          "distanceAlongRouteM": 1874
+        },
+        {
+          "type": "bump",
+          "lat": 51.1441174,
+          "lng": 17.1100812,
+          "distanceAlongRouteM": 2008
+        },
+        {
+          "type": "bump",
+          "lat": 51.1443165,
+          "lng": 17.1095389,
+          "distanceAlongRouteM": 2052
+        },
+        {
+          "type": "light",
+          "lat": 51.1403937,
+          "lng": 17.0855018,
+          "distanceAlongRouteM": 4045
+        },
+        {
+          "type": "light",
+          "lat": 51.1397482,
+          "lng": 17.0825999,
+          "distanceAlongRouteM": 4260
+        },
+        {
+          "type": "light",
+          "lat": 51.1393448,
+          "lng": 17.0806521,
+          "distanceAlongRouteM": 4403
+        },
+        {
+          "type": "light",
+          "lat": 51.1381167,
+          "lng": 17.074998,
+          "distanceAlongRouteM": 4821
+        },
+        {
+          "type": "light",
+          "lat": 51.1334484,
+          "lng": 17.0666471,
+          "distanceAlongRouteM": 5629
+        },
+        {
+          "type": "light",
+          "lat": 51.1321618,
+          "lng": 17.0645384,
+          "distanceAlongRouteM": 5834
+        },
+        {
+          "type": "light",
+          "lat": 51.1287101,
+          "lng": 17.0550846,
+          "distanceAlongRouteM": 6599
+        },
+        {
+          "type": "bump",
+          "lat": 51.1262517,
+          "lng": 17.0546768,
+          "distanceAlongRouteM": 6870
+        },
+        {
+          "type": "bump",
+          "lat": 51.1259974,
+          "lng": 17.0545742,
+          "distanceAlongRouteM": 6899
+        },
+        {
+          "type": "bump",
+          "lat": 51.1244834,
+          "lng": 17.0538152,
+          "distanceAlongRouteM": 7075
+        },
+        {
+          "type": "light",
+          "lat": 51.1223457,
+          "lng": 17.0525097,
+          "distanceAlongRouteM": 7331
+        },
+        {
+          "type": "light",
+          "lat": 51.1218968,
+          "lng": 17.0522831,
+          "distanceAlongRouteM": 7383
+        },
+        {
+          "type": "light",
+          "lat": 51.1197079,
+          "lng": 17.0513475,
+          "distanceAlongRouteM": 7634
+        },
+        {
+          "type": "light",
+          "lat": 51.1193859,
+          "lng": 17.0512357,
+          "distanceAlongRouteM": 7671
+        },
+        {
+          "type": "light",
+          "lat": 51.1169825,
+          "lng": 17.0511735,
+          "distanceAlongRouteM": 7939
+        },
+        {
+          "type": "light",
+          "lat": 51.1141332,
+          "lng": 17.0503047,
+          "distanceAlongRouteM": 8264
+        },
+        {
+          "type": "light",
+          "lat": 51.1104423,
+          "lng": 17.0481817,
+          "distanceAlongRouteM": 8702
+        },
+        {
+          "type": "light",
+          "lat": 51.1077662,
+          "lng": 17.0418766,
+          "distanceAlongRouteM": 9290
+        },
+        {
+          "type": "light",
+          "lat": 51.1079073,
+          "lng": 17.0392897,
+          "distanceAlongRouteM": 9483
+        },
+        {
+          "type": "light",
+          "lat": 51.1052744,
+          "lng": 17.0377705,
+          "distanceAlongRouteM": 9812
+        },
+        {
+          "type": "light",
+          "lat": 51.1042098,
+          "lng": 17.0373145,
+          "distanceAlongRouteM": 9935
+        },
+        {
+          "type": "light",
+          "lat": 51.1040623,
+          "lng": 17.0321325,
+          "distanceAlongRouteM": 10341
+        },
+        {
+          "type": "light",
+          "lat": 51.1041193,
+          "lng": 17.0310374,
+          "distanceAlongRouteM": 10418
+        },
+        {
+          "type": "light",
+          "lat": 51.1033329,
+          "lng": 17.0302104,
+          "distanceAlongRouteM": 10533
+        },
+        {
+          "type": "bump",
+          "lat": 51.1032213,
+          "lng": 17.0281104,
+          "distanceAlongRouteM": 10707
+        },
+        {
+          "type": "light",
+          "lat": 51.1022685,
+          "lng": 17.0259702,
+          "distanceAlongRouteM": 10975
+        },
+        {
+          "type": "stop",
+          "lat": 51.1013488,
+          "lng": 17.0241771,
+          "distanceAlongRouteM": 11151
+        }
+      ],
       "routeFriction": {
         "version": 1,
-        "lightClusters": 8,
-        "stopClusters": 1,
-        "stopStartChains": 2,
-        "clusterPenaltySeconds": 300,
-        "sequencePenaltySeconds": 20,
-        "roadQualityPenaltySeconds": 671,
+        "lightClusters": 7,
+        "stopClusters": 0,
+        "stopStartChains": 0,
+        "clusterPenaltySeconds": 120,
+        "sequencePenaltySeconds": 0,
+        "roadQualityPenaltySeconds": 514,
         "turnBreakdown": {
-          "unprotectedLeft": 10,
+          "unprotectedLeft": 11,
           "merge": 0,
-          "roundabout": 1,
-          "simpleRight": 12,
+          "roundabout": 0,
+          "simpleRight": 10,
           "simple": 0,
           "complex": 2
         }
       }
+    },
+    {
+      "duration": "1617s",
+      "staticDuration": "1617s",
+      "typicalDuration": "1617s",
+      "distanceMeters": 11708,
+      "polyline": {
+        "encodedPolyline": "cubwHicogBRNF_D}EwCm@]qOqLoApCaAzDOz@MdAMd@c@bAU^k@z@GBi@r@]f@k@jAa@bAOf@U~@?Pc@zAiB|GgBbEy@hBQR}@j@SF@d@?D?TMrDc@nEYxBCXOjAAL?H@FBDfBz@HJHX?t@CdAErB@^HXRFb@Av@RhBbAHHDHBPCNCRg@xAYbAu@pCENAL?L@J@LBJb@v@bB|BZd@sA`Cs@vAGHIFKFu@XMJ`A`HQh@EPI\\If@e@rDCTIh@Id@CLO`AAl@BXHb@HRNVJLNJTDZ@d@AX?`@LRRP^Vp@V|@Rz@TvAJr@Lj@Rv@BTF`@r@zF`@jDfAhI@HPtAJr@l@vEtCnTN~@PrAvBdPVhBNjATxAXhBt@zFh@hCDNFNHLLJJFj@Rn@N`@LzAb@jBf@rBl@hAXpBj@nA\\pBh@XJhBf@lA\\HBfAXr@RzBn@\\JvAd@f@Pp@Rl@Pn@TNDJBdAX~@Nd@D`BH`AFvAH`AB~AJ~AFxAFtAFxBJbDBrCHR?dLf@`BFhCN~@Lh@L|Bl@nCt@fA`@p@`@f@\\tAfAfAbAvA|Ar@x@hCzCh@f@XRRJZLnA`@VNTLJJNNPPRZJPFNFPDP@N@D@x@@^DlB@n@@f@@RHp@DZJj@Nh@BLRfAv@hER`AnAvGjAjGd@|Cz@pEJh@\\jBnAhGJz@J|BBhABf@J`AHZFXDH\\z@FLRRRFFZVx@x@jER`ATfA^hBrAvILn@Lv@Nz@NPTtAHj@dArHBHBVHf@BVAL@LJr@DTBTDTBTFb@|@bGJr@`@bCLt@TlAJj@XpAThAl@pCFZpAbGJz@A`@KrAa@hFGx@f@TfBXfFn@pDb@hALvAPd@NLJRV@HDJFXRx@AjAyArLIn@Ip@WrAEZKz@?V@TFLf@|@HVJ^DVB^Ep@e@tEGv@G`A?T?b@?lDG|D@N?L@N@PBTBJDRXL|Al@TJ|@r@?FDV?FA`@ATAZE^KbACN[tCjBr@~@^`Bv@oApG?L?L?P@P@J@F@BFP|A`CV^PZLDDDRXGb@[fD_@fDSbAWYi@uAu@yA"
+      },
+      "travelAdvisory": {
+        "speedReadingIntervals": [
+          {
+            "startPolylinePointIndex": 0,
+            "endPolylinePointIndex": 361,
+            "speed": "NORMAL"
+          }
+        ]
+      },
+      "legs": [
+        {
+          "startLocation": {
+            "latLng": {
+              "latitude": 51.13698,
+              "longitude": 17.12197
+            }
+          },
+          "endLocation": {
+            "latLng": {
+              "latitude": 51.10237,
+              "longitude": 17.02305
+            }
+          },
+          "steps": [
+            {
+              "distanceMeters": 13,
+              "staticDuration": "6s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.13698,
+                  "longitude": 17.12197
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Wyrusz z Sienna 4-4s",
+                "maneuver": "DEPART"
+              }
+            },
+            {
+              "distanceMeters": 56,
+              "staticDuration": "22s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.13688,
+                  "longitude": 17.12189
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Sienna",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 493,
+              "staticDuration": "102s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.13684,
+                  "longitude": 17.12269
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Rzeczna",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 813,
+              "staticDuration": "88s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14083,
+                  "longitude": 17.12577
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tarasa Szewczenki",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 256,
+              "staticDuration": "49s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14529,
+                  "longitude": 17.11689
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Gorlicka",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 328,
+              "staticDuration": "59s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14576,
+                  "longitude": 17.11334
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tylna",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 294,
+              "staticDuration": "61s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14394,
+                  "longitude": 17.11076
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Zielna",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 168,
+              "staticDuration": "42s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14374,
+                  "longitude": 17.10746
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 107,
+              "staticDuration": "24s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14491,
+                  "longitude": 17.10605
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Bolesława Krzywoustego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1721,
+              "staticDuration": "127s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.14458,
+                  "longitude": 17.1046
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na prawo w Aleja Jana III Sobieskiego/372",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 2791,
+              "staticDuration": "256s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.1398,
+                  "longitude": 17.08288
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się lewej strony przy Bolesława Krzywoustego/372 w kierunku Kudowa-Słone",
+                "maneuver": "FORK_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 1042,
+              "staticDuration": "169s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.11593,
+                  "longitude": 17.07387
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Aleja Jana Kochanowskiego/372",
+                "maneuver": "FORK_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 149,
+              "staticDuration": "18s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.11198,
+                  "longitude": 17.061
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Opuść rondo drugim zjazdem w Plac Grunwaldzki w kierunku Centrum",
+                "maneuver": "ROUNDABOUT_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 686,
+              "staticDuration": "52s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.11137,
+                  "longitude": 17.05927
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Zjedź w Plac Grunwaldzki",
+                "maneuver": "TAKE_EXIT"
+              }
+            },
+            {
+              "distanceMeters": 633,
+              "staticDuration": "109s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10901,
+                  "longitude": 17.05027
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Trzymaj się prawej strony przy Plac Powstańców Warszawy w kierunku Centrum",
+                "maneuver": "FORK_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 490,
+              "staticDuration": "59s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10753,
+                  "longitude": 17.04187
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Podwale",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 673,
+              "staticDuration": "128s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10341,
+                  "longitude": 17.04026
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Kieruj się na prawo w Podwale",
+                "maneuver": "TURN_SLIGHT_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 165,
+              "staticDuration": "28s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10411,
+                  "longitude": 17.03114
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Świdnicka",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 141,
+              "staticDuration": "23s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10299,
+                  "longitude": 17.02993
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Tadeusza Kościuszki",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 157,
+              "staticDuration": "57s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10324,
+                  "longitude": 17.02798
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Michała Bałuckiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 106,
+              "staticDuration": "32s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10189,
+                  "longitude": 17.02728
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 166,
+              "staticDuration": "23s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10229,
+                  "longitude": 17.02591
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w lewo w Tadeusza Zielińskiego",
+                "maneuver": "TURN_LEFT"
+              }
+            },
+            {
+              "distanceMeters": 162,
+              "staticDuration": "37s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10133,
+                  "longitude": 17.02424
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Kolejowa",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 98,
+              "staticDuration": "46s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10177,
+                  "longitude": 17.02204
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Skręć w prawo w Marszałka Józefa Piłsudskiego",
+                "maneuver": "TURN_RIGHT"
+              }
+            },
+            {
+              "distanceMeters": 0,
+              "staticDuration": "0s",
+              "endLocation": {
+                "latLng": {
+                  "latitude": 51.10237,
+                  "longitude": 17.02305
+                }
+              },
+              "navigationInstruction": {
+                "instructions": "Dotarłeś do Marszałka Józefa Piłsudskiego. Twój cel podróży jest po lewej stronie",
+                "maneuver": "ARRIVE"
+              }
+            }
+          ]
+        }
+      ],
+      "candidateSource": "short",
+      "calmSignals": {
+        "trafficSignals": 24,
+        "stopSigns": 1,
+        "speedBumps": 14,
+        "turns": 22,
+        "signalsPerKm": 2
+      },
+      "calmSignalEvents": [
+        {
+          "type": "bump",
+          "lat": 51.1375308,
+          "lng": 17.1231917,
+          "distanceAlongRouteM": 154
+        },
+        {
+          "type": "bump",
+          "lat": 51.1384504,
+          "lng": 17.1238898,
+          "distanceAlongRouteM": 268
+        },
+        {
+          "type": "bump",
+          "lat": 51.1425771,
+          "lng": 17.1220711,
+          "distanceAlongRouteM": 892
+        },
+        {
+          "type": "bump",
+          "lat": 51.1452993,
+          "lng": 17.1168833,
+          "distanceAlongRouteM": 1373
+        },
+        {
+          "type": "bump",
+          "lat": 51.1446046,
+          "lng": 17.1111972,
+          "distanceAlongRouteM": 1874
+        },
+        {
+          "type": "bump",
+          "lat": 51.1441174,
+          "lng": 17.1100812,
+          "distanceAlongRouteM": 2008
+        },
+        {
+          "type": "bump",
+          "lat": 51.1443165,
+          "lng": 17.1095389,
+          "distanceAlongRouteM": 2052
+        },
+        {
+          "type": "light",
+          "lat": 51.1403937,
+          "lng": 17.0855018,
+          "distanceAlongRouteM": 4045
+        },
+        {
+          "type": "light",
+          "lat": 51.1397482,
+          "lng": 17.0825999,
+          "distanceAlongRouteM": 4261
+        },
+        {
+          "type": "light",
+          "lat": 51.1370247,
+          "lng": 17.0809598,
+          "distanceAlongRouteM": 4596
+        },
+        {
+          "type": "light",
+          "lat": 51.1340467,
+          "lng": 17.0798309,
+          "distanceAlongRouteM": 4936
+        },
+        {
+          "type": "light",
+          "lat": 51.1318576,
+          "lng": 17.078966,
+          "distanceAlongRouteM": 5186
+        },
+        {
+          "type": "bump",
+          "lat": 51.1246611,
+          "lng": 17.0779769,
+          "distanceAlongRouteM": 5992
+        },
+        {
+          "type": "bump",
+          "lat": 51.124499,
+          "lng": 17.0781404,
+          "distanceAlongRouteM": 6008
+        },
+        {
+          "type": "bump",
+          "lat": 51.1224846,
+          "lng": 17.0777863,
+          "distanceAlongRouteM": 6234
+        },
+        {
+          "type": "bump",
+          "lat": 51.1223104,
+          "lng": 17.0779509,
+          "distanceAlongRouteM": 6252
+        },
+        {
+          "type": "light",
+          "lat": 51.1205787,
+          "lng": 17.077437,
+          "distanceAlongRouteM": 6448
+        },
+        {
+          "type": "light",
+          "lat": 51.1203689,
+          "lng": 17.0773611,
+          "distanceAlongRouteM": 6472
+        },
+        {
+          "type": "light",
+          "lat": 51.120281,
+          "lng": 17.0771324,
+          "distanceAlongRouteM": 6489
+        },
+        {
+          "type": "bump",
+          "lat": 51.1186165,
+          "lng": 17.0764878,
+          "distanceAlongRouteM": 6677
+        },
+        {
+          "type": "light",
+          "lat": 51.1156341,
+          "lng": 17.073746,
+          "distanceAlongRouteM": 7062
+        },
+        {
+          "type": "light",
+          "lat": 51.1149766,
+          "lng": 17.0731852,
+          "distanceAlongRouteM": 7146
+        },
+        {
+          "type": "light",
+          "lat": 51.1136576,
+          "lng": 17.0674274,
+          "distanceAlongRouteM": 7581
+        },
+        {
+          "type": "light",
+          "lat": 51.1127274,
+          "lng": 17.064082,
+          "distanceAlongRouteM": 7836
+        },
+        {
+          "type": "light",
+          "lat": 51.1120014,
+          "lng": 17.0613777,
+          "distanceAlongRouteM": 8042
+        },
+        {
+          "type": "light",
+          "lat": 51.1116611,
+          "lng": 17.0596129,
+          "distanceAlongRouteM": 8174
+        },
+        {
+          "type": "light",
+          "lat": 51.1101516,
+          "lng": 17.0549719,
+          "distanceAlongRouteM": 8546
+        },
+        {
+          "type": "light",
+          "lat": 51.1085188,
+          "lng": 17.048224,
+          "distanceAlongRouteM": 9054
+        },
+        {
+          "type": "light",
+          "lat": 51.1083128,
+          "lng": 17.0470633,
+          "distanceAlongRouteM": 9134
+        },
+        {
+          "type": "light",
+          "lat": 51.107365,
+          "lng": 17.0443862,
+          "distanceAlongRouteM": 9351
+        },
+        {
+          "type": "light",
+          "lat": 51.1074863,
+          "lng": 17.0422453,
+          "distanceAlongRouteM": 9506
+        },
+        {
+          "type": "bump",
+          "lat": 51.1040723,
+          "lng": 17.0410884,
+          "distanceAlongRouteM": 9922
+        },
+        {
+          "type": "light",
+          "lat": 51.1038497,
+          "lng": 17.037768,
+          "distanceAlongRouteM": 10204
+        },
+        {
+          "type": "light",
+          "lat": 51.1040623,
+          "lng": 17.0321325,
+          "distanceAlongRouteM": 10624
+        },
+        {
+          "type": "light",
+          "lat": 51.1041193,
+          "lng": 17.0310374,
+          "distanceAlongRouteM": 10701
+        },
+        {
+          "type": "light",
+          "lat": 51.1033329,
+          "lng": 17.0302104,
+          "distanceAlongRouteM": 10815
+        },
+        {
+          "type": "bump",
+          "lat": 51.1032213,
+          "lng": 17.0281104,
+          "distanceAlongRouteM": 10990
+        },
+        {
+          "type": "light",
+          "lat": 51.1022685,
+          "lng": 17.0259702,
+          "distanceAlongRouteM": 11258
+        },
+        {
+          "type": "stop",
+          "lat": 51.1013488,
+          "lng": 17.0241771,
+          "distanceAlongRouteM": 11434
+        }
+      ],
+      "routeFriction": {
+        "version": 1,
+        "lightClusters": 8,
+        "stopClusters": 0,
+        "stopStartChains": 1,
+        "clusterPenaltySeconds": 165,
+        "sequencePenaltySeconds": 10,
+        "roadQualityPenaltySeconds": 577,
+        "turnBreakdown": {
+          "unprotectedLeft": 10,
+          "merge": 0,
+          "roundabout": 1,
+          "simpleRight": 8,
+          "simple": 0,
+          "complex": 3
+        }
+      }
     }
-  ]
+  ],
+  "routingProvider": "tomtom"
 }
