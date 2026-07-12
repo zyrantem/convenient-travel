@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:latlong2/latlong.dart' as ll;
 import 'package:provider/provider.dart';
 
 import '../core/drive_feel_rating.dart';
@@ -6,6 +7,7 @@ import '../core/format.dart';
 import '../core/home_forecast_copy.dart';
 import '../core/route_comparison.dart';
 import '../core/route_stats.dart';
+import '../core/app_localizations.dart';
 import '../services/storage.dart';
 import '../state/app_state.dart';
 import '../theme/glide_theme.dart';
@@ -15,6 +17,7 @@ import '../widgets/congestion_legend.dart';
 import '../widgets/drive_feel_badge.dart';
 import '../widgets/commute_search_loading.dart';
 import '../widgets/glide_ui.dart';
+import '../widgets/location_picker_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -138,26 +141,38 @@ class _HomeScreenState extends State<HomeScreen> {
                   onTap: () {
                     setState(() => showOriginPicker = !showOriginPicker);
                   },
-                  trailing: IconButton(
-                    tooltip: l.text('Use current location'),
-                    onPressed: app.locationStatus == 'searching'
-                        ? null
-                        : () {
-                            app.setOriginCurrent();
-                            setState(() => showOriginPicker = false);
-                          },
-                    style: IconButton.styleFrom(
-                      minimumSize: const Size(40, 40),
-                      padding: EdgeInsets.zero,
-                      backgroundColor: app.originMode == 'current'
-                          ? c.flow.withValues(alpha: 0.15)
-                          : c.card2,
-                    ),
-                    icon: Icon(
-                      Icons.my_location_rounded,
-                      size: 20,
-                      color: app.originMode == 'current' ? c.flow : c.ink2,
-                    ),
+                  trailing: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      _mapPickButton(
+                        context,
+                        c,
+                        l,
+                        forDestination: false,
+                        app: app,
+                      ),
+                      IconButton(
+                        tooltip: l.text('Use current location'),
+                        onPressed: app.locationStatus == 'searching'
+                            ? null
+                            : () {
+                                app.setOriginCurrent();
+                                setState(() => showOriginPicker = false);
+                              },
+                        style: IconButton.styleFrom(
+                          minimumSize: const Size(40, 40),
+                          padding: EdgeInsets.zero,
+                          backgroundColor: app.originMode == 'current'
+                              ? c.flow.withValues(alpha: 0.15)
+                              : c.card2,
+                        ),
+                        icon: Icon(
+                          Icons.my_location_rounded,
+                          size: 20,
+                          color: app.originMode == 'current' ? c.flow : c.ink2,
+                        ),
+                      ),
+                    ],
                   ),
                 ),
                 if (showOriginPicker) ...[
@@ -197,6 +212,13 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     onChanged: app.setDestinationAddress,
                     onPlaceSelected: app.commitDestination,
+                  ),
+                  trailing: _mapPickButton(
+                    context,
+                    c,
+                    l,
+                    forDestination: true,
+                    app: app,
                   ),
                 ),
                 if (quickPlaces.isNotEmpty) ...[
@@ -667,6 +689,68 @@ class _HomeScreenState extends State<HomeScreen> {
         if (trailing != null) ...[const SizedBox(width: 4), trailing],
       ],
     );
+  }
+
+  Widget _mapPickButton(
+    BuildContext context,
+    GlideColors c,
+    AppLocalizations l, {
+    required bool forDestination,
+    required AppState app,
+  }) {
+    return IconButton(
+      tooltip: l.text('Pick on map'),
+      onPressed: () => _pickOnMap(
+        context,
+        app: app,
+        forDestination: forDestination,
+      ),
+      style: IconButton.styleFrom(
+        minimumSize: const Size(40, 40),
+        padding: EdgeInsets.zero,
+        backgroundColor: c.card2,
+      ),
+      icon: Icon(Icons.map_outlined, size: 20, color: c.ink2),
+    );
+  }
+
+  Future<void> _pickOnMap(
+    BuildContext context, {
+    required AppState app,
+    required bool forDestination,
+  }) async {
+    ll.LatLng? initial;
+    if (forDestination) {
+      if (app.currentLocation != null) {
+        initial = ll.LatLng(app.currentLocation!.lat, app.currentLocation!.lng);
+      }
+    } else if (app.originMode == 'current' && app.currentLocation != null) {
+      initial = ll.LatLng(app.currentLocation!.lat, app.currentLocation!.lng);
+    } else if (app.originPlace?.lat != null && app.originPlace?.lng != null) {
+      initial = ll.LatLng(app.originPlace!.lat!, app.originPlace!.lng!);
+    }
+
+    final result = await Navigator.push<LocationPickResult>(
+      context,
+      MaterialPageRoute(
+        builder: (_) => LocationPickerScreen(
+          initialCenter: initial,
+          l10n: app.l10n,
+        ),
+      ),
+    );
+    if (result == null || !mounted) return;
+
+    if (forDestination) {
+      await app.setDestinationFromMap(
+        result.lat,
+        result.lng,
+        result.address,
+      );
+    } else {
+      await app.setOriginFromMap(result.lat, result.lng, result.address);
+      setState(() => showOriginPicker = false);
+    }
   }
 
   Widget _originOption(

@@ -60,4 +60,61 @@ async function autocomplete(apiKey, input) {
   return { suggestions };
 }
 
-module.exports = { autocomplete };
+const TOMTOM_REVERSE = 'https://api.tomtom.com/search/2/reverseGeocode';
+
+/**
+ * TomTom reverse geocode (coords -> nearest address).
+ */
+async function reverseGeocode(apiKey, lat, lng) {
+  const latitude = Number(lat);
+  const longitude = Number(lng);
+  if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) {
+    throw new Error('Invalid coordinates.');
+  }
+  if (latitude < -90 || latitude > 90 || longitude < -180 || longitude > 180) {
+    throw new Error('Coordinates out of range.');
+  }
+
+  const params = new URLSearchParams({
+    key: apiKey,
+    language: 'pl-PL',
+  });
+  const url = `${TOMTOM_REVERSE}/${latitude},${longitude}.json?${params}`;
+  const r = await fetch(url);
+  const data = await r.json();
+
+  if (!r.ok) {
+    const err = data?.errorText ?? data?.detailedError?.message ?? 'TomTom reverse geocode failed';
+    throw new Error(err);
+  }
+
+  const item = (data.addresses ?? [])[0];
+  if (!item) {
+    throw new Error('No address found for this location.');
+  }
+
+  const addr = item.address ?? {};
+  const mainText =
+    addr.streetName ??
+    addr.municipalitySubdivision ??
+    addr.municipality ??
+    '';
+  const secondaryParts = [addr.municipality, addr.countrySubdivision, addr.country].filter(Boolean);
+  const secondaryText = [...new Set(secondaryParts)].join(', ');
+  const description =
+    addr.freeformAddress ?? [mainText, secondaryText].filter(Boolean).join(', ');
+
+  if (!description) {
+    throw new Error('No address found for this location.');
+  }
+
+  return {
+    address: description,
+    mainText: mainText || description.split(',')[0]?.trim() || description,
+    secondaryText: secondaryText || description.split(',').slice(1).join(',').trim(),
+    lat: latitude,
+    lng: longitude,
+  };
+}
+
+module.exports = { autocomplete, reverseGeocode };

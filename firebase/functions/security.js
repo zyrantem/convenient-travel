@@ -136,6 +136,7 @@ function createSecurityMiddleware(config = {}) {
     applyCors,
     secureRoute: requireSecure('route', ROUTE_LIMIT),
     secureAutocomplete: requireSecure('autocomplete', AUTOCOMPLETE_LIMIT),
+    secureReverseGeocode: requireSecure('reverse', AUTOCOMPLETE_LIMIT),
     maxAutocompleteInput: MAX_AUTOCOMPLETE_INPUT,
   };
 }

@@ -34,6 +34,18 @@ async function handleAutocomplete(keys, input) {
   }
 }
 
+async function handleReverseGeocode(keys, lat, lng) {
+  if (!keys.tomtom) {
+    return { status: 500, body: { error: { message: 'TOMTOM_API_KEY not configured' } } };
+  }
+  try {
+    const body = await tomtom.reverseGeocode(keys.tomtom, lat, lng);
+    return { status: 200, body };
+  } catch (e) {
+    return { status: 502, body: { error: { message: String(e.message ?? e) } } };
+  }
+}
+
 async function handleRoute(keys, config, body) {
   const provider = getRoutingProvider(config);
 
@@ -120,6 +132,7 @@ async function handleRoute(keys, config, body) {
 
 module.exports = {
   handleAutocomplete,
+  handleReverseGeocode,
   handleRoute,
   toWaypoint,
   getRoutingProvider,

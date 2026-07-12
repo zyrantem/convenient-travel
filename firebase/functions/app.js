@@ -54,6 +54,20 @@ function createApp(config) {
     res.status(result.status).json(result.body);
   });
 
+  app.post('/api/places/reverse', security.secureReverseGeocode, async (req, res) => {
+    const lat = Number(req.body?.lat);
+    const lng = Number(req.body?.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) {
+      return res.status(400).json({
+        error: { message: 'Provide numeric lat and lng.' },
+      });
+    }
+
+    const keys = { tomtom: config.getTomtomKey?.() };
+    const result = await router.handleReverseGeocode(keys, lat, lng);
+    res.status(result.status).json(result.body);
+  });
+
   app.post('/api/route', security.secureRoute, async (req, res) => {
     const keys = { here: config.getHereKey?.(), tomtom: config.getTomtomKey?.() };
     const result = await router.handleRoute(keys, config, req.body);

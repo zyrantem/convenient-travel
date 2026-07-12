@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:latlong2/latlong.dart' as ll;
 import 'package:provider/provider.dart';
 
 import '../core/app_localizations.dart';
@@ -6,6 +7,7 @@ import '../state/app_state.dart';
 import '../theme/glide_theme.dart';
 import '../widgets/address_autocomplete_field.dart';
 import '../widgets/glide_ui.dart';
+import '../widgets/location_picker_screen.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
@@ -221,7 +223,10 @@ class OnboardingScreen extends StatelessWidget {
         ),
         const SizedBox(height: 24),
         _field(
+          context,
           c,
+          l,
+          app,
           l.text('Home'),
           l.text('Add your Home address'),
           Icons.home_outlined,
@@ -231,7 +236,10 @@ class OnboardingScreen extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         _field(
+          context,
           c,
+          l,
+          app,
           l.text('Work'),
           l.text('Add your Work address'),
           Icons.work_outline,
@@ -287,7 +295,10 @@ class OnboardingScreen extends StatelessWidget {
   }
 
   Widget _field(
+    BuildContext context,
     GlideColors c,
+    AppLocalizations l,
+    AppState app,
     String label,
     String hintText,
     IconData icon,
@@ -319,9 +330,50 @@ class OnboardingScreen extends StatelessWidget {
               ],
             ),
           ),
+          const SizedBox(width: 4),
+          IconButton(
+            tooltip: l.text('Pick on map'),
+            onPressed: () => _pickOnMap(
+              context,
+              app: app,
+              onPicked: (address) async {
+                onChanged(address);
+                await onCommitted();
+              },
+            ),
+            style: IconButton.styleFrom(
+              minimumSize: const Size(40, 40),
+              padding: EdgeInsets.zero,
+              backgroundColor: c.card2,
+            ),
+            icon: Icon(Icons.map_outlined, size: 20, color: c.ink2),
+          ),
         ],
       ),
     );
+  }
+
+  Future<void> _pickOnMap(
+    BuildContext context, {
+    required AppState app,
+    required Future<void> Function(String address) onPicked,
+  }) async {
+    ll.LatLng? initial;
+    if (app.currentLocation != null) {
+      initial = ll.LatLng(app.currentLocation!.lat, app.currentLocation!.lng);
+    }
+
+    final result = await Navigator.push<LocationPickResult>(
+      context,
+      MaterialPageRoute(
+        builder: (_) => LocationPickerScreen(
+          initialCenter: initial,
+          l10n: app.l10n,
+        ),
+      ),
+    );
+    if (result == null) return;
+    await onPicked(result.address);
   }
 
   Widget _optionCard(

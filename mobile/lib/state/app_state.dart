@@ -499,11 +499,59 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> commitDestination(String address, {String? label}) async {
+  Future<void> commitDestination(
+    String address, {
+    String? label,
+    double? lat,
+    double? lng,
+  }) async {
     final v = address.trim();
     if (v.isEmpty) return;
-    savedPlaces = await _storage.rememberPlace(v, label: label);
+    savedPlaces = await _storage.rememberPlace(
+      v,
+      label: label,
+      lat: lat,
+      lng: lng,
+    );
     notifyListeners();
+  }
+
+  Future<void> setDestinationFromMap(
+    double lat,
+    double lng,
+    String address,
+  ) async {
+    final v = address.trim();
+    if (v.isEmpty) return;
+    destinationAddress = v;
+    await _storage.updateSettings((s) => s.copyWith(lastDestination: v));
+    savedPlaces = await _storage.rememberPlace(
+      v,
+      lat: lat,
+      lng: lng,
+    );
+    notifyListeners();
+    if (screen == 'home' || screen == 'preview') refreshCommute();
+  }
+
+  Future<void> setOriginFromMap(
+    double lat,
+    double lng,
+    String address,
+  ) async {
+    final v = address.trim();
+    if (v.isEmpty) return;
+    originMode = 'saved';
+    originPlace = SavedPlace(
+      id: v.toLowerCase(),
+      label: v,
+      address: v,
+      lat: lat,
+      lng: lng,
+    );
+    savedPlaces = await _storage.rememberPlace(v, lat: lat, lng: lng);
+    notifyListeners();
+    if (screen == 'home' || screen == 'preview') refreshCommute();
   }
 
   Future<void> setOriginCurrent() async {
