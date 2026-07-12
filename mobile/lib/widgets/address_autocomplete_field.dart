@@ -12,6 +12,7 @@ class AddressAutocompleteField extends StatefulWidget {
   final String hintText;
   final TextStyle? textStyle;
   final bool dense;
+  final String? clearTooltip;
 
   const AddressAutocompleteField({
     super.key,
@@ -21,6 +22,7 @@ class AddressAutocompleteField extends StatefulWidget {
     required this.hintText,
     this.textStyle,
     this.dense = false,
+    this.clearTooltip,
   });
 
   @override
@@ -71,6 +73,7 @@ class _AddressAutocompleteFieldState extends State<AddressAutocompleteField> {
 
   void _onTextChanged(String text) {
     widget.onChanged(text);
+    setState(() {});
     if (_suppressSearch) {
       _suppressSearch = false;
       return;
@@ -79,6 +82,43 @@ class _AddressAutocompleteFieldState extends State<AddressAutocompleteField> {
     _debounce = Timer(const Duration(milliseconds: 300), () {
       _fetchSuggestions(text);
     });
+  }
+
+  void _clearAddress() {
+    _suppressSearch = true;
+    _debounce?.cancel();
+    _controller.clear();
+    widget.onChanged('');
+    setState(() {
+      _suggestions = [];
+      _loading = false;
+    });
+    _focusNode.requestFocus();
+  }
+
+  Widget? _suffixIcon(GlideColors c) {
+    if (_loading) {
+      return Padding(
+        padding: const EdgeInsets.all(12),
+        child: SizedBox(
+          width: 16,
+          height: 16,
+          child: CircularProgressIndicator(
+            strokeWidth: 2,
+            color: c.flow,
+          ),
+        ),
+      );
+    }
+    if (_controller.text.trim().isEmpty) return null;
+    return IconButton(
+      tooltip: widget.clearTooltip ?? 'Clear address',
+      onPressed: _clearAddress,
+      visualDensity: VisualDensity.compact,
+      padding: const EdgeInsets.all(8),
+      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+      icon: Icon(Icons.close_rounded, size: 18, color: c.ink3),
+    );
   }
 
   Future<void> _fetchSuggestions(String text) async {
@@ -123,19 +163,7 @@ class _AddressAutocompleteFieldState extends State<AddressAutocompleteField> {
             border: InputBorder.none,
             isDense: widget.dense,
             hintStyle: TextStyle(color: c.ink3),
-            suffixIcon: _loading
-                ? Padding(
-                    padding: const EdgeInsets.all(12),
-                    child: SizedBox(
-                      width: 16,
-                      height: 16,
-                      child: CircularProgressIndicator(
-                        strokeWidth: 2,
-                        color: c.flow,
-                      ),
-                    ),
-                  )
-                : null,
+            suffixIcon: _suffixIcon(c),
           ),
           style:
               widget.textStyle ??

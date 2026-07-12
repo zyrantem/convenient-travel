@@ -247,9 +247,25 @@ const _polish = <String, String>{
   'To': 'Cel',
   'Use current location': 'Użyj bieżącej lokalizacji',
   'Enter destination': 'Wpisz miejsce docelowe',
+  'Clear destination': 'Wyczyść cel',
   'Review best route': 'Zobacz najlepszą trasę',
   "View this week's flow": 'Zobacz rytm jazdy w tym tygodniu',
   'Checking...': 'Sprawdzam…',
+  'Planning your route': 'Planuję trasę',
+  'Loading route options': 'Wczytuję warianty trasy',
+  'Comparing paths to your destination': 'Porównuję drogi do Twojego celu',
+  'Checking live traffic': 'Sprawdzam natężenie ruchu',
+  'Reading congestion along each route':
+      'Analizuję korki na każdej trasie',
+  'Analyzing drive feel': 'Oceniam odczucie jazdy',
+  'Mapping stops, lights, bumps and turns':
+      'Mapuję postoje, światła, progi i skręty',
+  'Matching your preferences': 'Dopasowuję do Twoich preferencji',
+  'Applying what matters most to you':
+      'Uwzględniam to, na czym Ci najbardziej zależy',
+  'Picking the smoothest route': 'Wybieram najpłynniejszą trasę',
+  'Choosing the best calm option right now':
+      'Szukam najspokojniejszej opcji na teraz',
   'Flowing now': 'Teraz jedzie się płynnie',
   'Waiting': 'Czekam na cel',
   'No route': 'Brak trasy',

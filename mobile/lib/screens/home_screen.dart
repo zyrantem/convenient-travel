@@ -13,6 +13,7 @@ import '../widgets/address_autocomplete_field.dart';
 import '../widgets/calm_signal_chips.dart';
 import '../widgets/congestion_legend.dart';
 import '../widgets/drive_feel_badge.dart';
+import '../widgets/commute_search_loading.dart';
 import '../widgets/glide_ui.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -188,6 +189,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   child: AddressAutocompleteField(
                     value: app.destinationAddress,
                     hintText: l.text('Enter destination'),
+                    clearTooltip: l.text('Clear destination'),
                     textStyle: TextStyle(
                       color: c.ink,
                       fontWeight: FontWeight.w700,
@@ -307,13 +309,15 @@ class _HomeScreenState extends State<HomeScreen> {
         ? computeDriveFeelRatingRelative(route, app.routes)
         : null;
     final badgeLabel = app.loading
-        ? l.text('Checking...')
+        ? l.text('Planning your route')
         : hasForecast && driveFeel != null
         ? forecastStatusLabel(driveFeel, polish: l.isPolish)
         : awaitingTrip
         ? l.text('Waiting')
         : l.text('No route');
-    final badgeColor = hasForecast && driveFeel != null
+    final badgeColor = app.loading
+        ? c.flow
+        : hasForecast && driveFeel != null
         ? forecastStatusColor(driveFeel, c)
         : awaitingTrip
         ? c.ink3
@@ -326,7 +330,9 @@ class _HomeScreenState extends State<HomeScreen> {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             IconLabel(
-              icon: hasForecast && driveFeel != null
+              icon: app.loading
+                  ? Icons.route_rounded
+                  : hasForecast && driveFeel != null
                   ? forecastStatusIcon(driveFeel)
                   : awaitingTrip
                   ? Icons.more_horiz_rounded
@@ -338,12 +344,7 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
         const SizedBox(height: 16),
         if (app.loading)
-          SizedBox(
-            height: 170,
-            child: Center(
-              child: Text('...', style: TextStyle(fontSize: 32, color: c.ink3)),
-            ),
-          )
+          CommuteSearchLoading(l10n: l, colors: c)
         else if (hasForecast)
           Builder(
             builder: (context) {
